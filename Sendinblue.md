@@ -1,0 +1,1 @@
+Envoi emails de la plateforme (emails transactionnels)
