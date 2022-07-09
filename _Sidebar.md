@@ -7,6 +7,7 @@
 ### 🗂 Organisation
 * [Equipe](/MTES-MCT/histologe/wiki/Equipe)
 * [Rituels](/MTES-MCT/histologe/wiki/Rituels)
+* [Sprint](/MTES-MCT/histologe/wiki/Sprint)
 * [Outils](/MTES-MCT/histologe/wiki/Outils)
 
 ### 🖥 Plateforme
