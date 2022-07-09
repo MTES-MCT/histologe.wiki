@@ -1,4 +1,4 @@
-## Sommaire
+## Sommaire(/MTES-MCT/histologe/wiki)
 
 ### 🏠 Général
 * [Présentation](/MTES-MCT/histologe/wiki/Pr%C3%A9sentation)
@@ -12,8 +12,6 @@
 
 ### 🖥 Plateforme
 * [Principes](/MTES-MCT/histologe/wiki/Principes)
-* [Langage commun](/MTES-MCT/histologe/wiki/Langage-commun)
-* [Roles et actions](/MTES-MCT/histologe/wiki/Roles-et-actions)
 * [Formulaire](/MTES-MCT/histologe/wiki/Formulaire)
 * [Signalement](/MTES-MCT/histologe/wiki/Signalement)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
