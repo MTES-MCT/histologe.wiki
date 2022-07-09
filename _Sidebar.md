@@ -17,13 +17,13 @@
 * [Formulaire](/MTES-MCT/histologe/wiki/Formulaire)
 * [Signalement](/MTES-MCT/histologe/wiki/Signalement)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
+* [Emails](/MTES-MCT/histologe/wiki/Emails)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
 
 ### ⚙️ Technique
 * [Interfaçage Esabora](/MTES-MCT/histologe/wiki/Esabora)
 * [Cartographie](/MTES-MCT/histologe/wiki/Cartographie)
 * [DPE](/MTES-MCT/histologe/wiki/DPE)
-* [Sendinblue](/MTES-MCT/histologe/wiki/Sendinblue)
 * [SISH](/MTES-MCT/histologe/wiki/SISH)
 * [ORTHI](/MTES-MCT/histologe/wiki/ORTHI)
 * [Numéro d'invariant](/MTES-MCT/histologe/wiki/Invariant)
