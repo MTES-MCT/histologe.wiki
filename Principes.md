@@ -44,8 +44,13 @@ L'usager peut être :
   * L'occupant du logement
   * Un tiers (particulier ou professionnel) déclarant pour le compte de l'occupant 
 
-# Objets
+# Principes
 
+## Organisation
+Le schéma ci-dessous explique l'organisation de la plateforme unique. 
+![schema-orga-histologe](https://user-images.githubusercontent.com/97226289/178158964-4b1e80a7-38db-4783-8927-287c7ce9a669.png)
+
+## Objets
 * **Territoire** créé par un _Super Admin_, constitué : 
   * Partenaires
   * Un responsable de territoire
