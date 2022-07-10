@@ -36,7 +36,7 @@ Si l'action contient un formulaire : préciser la nature des champs et s'ils son
 * Le cas échéant, indiquer de quel(s) partenaire(s) vient le retour
 
 ### Labels disponibles
-Des labels sont disponibles pour mieux trier les issues : 
+Des [labels](https://github.com/MTES-MCT/histologe/labels) sont disponibles pour mieux trier les issues : 
 - `A tester` : Cette issue est prête à être testée sur l'environnement de test
 - `Accessibilité` : Concerne un problème d'accessibilité
 - `Amélioration` : Pas une nouveauté ni un bug mais une amélioration de l'existant
