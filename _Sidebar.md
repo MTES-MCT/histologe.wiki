@@ -13,7 +13,7 @@
 ### 🖥 Plateforme
 * [Principes](/MTES-MCT/histologe/wiki/Principes)
 * [Formulaire](/MTES-MCT/histologe/wiki/Formulaire)
-* [Signalement](/MTES-MCT/histologe/wiki/Signalement)
+* [Parcours du signalement](/MTES-MCT/histologe/wiki/Signalement)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
