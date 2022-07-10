@@ -46,6 +46,11 @@ L'usager peut être :
 
 # Principes
 
+## Objectif
+La plateforme permet à n'importe quel usager de déposer un signalement concernant ses problèmes de logement.
+Les signalements sont enregistrés sur la plateforme et traité par les partenaires au sein d'un territoire.
+L'objectif est de cibler rapidement le ou les partenaires pertinents pour résoudre la situation. Histologe doit donc permettre de recenser les situations de mal-logement sur un territoire, d'en accélérer la prise en charge et la résolution.
+
 ## Organisation
 Le schéma ci-dessous explique l'organisation de la plateforme unique. 
 ![schema-orga-histologe](https://user-images.githubusercontent.com/97226289/178158964-4b1e80a7-38db-4783-8927-287c7ce9a669.png)
@@ -102,17 +107,5 @@ Le schéma ci-dessous explique l'organisation de la plateforme unique.
   * Un agent auteur
   * Une ou des pièces jointes (facultatif)
   * Un statut (visible par l'usager ou non)
-
-## Le parcours d'un signalement
-
-### 1. Dépôt
-
-### 2. Validation
-
-### 3. Affectation
-
-### 4. Suivi
-
-### 5. Clôture
 
 
