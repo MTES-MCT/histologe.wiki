@@ -1,3 +1,11 @@
-Criticité
+# Le parcours d'un signalement
 
-Statuts
+## 1. Dépôt
+
+## 2. Validation
+
+## 3. Affectation
+
+## 4. Suivi
+
+## 5. Clôture
