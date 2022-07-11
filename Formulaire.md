@@ -60,9 +60,10 @@ Une fois le formulaire validé, une page de confirmation est affichée.
 <br> L'usager peut évaluer son expérience grâce au service [Je donne mon avis](https://observatoire.numerique.gouv.fr/JDMA/)
 <br> Un email de confirmation avec un lien de suivi est envoyé à l'usager.
 
+# Calcul de criticité
+Les éléments renseignés dans le formulaire permettent de calculer la **criticité du signalement**.
+
 # Formulaire pro BO (🕐 à venir)
 Un formulaire pour les agents est prévu dans la refonte du BO.
 <br>Les détails sont dispo dans [le ticket dédié](https://github.com/MTES-MCT/histologe/issues/91). 
 <br>Le flow du formulaire est disponible en [prototype Adobe XD](https://xd.adobe.com/view/3ea4c273-d983-4243-9bcc-99c023cf956c-6bf7/screen/caafea9f-e534-492b-8639-0649ade71e05/)
-
-# Calcul de criticité
