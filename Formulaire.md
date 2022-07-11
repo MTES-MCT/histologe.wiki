@@ -57,6 +57,8 @@ Pour valider le dépôt du signalement, l'usager doit :
 
 ## Confirmation
 Une fois le formulaire validé, une page de confirmation est affichée.
+<br> L'usager peut évaluer son expérience grâce au service [Je donne mon avis](https://observatoire.numerique.gouv.fr/JDMA/)
+<br> Un email de confirmation avec un lien de suivi est envoyé à l'usager.
 
 # Formulaire pro BO (🕐 à venir)
 Un formulaire pour les agents est prévu dans la refonte du BO.
