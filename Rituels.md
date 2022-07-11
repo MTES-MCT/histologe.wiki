@@ -1,4 +1,4 @@
-## Daily
+## Daily (à revoir)
 Tous les jours, à 9h15 [sur Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzkxMDg0NjEtMWVkYi00ZjNlLWFmNjUtZjYwOTlmNzU2ZTg3%40thread.v2/0?context=%7b%22Tid%22%3a%2214930bbc-fc31-4740-941f-878d28bf4d68%22%2c%22Oid%22%3a%22fbd8653b-f97b-4a10-8fc8-eb8f7556c422%22%7d)
 
 Le daily permet de faire le point sur les tâches accomplies la veille et celles à faire pour la journée. C'est aussi un moment d'échange entre les membres de l'équipe pour identifier les éventuels points bloquants.
