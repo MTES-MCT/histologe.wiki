@@ -25,6 +25,28 @@ La lutte contre le mal-logement est une problématique interministérielle port�
 
 A un niveau territorial, des PDLHI (pôle départemental de lutte contre l'habitat indigne) sont chargés d'organiser et porter la politique publique concernant le mal-logement sur chaque département. Histologe est donc une initiative portée par le PNLHI et, de facto, par les PDLHI.
 
+### Réglementation
+La lutte contre l'habitat indigne se base sur plusieurs réglementations : 
+* [Loi n° 2018-1021 du 23 novembre 2018 : portant évolution du logement, de l’aménagement et du numérique (ELAN)](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037639478/)
+* [Décret décence du 30 janvier 2002 : relatif aux caractéristiques du logement décent](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000217471/#:~:text=Le%20logement%20dispose%20au%20moins,%C3%A9gal%20%C3%A0%2020%20m%C3%A8tres%20cubes.)
+* [Règlement sanitaire départemental](https://www.anil.org/non-conformite-rsd/) : conditions d’occupation, d’utilisation et d’entretien des habitations, de leurs équipements et de leurs dépendances
+
+* **Code général des collectivités territoriales** : 
+  * [Article 2212-2 : police du maire en matière d’habitat indigne](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019983190/2014-02-25/)
+
+* **Code de la santé publique**
+  * [Article L.1311-4 : dangers sanitaires ponctuels](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033973378/#:~:text=En%20cas%20d'urgence%2C%20notamment,hygi%C3%A8ne%20pr%C3%A9vues%20au%20pr%C3%A9sent%20chapitre.)
+  * [Article L.1331-22 : locaux inhabitables par nature (caves, combles, pièces dépourvues d’ouverture...)](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171062?dateVersion=11%2F07%2F2022&nomCode=LHIW4Q%3D%3D&page=1&query=L1331-22&searchField=ALL&tab_selection=code&typeRecherche=date&anchor=LEGIARTI000042343117#LEGIARTI000042343117)
+  * [Article L.1331-23 : locaux en sur-occupation du fait du logeur](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171062?dateVersion=11%2F07%2F2022&nomCode=LHIW4Q%3D%3D&page=1&query=L1331-22&searchField=ALL&tab_selection=code&typeRecherche=date&anchor=LEGIARTI000042343108#LEGIARTI000042343108)
+  * [Article L.1331-24 : locaux dangereux pour la santé compte tenu de l’usage qui en est fait](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171062?dateVersion=11%2F07%2F2022&nomCode=LHIW4Q%3D%3D&page=1&query=L1331-22&searchField=ALL&tab_selection=code&typeRecherche=date&anchor=LEGIARTI000042343099#LEGIARTI000042343099)
+  * [Articles L.1334-1 à 11 : lutte contre la présence de plomb](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171203/2013-01-01?dateVersion=01%2F01%2F2013&nomCode=LHIW4Q%3D%3D&page=1&query=L3334-1&searchField=ALL&tab_selection=code&typeRecherche=date&anchor=LEGIARTI000006688053#LEGIARTI000006688053)
+
+* **Code de la construction et de l'habitat** : 
+  * [Articles L.521-1 à L.521-4 : droit des occupants](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006143583/#LEGISCTA000042343026)
+  * [Articles L.511-1 à 22 : Pouvoirs de l'autorité compétente et procédure](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006159097/2021-01-01/#LEGISCTA000006159097)
+  * [Articles L.123-1 à 4 : sécurité des hôtels et des hôtels meublés](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006158994/#LEGISCTA000041587890)
+  * [Article L.123-3 : sécurité des établissements recevant du public (ERP) utilisés aux fins d’hébergement](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041587859)
+
 ## Partenaires nationaux
 Pour s'assurer de l'application de la politique de lutte contre l'habitat indigne, des acteurs nationaux sont incontournables.
 
