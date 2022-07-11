@@ -3,6 +3,7 @@
 ### 🏠 Général
 * [Présentation](/MTES-MCT/histologe/wiki/Pr%C3%A9sentation)
 * [Territoires et partenaires](/MTES-MCT/histologe/wiki/Territoires-et-partenaires)
+* [Embarquement et déploiement](/MTES-MCT/histologe/wiki/embarquement-et-deploiement)
 
 ### 🗂 Organisation
 * [Equipe](/MTES-MCT/histologe/wiki/Equipe)
