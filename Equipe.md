@@ -10,7 +10,7 @@ Pour cela, elle analyse les besoins des territoires, les accompagne dans la déf
 
 L'équipe déploiement réceptionne aussi les besoins des territoires et leurs retours d'usage sur la plateforme dans le but d'une amélioration continue.
 
-## Produit
+## L'équipe produit
 Le but de l'équipe produit est de concevoir, réaliser et mettre à disposition la plateforme Histologe pour les territoires et les usagers.
 
 A l'aide de l'équipe déploiement, elle récolte et priorise les besoins et retours des territoires et usagers, puis en analyse la faisabilité technique.
