@@ -64,11 +64,11 @@ Il peut arriver que d'autres issues soient ajoutées en cours de sprint, quand i
 
 ## Test & debugging
 Une fois les issues faites, elles sont poussées sur la plateforme de test.
-Elles sont testées par l'équipe produit qui réouvrent celles n'étant pas corrigées ou en créent de nouvelles pour les éventuels bugs.
+Elles sont testées par l'équipe produit qui réouvre celles n'étant pas corrigées ou en créent de nouvelles pour les éventuels bugs.
 Une fois que tout est corrigé et testé, on planifie la mise en prod.
 
 ## Mise en prod
 La mise en prod est planifiée par l'équipe de développement.
 Elle n'a jamais lieu le vendredi. Elle a idéalement lieu en dehors des horaires de travail des administrations : en soirée ou le midi.
 Si la mise en prod nécessite une interruption du service, les responsables de territoire sont prévenus par email minimum 48h à l'avance.
-Une fois la mise en prod faire, un mailing est envoyé aux responsables de territoire pour leur présenter les nouveautés de la mise à jour.
+Une fois la mise en prod faite, un mailing est envoyé aux responsables de territoire pour leur présenter les nouveautés de la mise à jour.
