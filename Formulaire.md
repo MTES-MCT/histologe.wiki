@@ -62,6 +62,12 @@ Une fois le formulaire validé, une page de confirmation est affichée.
 
 # Calcul de criticité
 Les éléments renseignés dans le formulaire permettent de calculer la **criticité du signalement**.
+* Chaque "critère d'habitabilité" est associé à un coefficient de pondération (entre 1 et 8, selon son importance)
+* Pour chaque "critère d'habitabilité" sélectionné, l'usager/occupant indique un niveau de criticité : état moyen, mauvais ou très mauvais.
+* Chaque niveau de criticité est associé à un chiffre : moyen = 1, mauvais = 2, très mauvais = 3
+* La criticité d'un problème ("score de criticité") est donc : Niveau de criticité x Coefficient de pondération du critère d'habitabilité
+* La formule de criticité permet de déterminer la gravité relative de la situation d'un usager/occupant : 
+** Σ(score criticité/score possible max )x1.1 si enfant**
 
 # Formulaire pro BO (🕐 à venir)
 Un formulaire pour les agents est prévu dans la refonte du BO.
