@@ -18,10 +18,6 @@ Point de l'équipe technique qui a lieu à la fin de chaque sprint. Permet de fa
 Une fois par semaine, le lundi à 14h sur [Google meet](https://meet.google.com/cyf-hubm-gcd). 
 Echange entre les membres de l'équipe technique pour avancer sur des points techniques, faire le point sur le sprint en cours, les tests à faire, etc.
 
-## Point déploiement
-Une fois par semaine, le mardi à 11h.
-Echange entre l'équipe déploiement sur les avancées de chaque territoire.
-
 ## Point intra
 Une fois par semaine, le vendredi à 10h.
 Echange entre les intrapreneurs.
