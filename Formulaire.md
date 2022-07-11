@@ -51,7 +51,7 @@ Les champs de cette étape sont détaillés dans [le ticket #58](https://github.
 
 ## Etape 5 - Validation
 L'étape 5 reprend les informations renseignées par l'usager à chaque étape.
-Pour valider le dépôt du signalement, l'usager doit : 
+<br>Pour valider le dépôt du signalement, l'usager doit : 
 * Accepter les CGU du service
 * Si **déclarant tiers**, certifier qu'il a le droit de déposer pour le compte de l'occupant
 
