@@ -34,9 +34,12 @@ A travers cette documentation, de nombreux acronymes sont utilisés. Voici leur 
 | DGALN | Direction générale de l’Aménagement, du Logement et de la Nature |
 | DHUP | Direction de l’Habitat, de l’Urbanisme et des Paysages |
 | SE | Start-up d'Etat |
+| PNLHI | Pôle national de lutte contre l'habitat indigne |
 | PDLHI | Pôle départemental de lutte contre l'habitat indigne |
 | DDT(M) | Direction départementale des Territoires (et de la Mer) |
 | CNAF | Caisse Nationale des Allocations familiales |
 | ANIL | Agence Nationale pour l'Information sur le Logement |
 | ARS | Agence Régionale de Santé |
 | RSD | Règlement Sanitaire Départemental |
+
+Les acronymes utilisés dans le mode de l'habitat sont regroupés dans [un document sur le drive](https://docs.google.com/document/d/1M0JYad5egCdKpK2qW0Xn7JMi4U59ds8E/edit).
