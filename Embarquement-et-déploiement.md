@@ -1,0 +1,1 @@
+Détailler le processus d'embarquement (grille d'affectation, déploiement, etc.)
