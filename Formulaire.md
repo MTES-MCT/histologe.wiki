@@ -3,17 +3,60 @@
 ⚠️ Ce document reprend les principes du formulaire tel que présenté sur la version unique. Les versions en prod (par territoire) sont légèrement différentes.
 
 ## Etape 1 - Coordonnées
+L'usager renseigne d'abord s'il est l'occupant du logement ou non.
+Si oui, il renseigne : 
+* Son identité et coordonnées
+* L'adresse du logement
+* Coordonnées du bailleur
+
+Si **déclarant tiers**, il renseigne en plus : 
+* Ses coordonnées 
+* Son lien avec l'occupant
 
 ### Code postal hors périmètre Histologe
+A la validation de la première étape, on vérifie que le code postal est bien dans un territoire ouvert sur Histologe.
+<br> Si non, une modale avec un message est affichée.
+
+![image](https://user-images.githubusercontent.com/97226289/178247452-0096aaf5-c335-4ab3-b004-fa41fdd0a53d.png)
 
 ## Etape 2 - Désordres
-Evaluation de l'état
+L'usager sélectionne ensuite son ou ses désordres dans la liste. Les désordres sont rassemblés en 5 catégories : 
+* Sécurité des occupants
+* Etat et propreté du logement
+* Le confort du logement
+* L'état du bâtiment
+* Les espaces de vie
+* La vie commune et le voisinage 
+
+Cette organisation est le fruit d'un tri de carte fait auprès d'usagers. Les résultats du tri de cartes sont présentés sous forme de [matrice de similarité](https://drive.google.com/drive/u/0/folders/199cRdA0wQUk8HYVg6vsx6tL1X3tMKhDZ).
+
+L'usager peut sélectionner **un ou plusieurs** désordres. Pour chaque désordre, il renseigne sa gravité : 
+* Etat moyen
+* Mauvais état
+* Très mauvais état
+
+![image](https://user-images.githubusercontent.com/97226289/178248776-d0cc4522-7a7f-425a-9185-7cc2b53e0b71.png)
+
 
 ## Etape 3 - Description
+L'usager saisit un commentaire pour détailler les problèmes rencontrés.
+L'usager peut joindre des documents à son signalement : 
+* Jusqu'à 6 photos
+* Jusqu'à 4 documents (8Mo par document)
 
 ## Etape 4 - Logement
+L'usager renseigne les informations de son logement.
+Ces informations permettent au responsable de territoire d'affecter correctement le signalement.
+Les champs de cette étape sont détaillés dans [le ticket #58](https://github.com/MTES-MCT/histologe/issues/58)
 
 ## Etape 5 - Validation
+L'étape 5 reprend les informations renseignées par l'usager à chaque étape.
+Pour valider le dépôt du signalement, l'usager doit : 
+* Accepter les CGU du service
+* Si **déclarant tiers**, certifier qu'il a le droit de déposer pour le compte de l'occupant
+
+## Confirmation
+Une fois le formulaire validé, une page de confirmation est affichée.
 
 # Formulaire pro BO (🕐 à venir)
 Un formulaire pour les agents est prévu dans la refonte du BO.
