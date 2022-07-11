@@ -7,6 +7,12 @@ Pour éviter le double emploi des solutions, un interfaçage avec Histologe a é
 * Interroger le statut des dossiers du sas PourMesDossiers
 * Mettre à jour le signalement sur Histologe en y ajoutant des suivis automatiques à partir des infos récupérées sur PourMesDossiers
 
+### Partenaires concernés
+Esabora est utilisé par 3 partenaires : 
+* Le SCHS de Pau (64)
+* Le SCHS de Grasse (06)
+* Le SCHS de Lille (59) - en test
+
 ## Création d'un dossier dans le sas Esabora
 1. Création du signalement sur Histologe
 2. Affectation du signalement au SCHS utilisant Esabora
