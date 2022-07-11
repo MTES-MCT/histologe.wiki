@@ -67,7 +67,7 @@ Les éléments renseignés dans le formulaire permettent de calculer la **critic
 * Chaque niveau de criticité est associé à un chiffre : moyen = 1, mauvais = 2, très mauvais = 3
 * La criticité d'un problème ("score de criticité") est donc : Niveau de criticité x Coefficient de pondération du critère d'habitabilité
 * La formule de criticité permet de déterminer la gravité relative de la situation d'un usager/occupant : 
-** Σ(score criticité/score possible max )x1.1 si enfant**
+**Σ(score criticité/score criticité possible max ) x1.1 si enfant**
 
 # Formulaire pro BO (🕐 à venir)
 Un formulaire pour les agents est prévu dans la refonte du BO.
