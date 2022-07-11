@@ -17,7 +17,7 @@ Esabora est utilisé par 3 partenaires :
 
 ## Création d'un dossier dans le sas Esabora
 1. Création du signalement sur Histologe
-2. Affectation du signalement au SCHS utilisant Esabora
+2. Affectation du signalement au SCHS
 3. Création du dossier dans le sas Esabora
     1. Validé : dossier importé
     2. Non validé : dossier non importé 
