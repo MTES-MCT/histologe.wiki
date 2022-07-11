@@ -5,7 +5,7 @@
 * [Territoires et partenaires](/MTES-MCT/histologe/wiki/Territoires-et-partenaires)
 * [Embarquement et déploiement](/MTES-MCT/histologe/wiki/Embarquement-et-d%C3%A9ploiement)
 
-### 🗂 Organisation
+### 🗂 Organisation interne
 * [Equipe](/MTES-MCT/histologe/wiki/Equipe)
 * [Rituels](/MTES-MCT/histologe/wiki/Rituels)
 * [Sprint](/MTES-MCT/histologe/wiki/Sprint)
