@@ -12,7 +12,7 @@ Les canaux dédiés au projet sont les suivants :
 * [startup - Histologe](https://mattermost.incubateur.net/betagouv/channels/startup-histologe) : pour les échanges avec les instances porteuses du projet Histologe, autour du board, du budget, etc.
 
 ### Visio
-Deux outils de visio sont utilisées : Microsoft Teams et Google Meet.
+Deux outils de visio sont utilisés : Microsoft Teams et Google Meet.
 Les liens des visio sont dans les événements sur l'agenda partagé.
 
 ### Agenda partagé
