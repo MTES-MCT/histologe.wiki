@@ -21,7 +21,7 @@ La politique de l'habitat est complexe et comprend de nombreux acteurs aussi bie
 
 ## Politique et réglementation
 La lutte contre le mal-logement est une problématique interministérielle portée par le PNLHI (pôle national de lutte contre l'habitat indigne).
-<br>Le PNLHI est un pôle interministériel, constitué au sein de la DHUP, elle-même intégrée au sein de la DGALN du Ministère de la transition écologique <br>et de la Cohésion des territoires.
+<br>Le PNLHI est un pôle interministériel, constitué au sein de la DHUP, elle-même intégrée au sein de la DGALN du Ministère de la transition écologique et de la Cohésion des territoires.
 
 A un niveau territorial, des PDLHI (pôle départemental de lutte contre l'habitat indigne) sont chargés d'organiser et porter la politique publique concernant le mal-logement sur chaque département. Histologe est donc une initiative portée par le PNLHI et, de facto, par les PDLHI.
 
