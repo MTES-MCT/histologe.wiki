@@ -48,7 +48,7 @@ L'usager peut être :
 
 ## Objectif
 La plateforme permet à n'importe quel usager de déposer un signalement concernant ses problèmes de logement.
-Les signalements sont enregistrés sur la plateforme et traité par les partenaires au sein d'un territoire.
+Les signalements sont enregistrés sur la plateforme et traités par les partenaires au sein d'un territoire.
 L'objectif est de cibler rapidement le ou les partenaires pertinents pour résoudre la situation. Histologe doit donc permettre de recenser les situations de mal-logement sur un territoire, d'en accélérer la prise en charge et la résolution.
 
 ## Organisation
