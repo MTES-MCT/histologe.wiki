@@ -52,7 +52,7 @@ Pour ajouter un document à un suivi, il faut que le document soit préalablemen
 ## 5. Clôture
 L'agent accède au suivi et clique sur **clôturer**
 <br>L'agent sélectionne un motif de clôture dans la liste puis renseigne un suivi de clôture.
-<br>Le signalement est clôturer pour le partenaire.
+<br>Le signalement est clôturé pour le partenaire.
 <br>L'affectation passe à _en attente_ pour ce partenaire.
 <br>Il est possible de rouvrir le signalement.
 <br>Quand tous les partenaires affectés ont clôturé un signalement, le statut du signalement change en _fermé_
