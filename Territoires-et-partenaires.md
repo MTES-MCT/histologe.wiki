@@ -75,11 +75,14 @@ Rôle et enjeux des DDT
 ### ARS
 Rôle et enjeux du réseau des ARS
 
+### CAF
+Rôle et enjeux du réseau des CAF
+
 ### SCHS
-Rôle et enjeux du réseau des ARS
+Rôle et enjeux du réseau des SCHS
 
 ### Communes
-Rôle et enjeux du réseau des ARS
+Rôle et enjeux du réseau des Communes
 
 ### PIG / OPAH
 Expliquer principe des collectivités organisées en PIG ou OPAH
