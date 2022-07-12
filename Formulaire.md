@@ -69,7 +69,7 @@ Les éléments renseignés dans le formulaire permettent de calculer la **critic
   * mauvais = 2, 
   * très mauvais = 3
 * La criticité d'un problème ("score de criticité") est donc : ``Niveau de gravité x Coefficient de pondération du critère d'habitabilité (désordre)``
-* La formule de criticité permet de déterminer la gravité relative de la situation d'un usager/occupant : 
+* La formule de criticité permet de déterminer la criticité de la situation d'un usager/occupant : 
 <br>``Σ(score criticité/score criticité max ) x1.1 si enfant``
 <br> la présence d'enfant est un facteur aggravant d'où la surpondération prévue dans le calcul
 
