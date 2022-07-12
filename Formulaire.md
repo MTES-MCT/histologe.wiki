@@ -64,7 +64,7 @@ Une fois le formulaire validé, une page de confirmation est affichée.
 Les éléments renseignés dans le formulaire permettent de calculer la **criticité du signalement**.
 * Chaque "critère d'habitabilité" (désordre) est associé à un coefficient de pondération (entre 1 et 8, selon son importance)
 * Pour chaque "critère d'habitabilité" sélectionné, l'usager indique un niveau de gravité : état moyen, mauvais ou très mauvais.
-* Chaque niveau de criticité est associé à un chiffre : 
+* Chaque niveau de gravité est associé à un chiffre : 
   * moyen = 1, 
   * mauvais = 2, 
   * très mauvais = 3
