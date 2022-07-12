@@ -91,7 +91,7 @@ Le schéma ci-dessous explique l'organisation de la plateforme unique.
   * Une ou des photos
   * Une ou des pièces jointes
   * Un ou plusieurs DPE
-  * Une ou de étiquettes
+  * Une ou des étiquettes
   * Une ou des affectations
   * Un ou des suivis
 
