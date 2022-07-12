@@ -1,5 +1,5 @@
 ## Principe
-[Esabora](https://esabora.com/qui-sommes-nous/) est l'éditeur du logiciel PourMesDossiers une solution de gestion de de dossiers. La solution PourMesDossiers SCHS est utilisée par les SCHS de certains territoires pour gérer des dossiers de signalement.
+[Esabora](https://esabora.com/qui-sommes-nous/) est l'éditeur du logiciel PourMesDossiers, une solution de gestion de de dossiers. La solution PourMesDossiers SCHS est utilisée par les SCHS de certains territoires pour gérer des dossiers de signalement.
 
 Pour éviter le double emploi des solutions, un interfaçage avec Histologe a été effectué par Esabora, basé sur des webservices (WS).
 <br>Les interfaçages permettront de : 
