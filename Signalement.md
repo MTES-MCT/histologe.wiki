@@ -66,4 +66,4 @@ Le responsable de territoire accède au signalement et clique sur **clôturer po
 <br>Le signalement est clôturé pour tous les partenaires
 <br>Une notification est envoyée aux partenaires affectés au signalement
 <br>Le statut du signalement change en _fermé_
-<br>Le responsable de territoire pour rouvrir le signalement pour tous les partenaires
+<br>Le responsable de territoire peut rouvrir le signalement pour tous les partenaires
