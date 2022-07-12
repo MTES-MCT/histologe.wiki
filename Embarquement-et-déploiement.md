@@ -1,2 +1,2 @@
 Si l'ouverture de la plateforme numérique sur un territoire est simple et rapide, les processus d'embarquement et de déploiements se déroulent sur plusieurs mois et se font par étapes. 
-Détailler le processus d'embarquement (grille d'affectation, déploiement, etc.)
+<br>Détailler le processus d'embarquement (grille d'affectation, déploiement, etc.)
