@@ -33,7 +33,7 @@ Si l'action contient un formulaire : préciser la nature des champs et s'ils son
 * Décrire le résultat attendu
 * Ajouter des captures d'écran qui illustrent le problème
 * Indiquer le nom et la version du navigateur utilisé
-* Le cas échéant, indiquer de quel(s) partenaire(s) vient le retour
+* Le cas échéant, indiquer de quel(s) partenaire(s) (territoire et rôle) vient le retour
 
 ### Labels disponibles
 Des [labels](https://github.com/MTES-MCT/histologe/labels) sont disponibles pour mieux trier les issues : 
