@@ -27,6 +27,6 @@
 * [ORTHI](/MTES-MCT/histologe/wiki/ORTHI)
 * [Numéro d'invariant](/MTES-MCT/histologe/wiki/Invariant)
 * [Liste bailleurs](/MTES-MCT/histologe/wiki/Liste-bailleurs)
-* [APIs](/MTES-MCT/histologe/wiki/APIs)
+* [API Histologe](/MTES-MCT/histologe/wiki/API-Histologe)
 * [Zéro logement vacant](/MTES-MCT/histologe/wiki/Z%C3%A9ro-logement-vacant)
 * [Dossier Facile](/MTES-MCT/histologe/wiki/Dossier-facile)
