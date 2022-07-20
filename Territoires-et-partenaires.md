@@ -47,6 +47,12 @@ La lutte contre l'habitat indigne se base sur plusieurs réglementations :
   * [Articles L.123-1 à 4 : sécurité des hôtels et des hôtels meublés](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006158994/#LEGISCTA000041587890)
   * [Article L.123-3 : sécurité des établissements recevant du public (ERP) utilisés aux fins d’hébergement](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041587859)
 
+### Logement insalubre
+Textes de loi et référence concernant [l'habitat insalubre](https://www.service-public.fr/particuliers/vosdroits/F16158#:~:text=De%20quoi%20s'agit%2Dil,peut%20rendre%20un%20logement%20insalubre.)
+* [Code de la santé publique : article L1331-22](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042343117) - Définition
+* [Code de la construction et de l'habitation : articles L511-1 à L511-22](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006143582/#LEGISCTA000042342702) - Procédure et sanction
+* [Code de la construction et de l'habitation : articles R511-1 à R511-13](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000006145368/#LEGISCTA000042877961) - Procédure et sanction
+
 ## Partenaires nationaux
 Pour s'assurer de l'application de la politique de lutte contre l'habitat indigne, des acteurs nationaux sont incontournables.
 
