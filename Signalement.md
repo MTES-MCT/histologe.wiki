@@ -18,7 +18,7 @@ Le responsable de territoire peut aussi refusé le signalement.
 ### 2. c. Editer un signalement
 Un signalement peut être édité dans les cas suivants : 
 * son statut doit être _en cours_ ou _en attente d'affectation_
-* les administrateurs et les responsables de territoires peuvent éditer
+* les super admin et les responsables de territoires peuvent éditer
 * les autres utilisateurs doivent avoir accepté l'affectation (voir ci-dessous) pour pouvoir éditer
 
 ## 3. Affectation
