@@ -8,12 +8,18 @@ L'usager complète le formulaire sur le Front-Office.
 ## 2. Validation
 Le responsable de territoire consulte le signalement et le valide.
 <br>Une fois validé, il passe en statut _en cours_.
-<br>Il peut désormais être affecté à des partenaires, être modifié, recevoir des suivis et des documents.
+<br>Il peut désormais être affecté à des partenaires, être édité, recevoir des suivis et des documents.
 
 ### 2. b. Refuser un signalement
 Le responsable de territoire peut aussi refusé le signalement.
 <br>Dans ce cas, il renseigne un motif de refus qui est envoyé par email à l'usager.
 <br>Le signalement passe en statut _fermé_.
+
+### 2. c. Editer un signalement
+Un signalement peut être édité dans les cas suivants : 
+* son statut doit être _en cours_ ou _en attente d'affectation_
+* les administrateurs et les responsables de territoires peuvent éditer
+* les autres utilisateurs doivent avoir accepté l'affectation (voir ci-dessous) pour pouvoir éditer
 
 ## 3. Affectation
 Le responsable de territoire choisit les partenaires à qui affecter le signalement dans la liste.
