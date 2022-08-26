@@ -17,7 +17,7 @@
 * [Parcours du signalement](/MTES-MCT/histologe/wiki/Signalement)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
-* [Statistiques](/MTES-MCT/histologe/wiki/statistiques
+* [Statistiques](/MTES-MCT/histologe/wiki/statistiques)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
 
 ### ⚙️ Technique
