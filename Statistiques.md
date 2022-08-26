@@ -39,18 +39,18 @@ Un [prototype interactif](https://xd.adobe.com/view/5d841ce9-b073-4721-95b8-1ea0
 ### Affichage des données absolues
 
 
-| Nom | Description | Rôles concernés
-| :--- | :--- | :---: |
-| Nb. signalements | Le nombre de signalements total, en nombre entier | Tous
-| Criticité moyenne | La moyenne des criticités des signalements, exprimé en pourcentage | Tous
-| Délai validation moy. | Moyenne de la différence entre la date de dépôt du signalement et sa date de validation par un responsable territoire. Exprimé en nombre décimal arrondi au dixième. | Tous
-| Délai clôture moy. | Moyenne de la différence entre la date de dépôt du signalement et le passage du signalement au statut "fermé". Exprimé en nombre décimal arrondi au dixième. | Tous
-| Répartition par partenaire | Tableau reprenant le nombre de signalements par partenaire avec, pour chaque partenaire : le nombre total de signalements, le pourcentage + nombre de signalements en attente, le % + nbr. de signalements en cours, le % + nbr. de signalements clôturés. | SA, Responsable territoire
+| Nom | Description | Type de donnée | Rôles concernés
+| :--- | :--- | :---: | :---: |
+| Nb. signalements | Le nombre de signalements total | Nombre entier | Tous
+| Criticité moyenne | La moyenne des criticités des signalements | Pourcentage arrondi à l'entier | Tous
+| Délai validation moy. | Moyenne de la différence entre la date de dépôt du signalement et sa date de validation par un responsable territoire. | Nombre décimal arrondi au dixième. | Tous
+| Délai clôture moy. | Moyenne de la différence entre la date de dépôt du signalement et le passage du signalement au statut "fermé". | Nombre décimal arrondi au dixième. | Tous
+| Répartition par partenaire | Tableau reprenant le nombre de signalements par partenaire avec, pour chaque partenaire : le nombre total de signalements, le pourcentage + nombre de signalements en attente, le % + nbr. de signalements en cours, le % + nbr. de signalements clôturés. | Nombres entiers et pourcentages arrondis à l'entier | SA, Responsable territoire
 
 ### Affichage des données en graphiques
 
 | Nom | Type de graphique | Description | Rôles concernés
-| :--- | :--- | :--- | :---: |
+| :--- | :---: | :--- | :---: |
 | Nombre total de signalements | Graphique en aires | Nombre de signalements sur une période donnée. | Tous
 | Répartition par statut | Graphique en secteurs (camembert) | Nbr. de signalements par statuts. | Tous
 | Répartition par criticité | Diagramme circulaire (donut) | Nbr. de signalements par score de criticité. Ils sont rassemblés en 4 tranches de criticité : <à 25% / de 25 à 50%   / de 51 à 75% / > à 75% | Tous
