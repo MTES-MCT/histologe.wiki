@@ -54,7 +54,7 @@ Un [prototype interactif](https://xd.adobe.com/view/5d841ce9-b073-4721-95b8-1ea0
 | Nombre total de signalements | Graphique en aires | Nombre de signalements sur une période donnée. | Tous
 | Répartition par statut | Graphique en secteurs (camembert) | Nbr. de signalements par statuts. | Tous
 | Répartition par criticité | Diagramme circulaire (donut) | Nbr. de signalements par score de criticité. Ils sont rassemblés en 4 tranches de criticité : <à 25% / de 25 à 50%   / de 51 à 75% / > à 75% | Tous
-| Visite effectuée | Diagramme circulaire (donut) | Nbr. de signalements en fonction du statut de la visite
+| Visite effectuée | Diagramme circulaire (donut) | Nbr. de signalements en fonction du statut de la visite | Tous
 | Répartition par famille de désordres | Diagramme en bâtons | Nombre de signalements par catégorie de désordres (cf. les catégories sur le formulaire FO) | Tous
 | Désordres les plus renseignés | Diagramme en bâtons | Le nombre de signalements pour les 5 critères les plus renseignés sur la période (du grand au plus petit) | Tous
 
