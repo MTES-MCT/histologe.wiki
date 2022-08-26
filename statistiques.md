@@ -22,7 +22,7 @@ En fonction du rôle de l'utilisateur, les statistiques affichées ne concernent
 Des filtres sont mis à disposition des utilisateurs. Ils varient en fonction du rôle.
 | Filtre | Description | Par défaut | Rôles concernés
 | :--- | :--- | :---: | :---: 
-| Territoire | Liste les territoires déployés (par ordre alphabétique) | Aucun sélectionné | SA[^1]
+| Territoire | Liste les territoires déployés (par ordre alphabétique) | Aucun sélectionné | SA (Super Admin)
 | Communes | Liste les communes du territoire par ordre alphabétique. Si SA, on affiche toutes les communes de tous les territoires. | Toutes sélectionnées | Tous
 | Statut | Permet de filtrer en fonction du statut du signalement | "Tous" sélectionné | Tous
 | Etiquettes | Liste des étiquettes disponibles sur les signalements pour un territoire. Si SA, on affiche toutes les étiquettes | Aucune sélectionnée | Tous
@@ -58,4 +58,3 @@ Un [prototype interactif](https://xd.adobe.com/view/5d841ce9-b073-4721-95b8-1ea0
 | Répartition par famille de désordres | Diagramme en bâtons | Nombre de signalements par catégorie de désordres (cf. les catégories sur le formulaire FO) | Tous
 | Désordres les plus renseignés | Diagramme en bâtons | Le nombre de signalements pour les 5 critères les plus renseignés sur la période (du grand au plus petit) | Tous
 
-[^1]: Super Admin
