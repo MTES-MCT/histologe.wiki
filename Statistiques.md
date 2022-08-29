@@ -27,7 +27,7 @@ Des filtres sont mis à disposition des utilisateurs. Ils varient en fonction du
 | Statut | Permet de filtrer en fonction du statut du signalement | "Tous" sélectionné | Tous
 | Etiquettes | Liste des étiquettes disponibles sur les signalements pour un territoire. Si SA, on affiche toutes les étiquettes | Aucune sélectionnée | Tous
 | Type | Filtre selon le type de logement public ou privé. Si "logement social" = oui > parc public. Si "logement social" = non > parc privé. Sinon, "non renseigné" | "Tous" sélectionné | Tous
-| Date | Permet de sélectionner une plage de date | Année en cours (du 01/01 au dernier jour du mois précédent celui en cours) | Tous
+| Date | Permet de sélectionner une plage de date | Mois précédent (du premier au dernier jour du mois précédent celui en cours) | Tous
 | Case signalements refusés | Case à cocher permettant de comptabiliser les signalements qui ont été refusés par les responsables de territoire | Décochée | SA, Responsable territoire
 
 Un bouton ***Tout réinitialiser*** permet de remettre tous les filtres à leur état initial et d'actualiser les résultats de la page.
