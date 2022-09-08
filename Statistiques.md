@@ -1,4 +1,4 @@
-# Statistiques
+# Statistiques BO
 
 La page statistiques doit permettre aux utilisateurs de visualiser les statistiques globales de leurs signalements.
 
@@ -58,3 +58,41 @@ Un [prototype interactif](https://xd.adobe.com/view/5d841ce9-b073-4721-95b8-1ea0
 | Répartition par famille de désordres | Diagramme en bâtons | Nombre de signalements par catégorie de désordres (cf. les catégories sur le formulaire FO) | Tous
 | Désordres les plus renseignés | Diagramme en bâtons | Le nombre de signalements pour les 5 critères les plus renseignés sur la période (du grand au plus petit) | Tous
 
+# Statistiques FO
+
+Histologe propose une [page publique](https://histologe.beta.gouv.fr/statistiques) rassemblant ses principales statistiques d'usage.
+Elle est accessible par tous les internautes et référencée sur le site beta.gouv.
+
+## Statistiques globales
+Cette partie reprend toutes les données de la plateforme, tous territoires confondus.
+Elle est composée de : 
+- 4 chiffres absolus
+- Une carte des départements et territoires d'outre mer français
+
+### Données absolues
+| Nom | Description 
+| :--- | :--- 
+| Signalements enregistrés | Nombre total de signalements en BDD, hors signalements supprimés / archivés.
+| Territoires déployés | Nombre de territoires ouverts
+| Taux de prise en charge | Pourcentage de signalements validés par les responsables de territoires.
+| Taux de clôture | Pourcentage de signalements dont le statut est "fermé"
+
+### Carte des départements & TOM
+Une carte reprenant le nombre de signalements par territoire.
+![image](https://user-images.githubusercontent.com/97226289/189116085-13ac7f03-0551-4623-bdc6-a1e9e1653846.png)
+
+La couleur du territoire dépend du nombre de signalements sur le territoires. Il s'agit du nombre total de signalements, hors signalements supprimés / archivés.
+Au survol sur un département (ou tap sur mobile), un tooltip est affiché contenant : 
+- le nom du département, 
+- le numéro de département
+- le nombre de signalements
+
+## Statistiques par territoire
+4 graphiques : 
+- Le nombre de signalements en BDD (hors signalements supprimés / archivés) sur une période donnée
+- La répartition des signalements par statut (nouveau / en cours / fermés)
+- La répartition des signalements par famille de désordres
+- La répartition des signalements clôturés par motif de clôture
+
+Ces graphiques peuvent être mis à jour grâce à un **filtre sur le territoire**.
+Par défaut, le filtre est sur "tous les territoires", reprenant ainsi les chiffres globaux de la plateforme.
