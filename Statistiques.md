@@ -58,6 +58,10 @@ Un [prototype interactif](https://xd.adobe.com/view/5d841ce9-b073-4721-95b8-1ea0
 | Répartition par famille de désordres | Diagramme en bâtons | Nombre de signalements par catégorie de désordres (cf. les catégories sur le formulaire FO) | Tous
 | Désordres les plus renseignés | Diagramme en bâtons | Le nombre de signalements pour les 5 critères les plus renseignés sur la période (du grand au plus petit) | Tous
 
+
+***
+
+
 # Statistiques FO
 
 Histologe propose une [page publique](https://histologe.beta.gouv.fr/statistiques) rassemblant ses principales statistiques d'usage.
@@ -94,5 +98,34 @@ Au survol sur un département (ou tap sur mobile), un tooltip est affiché conte
 - La répartition des signalements par famille de désordres
 - La répartition des signalements clôturés par motif de clôture
 
-Ces graphiques peuvent être mis à jour grâce à un **filtre sur le territoire**.
+On peut leur appliquer un **filtre sur le territoire**
+Il permet de sélectionner un territoire et mettre à jour les données des 4 graphiques ci-dessus.
 Par défaut, le filtre est sur "tous les territoires", reprenant ainsi les chiffres globaux de la plateforme.
+
+Chaque graphique dispose d'un filtre interne permettant de mettre à jour ses propres données et son affichage.
+Il s'agit d'afficher les données de l'année en cours (depuis le 01/01 de l'année en cours), ou les données depuis l'ouverture de la plateforme.
+Par défaut, on affiche les données de l'année en cours.
+
+### Graphique _Signalements déposés_
+* Type de graphique : Graphique en aires
+* Description : Nbr de signalements sur une période donnée
+* Affichage par défaut : Mensuel, depuis le début de l'année 
+* Affichage "total" : Cumul annuel, depuis la création de la plateforme
+
+### Graphique _Statut du signalement_
+* Type de graphique : Graphique en secteurs (camembert)
+* Description : Nbr de signalements sur une période donnée, en fonction de son statut (nouveau / ouvert / fermé)
+* Affichage par défaut : données depuis le début de l'année en cours
+* Affichage "total" : données depuis la création de la plateforme, avec un tooltip détaillant le nombre / an
+
+### Graphique _Motif de clôture_
+* Type de graphique : Diagramme circulaire (donut)
+* Description : Nbr de signalements clôturés sur une période donnée, par motif de clôture (problème résolu, non décence, infraction RSD, Insalubrité, logement décent, locataire parti, logement vendu, autre)
+* Affichage par défaut : données sur les signalements clôturés depuis le début de l'année en cours
+* Affichage "total" : données sur les signalements clôturés depuis la création de la plateforme, avec un tooltip détaillant le nombre / an
+
+### Graphique _Répartition par famille de désordres_
+* Type de graphique : Graphique en barres
+* Description : Nbr de signalements concernés par au moins 1 critère de la famille de désordres
+* Affichage par défaut : graphique en barres simple
+* Affichage "total" : graphique en barres empilées avec une couleur par année
