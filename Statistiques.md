@@ -23,9 +23,9 @@ Des filtres sont mis à disposition des utilisateurs. Ils varient en fonction du
 | Filtre | Description | Par défaut | Rôles concernés
 | :--- | :--- | :---: | :---: 
 | Territoire | Liste les territoires déployés (par ordre alphabétique) | Aucun sélectionné | SA (Super Admin)
-| Communes | Liste les communes du territoire par ordre alphabétique. Si SA, on affiche toutes les communes de tous les territoires. | Toutes sélectionnées | Tous
+| Communes | Liste les communes du territoire par ordre alphabétique. Si SA, filtre bloqué tant que le territoire n'est pas sélectionné. | Toutes sélectionnées | Tous
 | Statut | Permet de filtrer en fonction du statut du signalement | "Tous" sélectionné | Tous
-| Etiquettes | Liste des étiquettes disponibles sur les signalements pour un territoire. Si SA, on affiche toutes les étiquettes | Aucune sélectionnée | Tous
+| Etiquettes | Liste des étiquettes disponibles sur les signalements pour un territoire. Si SA, filtre bloqué tant que le territoire n'est pas sélectionné | Aucune sélectionnée | Tous
 | Type | Filtre selon le type de logement public ou privé. Si "logement social" = oui > parc public. Si "logement social" = non > parc privé. Sinon, "non renseigné" | "Tous" sélectionné | Tous
 | Date | Permet de sélectionner une plage de date (sélection sur la date de création du signalement) | Les 6 derniers mois (jusqu'au mois précédent le mois en cours) | Tous
 | Case signalements refusés | Case à cocher permettant de comptabiliser les signalements qui ont été refusés par les responsables de territoire | Décochée | SA, Responsable territoire
