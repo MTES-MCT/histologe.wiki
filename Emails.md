@@ -29,9 +29,10 @@ Pour les rôles BO, les emails sont envoyés aux utilisateurs selon les conditio
 - l'option "notification" est activé pour le compte.
 ![image](https://user-images.githubusercontent.com/97226289/189960971-9461cc26-826b-4612-ae20-69f1651352c6.png)
 
-Le tableau ci-dessous liste les emails générés par la plateforme, l'action qui les déclenche et leurs destinataires.
+Le tableau ci-dessous liste les emails générés par la plateforme[^1], l'action qui les déclenche et leurs destinataires.
 
-| Email | Déclencheur | Agent (user) | Admin partenaire (AP) | Responsable territoire (RT) | Super Admin (SA) | Commentaire |
+[^1] coucou
+| Email | Déclencheur | User | AP | RT | SA | Commentaire |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **[new_signalement_email.html.twig](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/new_signalement_email.html.twig)** | Nouveau signalement déposé depuis le formulaire | O | O | O | N | /
 | **[affectation_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/affectation_email.html.twig)** | Le partenaire a été affecté au signalement | O | O | O | N | L'email est envoyé au RT uniquement si son partenaire est affecté
