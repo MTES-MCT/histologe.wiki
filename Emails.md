@@ -16,7 +16,7 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
-| **[accuse_reception_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/accuse_reception_email.html.twig)** | Dépôt de signalement depuis le formulaire terminé | Si la valeur "ProprioAverti" est à non, une PJ est jointe à l'accusé de réception |
+| **[accuse_reception_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/accuse_reception_email.html.twig)** | Dépôt de signalement depuis le formulaire terminé | Si la valeur "ProprioAverti" est à non, une PJ est jointe à l'accusé de réception. Dans le cas d'une déclaration par tiers, l'occupant reçoit également l'accusé si son adresse mail est renseignée. |
 | **[validation_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/validation_signalement_email.html.twig)** | Validation du signalement par un Responsable territoire | / |
 | **[refus_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/refus_signalement_email.html.twig)** | Refus du signalement par un RT | L'email contient le motif du refus saisi par le responsable territoire
 |**[nouveau_suivi_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | /
@@ -30,18 +30,18 @@ Pour les rôles BO, les emails sont envoyés aux utilisateurs selon les conditio
 
 ![image](https://user-images.githubusercontent.com/97226289/189960971-9461cc26-826b-4612-ae20-69f1651352c6.png)
 
-Le tableau ci-dessous liste les emails générés par la plateforme[^1], l'action qui les déclenche[^2] et leurs destinataires.
+Le tableau ci-dessous liste les emails générés par la plateforme, l'action qui les déclenche et leurs destinataires.
 
 
 
-| Email | Déclencheur | User | AP | RT | SA | Commentaire |
+| Email | Déclencheur | User | AP* | RT* | SA* | Commentaire |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **[new_signalement_email.html.twig](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/new_signalement_email.html.twig)** | Nouveau signalement déposé depuis le formulaire | O | O | O | N | /
 | **[affectation_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/affectation_email.html.twig)** | Le partenaire a été affecté au signalement | O | O | O | N | L'email est envoyé au RT uniquement si son partenaire est affecté
 | **[nouveau_suivi_signalement_back_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_back_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi
+| **A créer** | Le partenaire a clôturé le signalement pour lui | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi 
+| **A créer** | Le signalement a été clôturé (clôture totale) | O | O | N | N | /
 
-[^1]:Admin partenaire
-
-[^2]: responsable territoire
-
-[^3]: Super Admin
+\* AP : Admin partenaire   
+RT : responsable territoire   
+SA : Super admin
