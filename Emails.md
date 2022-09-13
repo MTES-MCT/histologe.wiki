@@ -2,7 +2,7 @@
 Les emails générés par la plateforme sont envoyés via [Sendinblue](https://my.sendinblue.com/).   
 Différentes actions sur la plateforme (FO & BO) déclenchent l'envoi d'email automatiques.
 
-### Emails d'administration
+## Emails d'administration
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
 | **[login_link_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/login_link_email.html.twig)** | Un utilisateur demande l'activation de son compte | Erreur si le compte n'existe pas sur la plateforme
@@ -10,7 +10,7 @@ Différentes actions sur la plateforme (FO & BO) déclenchent l'envoi d'email au
 | **A créer** | Un compte utilisateur a été supprimé par un admin partenaire ou responsable de territoire | /
 | **[nouveau_mail_front](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_mail_front.html.twig)** | Un internaute a envoyé un message depuis le formulaire de contact | Envoyé à l'équipe Histologe
 
-### Emails pour l'usager
+## Emails pour l'usager
 Après le dépôt de signalement sur la plateforme, différents emails sont envoyés à l'usager.   
 Pendant le traitement de son signalement (après validation), l'usager peut accéder à la page de suivi de son signalement via le lien fourni dans les emails.
 
@@ -23,7 +23,7 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 | **A créer** | Le signalement a été clôturé (clôture totale) | Le motif de clôture saisi est envoyé dans l'email
 
 
-### Emails pour les partenaires
+## Emails pour les partenaires
 Pour les rôles BO, les emails sont envoyés aux utilisateurs selon les conditions suivantes : 
 - le compte est activé
 - l'option "notification" est activé pour le compte.
@@ -31,8 +31,6 @@ Pour les rôles BO, les emails sont envoyés aux utilisateurs selon les conditio
 ![image](https://user-images.githubusercontent.com/97226289/189960971-9461cc26-826b-4612-ae20-69f1651352c6.png)
 
 Le tableau ci-dessous liste les emails générés par la plateforme, l'action qui les déclenche et leurs destinataires.
-
-
 
 | Email | Déclencheur | User | AP* | RT* | SA* | Commentaire |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -42,6 +40,8 @@ Le tableau ci-dessous liste les emails générés par la plateforme, l'action qu
 | **A créer** | Le partenaire a clôturé le signalement pour lui | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi 
 | **A créer** | Le signalement a été clôturé (clôture totale) | O | O | N | N | /
 
-\* AP : Admin partenaire   
-RT : responsable territoire   
-SA : Super admin
+_\* AP : Admin partenaire   _
+_RT : responsable territoire   _
+_SA : Super admin_
+
+### Cas particulier : l'adresse mail générique
