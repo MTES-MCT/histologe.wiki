@@ -27,6 +27,7 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 Pour les rôles BO, les emails sont envoyés aux utilisateurs selon les conditions suivantes : 
 - le compte est activé
 - l'option "notification" est activé pour le compte.
+
 ![image](https://user-images.githubusercontent.com/97226289/189960971-9461cc26-826b-4612-ae20-69f1651352c6.png)
 
 Le tableau ci-dessous liste les emails générés par la plateforme[^1], l'action qui les déclenche[^2] et leurs destinataires.
