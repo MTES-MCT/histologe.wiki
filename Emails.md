@@ -40,8 +40,8 @@ Le tableau ci-dessous liste les emails générés par la plateforme[^1], l'actio
 | **[affectation_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/affectation_email.html.twig)** | Le partenaire a été affecté au signalement | O | O | O | N | L'email est envoyé au RT uniquement si son partenaire est affecté
 | **[nouveau_suivi_signalement_back_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_back_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi
 
-[^1]: Admin partenaire
+[^1]:Admin partenaire
 
-[^2]: Responsable territoire
+[^2]: responsable territoire
 
 [^3]: Super Admin
