@@ -31,7 +31,8 @@ Pour les rôles BO, les emails sont envoyés aux utilisateurs selon les conditio
 
 Le tableau ci-dessous liste les emails générés par la plateforme[^1], l'action qui les déclenche et leurs destinataires.
 
-[^1] coucou
+[^1]: coucou
+
 | Email | Déclencheur | User | AP | RT | SA | Commentaire |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **[new_signalement_email.html.twig](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/new_signalement_email.html.twig)** | Nouveau signalement déposé depuis le formulaire | O | O | O | N | /
