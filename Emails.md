@@ -6,6 +6,7 @@ Différentes actions sur la plateforme (FO & BO) déclenchent l'envoi d'email au
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
 | **[login_link_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/login_link_email.html.twig)** | Un utilisateur demande l'activation de son compte | Erreur si le compte n'existe pas sur la plateforme
+| **A créer** |  Le compte utilisateur a été créé depuis 10 jours et n'a pas été activé | Si des signalements ont été affectés au partenaire, on affiche le compte dans l'email
 | **[lost_pass_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/lost_pass_email.html.twig)** | Un utilisateur demande la réinitialisation de son mot de passe | Erreur si le compte n'existe pas sur la plateforme
 | **A créer** | Un compte utilisateur a été supprimé par un admin partenaire ou responsable de territoire | /
 | **[nouveau_mail_front](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_mail_front.html.twig)** | Un internaute a envoyé un message depuis le formulaire de contact | Envoyé à l'équipe Histologe
@@ -40,8 +41,21 @@ Le tableau ci-dessous liste les emails générés par la plateforme, l'action qu
 | **A créer** | Le partenaire a clôturé le signalement pour lui | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi 
 | **A créer** | Le signalement a été clôturé (clôture totale) | O | O | N | N | /
 
-_\* AP : Admin partenaire   _
-_RT : responsable territoire   _
+_\* AP : Admin partenaire_   
+_RT : responsable territoire_   
 _SA : Super admin_
 
 ### Cas particulier : l'adresse mail générique
+
+Pour l'entité partenaire, il est possible de définir une adresse email générique 
+
+![image](https://user-images.githubusercontent.com/97226289/190147176-ef53fc14-9d8b-4ab7-94b5-0786d3f449df.png)
+
+L'email générique renseigné pour un partenaire n'est rattaché à aucun compte utilisateur.  
+Si **une adresse mail générique est renseignée** pour le partenaire, on applique la règle : _tous les emails destinés aux partenaires sont envoyé à l'adresse mail générique_, même dans les cas suivants :
+- Tous les comptes du partenaire ont renseigné "Non" pour recevoir les emails
+- Tous les comptes du partenaire ont renseigné "Oui" pour recevoir les emails -> Cela signifie qu'une même personne peut potentiellement recevoir 2 fois le même email.
+- Si tous les comptes du partenaire ont le statut "Inactif"
+
+Si **aucune adresse mail générique n'est renseignée** pour le partenaire, on applique la règle : _il faut obligatoirement qu'au moins 1 compte utilisateur du partenaire accepte de recevoir les emails_
+
