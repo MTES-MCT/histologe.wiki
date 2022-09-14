@@ -9,6 +9,7 @@ Différentes actions sur la plateforme (FO & BO) déclenchent l'envoi d'email au
 | **A créer** |  Le compte utilisateur a été créé depuis 10 jours et n'a pas été activé | Si des signalements ont été affectés au partenaire, on affiche le compte dans l'email
 | **[lost_pass_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/lost_pass_email.html.twig)** | Un utilisateur demande la réinitialisation de son mot de passe | Erreur si le compte n'existe pas sur la plateforme
 | **A créer** | Un compte utilisateur a été supprimé par un admin partenaire ou responsable de territoire | /
+| **A créer** | Un compte utilisateur a été transféré sur un autre partenaire par un responsable de territoire |
 | **[nouveau_mail_front](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_mail_front.html.twig)** | Un internaute a envoyé un message depuis le formulaire de contact | Envoyé à l'équipe Histologe
 
 ## Emails pour l'usager
