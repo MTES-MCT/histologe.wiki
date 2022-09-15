@@ -15,6 +15,8 @@ Actuellement, Histologe est déployé sur les territoires suivants :
 - 71 : [Saône-et-Loire](https://habitatindigne71.histologe.fr/)
 - 81 : [Tarn](https://habitatindigne81.histologe.fr/)
 - 2A : [Corse-du-Sud](https://signalicasa.histologe.fr/)
+- 69 : [Rhône](https://rhone69.histologe.fr/)
+
 
 # Politique de lutte contre l'habitat indigne
 La politique de l'habitat est complexe et comprend de nombreux acteurs aussi bien au niveau national que territorial. 
