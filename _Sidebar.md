@@ -36,4 +36,4 @@
 * [Présentation et principes](/MTES-MCT/histologe/wiki/Pr%C3%A9sentation-et-principes)
 * [Connexion et activation](/MTES-MCT/histologe/wiki/Connexion-et-activation)
 * [BO - Gestion des signalements](/MTES-MCT/histologe/wiki/Gestion-des-signalements-BO)
-* [BO - Gestion des entreprises]
+* [BO - Gestion des entreprises](/MTES-MCT/histologe/wiki/Gestion-des-entreprises)
