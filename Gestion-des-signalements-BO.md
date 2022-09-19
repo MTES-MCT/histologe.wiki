@@ -1,7 +1,7 @@
 # Listing des signalements 
 Dans le listing des signalements, l'admin a les mêmes infos que l'entreprise, ainsi que des options de recherche et actions supplémentaires qui sont détaillées dans cette page.
 
-**Accès : **
+**Accès :**
 - En cliquant sur l'item "signalements" dans le menu
 - En cliquant sur le widget dans le dashboard
 
