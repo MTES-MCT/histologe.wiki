@@ -117,6 +117,7 @@ Par défaut, on affiche les données de l'année en cours.
 * Description : Nbr de signalements sur une période donnée, en fonction de son statut (nouveau / ouvert / fermé)
 * Affichage par défaut : données depuis le début de l'année en cours
 * Affichage "total" : données depuis la création de la plateforme, avec un tooltip détaillant le nombre / an
+**NB :** on ne compte pas les signalements refusés
 
 ### Graphique _Motif de clôture_
 * Type de graphique : Diagramme circulaire (donut)
