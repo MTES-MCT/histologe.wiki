@@ -37,3 +37,4 @@
 * [Connexion et activation](/MTES-MCT/histologe/wiki/Connexion-et-activation)
 * [BO - Gestion des signalements](/MTES-MCT/histologe/wiki/Gestion-des-signalements-BO)
 * [BO - Gestion des entreprises](/MTES-MCT/histologe/wiki/Gestion-des-entreprises)
+* [BO - Gestion des fiches employés](/MTES-MCT/histologe/wiki/Gestion-des-fiches-employes)
