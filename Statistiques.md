@@ -123,14 +123,14 @@ Par défaut, on affiche les données de l'année en cours.
 ### Graphique _Motif de clôture_
 * Type de graphique : Diagramme circulaire (donut)
 * Description : Nbr de signalements clôturés sur une période donnée, par motif de clôture (voir liste)
-    * Problème résolu (couleur : #21AB8E - $green-menthe-moon-652)
-    * Non décence (couleur : #E4794A - $orange-terre-battue)
-    * Infraction RSD (couleur : #A558A0 - $purple-glycine-main-494)
-    * Insalubrité (couleur : #CE0500 - $error)
-    * Logement décent (couleur : #00A95F - $green-emeraude-main-632)
-    * Locataire parti (couleur : #000091 - $blue-france-sun-113)
-    * Logement vendu (couleur : #417DC4 - $blue-cumulus-main-526)
-    * Autre (couleur : #CACAFB - $blue-france-850)
+    * Problème résolu : _#21AB8E - $green-menthe-moon-652_
+    * Non décence : _#E4794A - $orange-terre-battue_
+    * Infraction RSD : _#A558A0 - $purple-glycine-main-494_
+    * Insalubrité : _#CE0500 - $error_
+    * Logement décent : _#00A95F - $green-emeraude-main-632_
+    * Départ occupant (anciennement "Locataire parti") : _#000091 - $blue-france-sun-113_
+    * Logement vendu : _#417DC4 - $blue-cumulus-main-526_
+    * Autre : _#CACAFB - $blue-france-850_
 * Affichage par défaut : données sur les signalements clôturés depuis le début de l'année en cours
 * Affichage "total" : données sur les signalements clôturés depuis la création de la plateforme, avec un tooltip détaillant le nombre / an
 
