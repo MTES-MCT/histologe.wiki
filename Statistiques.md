@@ -57,6 +57,7 @@ Un [prototype interactif](https://xd.adobe.com/view/5d841ce9-b073-4721-95b8-1ea0
 | Visite effectuée | Diagramme circulaire (donut) | Nbr. de signalements en fonction du statut de la visite | Tous
 | Répartition par famille de désordres | Diagramme en bâtons | Nombre de signalements par catégorie de désordres (cf. les catégories sur le formulaire FO) | Tous
 | Désordres les plus renseignés | Diagramme en bâtons | Le nombre de signalements pour les 5 critères les plus renseignés sur la période (du grand au plus petit) | Tous
+| Motifs de clôture | Diagramme circulaire (donut) | Nbr. de signalements par motif de clôture. On compte donc seulement les signalements dont le statut est "fermé". Il existe 8 motifs de clôture: Problème résolu, Non décence, Infraction RSD, Insalubrité, Logement décent, Départ occupant (anciennement "Locataire parti"), Logement vendu, Autre. | Tous
 
 
 ***
