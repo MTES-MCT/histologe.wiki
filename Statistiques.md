@@ -77,6 +77,7 @@ Elle est composée de :
 ### Données absolues
 | Nom | Description 
 | :--- | :--- 
+| Foyers sortis du mal-logement | Nombre total de résolutions ayant pour motif "problème résolu"
 | Signalements enregistrés | Nombre total de signalements en BDD, hors signalements supprimés / archivés.
 | Territoires déployés | Nombre de territoires ouverts
 | Taux de prise en charge | Pourcentage de signalements validés par les responsables de territoires.
