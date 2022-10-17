@@ -51,13 +51,13 @@ Avoir un compte admin actif sur la plateforme
   a. J'accède à la page entreprise
 4. Je clique sur le bouton "créer une entreprise"
 5. Je remplis les champs demandés dans la side modale 
+**NB : les champs sont obligatoires sauf mention contraire**
     - Nom / raison sociale
     - Numéro SIRET
     - Téléphone
     - Numéro de label
     - Email
     - Territoires d'intervention
-**NB : les champs sont obligatoires sauf mention contraire**
 6. Clic sur "valider"
 
 #### Conséquences
