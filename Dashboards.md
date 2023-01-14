@@ -4,8 +4,12 @@ Chaque rôle a des objectifs différents :
 - [Le responsable territoire](https://github.com/MTES-MCT/histologe/wiki/Dashboards#tableau-de-bord-responsable-territoire) : veut piloter son territoire et suivre l'activité de ses partenaires
 - [Le super admin](https://github.com/MTES-MCT/histologe/wiki/Dashboards#tableau-de-bord-super-admin) : veut avoir une vision globale de tous les territoires
 
+Les maquettes sont [dispo ici](https://xd.adobe.com/view/788436dd-5c75-46d0-a1b8-790f1a120e29-2dd7/)
+
 ## Tableau de bord Agent
 **Les infos concernent uniquement les signalements affectés au partenaire**
+
+![Dashboard - Agent](https://user-images.githubusercontent.com/97226289/212469379-f82f491d-cd64-497a-89d9-0b1a651b9c84.png)
 
 ### Bandeau statistiques (non cliquable) : 
 - Nombre de nouveaux signalements affectés = affectations statut nouveau
@@ -47,6 +51,8 @@ Sous titre : Bienvenue sur votre tableau de bord !
 
 ## Tableau de bord Responsable territoire
 **Les infos concernent uniquement les signalements du territoire**
+
+![Dashboard - RT](https://user-images.githubusercontent.com/97226289/212469387-e781f65f-a4d3-4021-9b55-744d2afd7222.png)
 
 ### Bandeau statistiques (non cliquable) : 
 - Nombre de nouveaux signalements = signalements statut nouveau sur le territoire
@@ -118,6 +124,8 @@ Par défaut :
 
 ## Tableau de bord Super Admin
 **Les infos concernent tous les signalements de tous les territoires**
+
+![Dashboard - Super Admin](https://user-images.githubusercontent.com/97226289/212469395-58b97f2c-ff8b-4f7c-806d-e01b277a249f.png)
 
 ### Bandeau statistiques (non cliquable) : 
 - Nombre de nouveaux signalements = signalements statut nouveau
