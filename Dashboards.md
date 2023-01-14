@@ -1,8 +1,8 @@
 Le tableau de bord permet à l'utilisateur de suivre son activité et d'accéder rapidement aux signalements nécessitant son intervention.     
 Chaque rôle a des objectifs différents : 
-- L'agent & l'admin partenaire : veut piloter les signalements dont il est en charge pour son partenaire
-- Le responsable territoire : veut piloter son territoire et suivre l'activité de ses partenaires
-- Le super admin : veut avoir une vision globale de tous les territoires
+- [L'agent & l'admin partenaire](https://github.com/MTES-MCT/histologe/wiki/Dashboards#tableau-de-bord-agent) : veut piloter les signalements dont il est en charge pour son partenaire
+- [Le responsable territoire](https://github.com/MTES-MCT/histologe/wiki/Dashboards#tableau-de-bord-responsable-territoire) : veut piloter son territoire et suivre l'activité de ses partenaires
+- [Le super admin](https://github.com/MTES-MCT/histologe/wiki/Dashboards#tableau-de-bord-super-admin) : veut avoir une vision globale de tous les territoires
 
 ## Tableau de bord Agent
 **Les infos concernent uniquement les signalements affectés au partenaire**
