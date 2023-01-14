@@ -83,7 +83,7 @@ Sous titre : Bienvenue sur votre tableau de bord !
 
 ### Tableaux d'info
 
-**Affectations des partenaires**
+**Affectations des partenaires**     
 ➡️ Permet d'identifier les partenaires qui ne répondent pas aux affectations et les partenaires mal affectés (avec beaucoup de refus)
 
 | Colonne | Description | Type | Tri
@@ -99,7 +99,7 @@ Par défaut :
 - Une pagination permet de naviguer dans les résultats du tableau
 - Si pas de données on affiche la mention "Aucun résultat"
 
-**Signalements acceptés mais sans suivi**
+**Signalements acceptés mais sans suivi**     
 ➡️ Permet d'identifier les partenaires qui ne renseignent pas ou peu de suivi sur leurs signalements
 
 | Colonne | Description | Type | Tri
@@ -161,7 +161,7 @@ Par défaut, le filtre est sur "territoire" qui affiche les infos pour tous les 
     - Compteur : mis à jour à la visite de la page signalement
     - Couleur compteur : bleu info
 
-**Signalements sur les territoires**
+**Signalements sur les territoires**     
 ➡️ Permet d'identifier les territoires qui ne gèrent pas les signalements entrant et / ou ne les affectent pas
 
 | Colonne | Description | Type | Tri
@@ -177,7 +177,7 @@ Par défaut :
 - Une pagination permet de naviguer dans les résultats du tableau
 - Si pas de données on affiche la mention "Aucun résultat"
 
-**Affectations des partenaires**
+**Affectations des partenaires**     
 ➡️ Permet d'identifier les partenaires qui ne répondent pas aux affectations et les partenaires mal affectés (avec beaucoup de refus)
 
 | Colonne | Description | Type | Tri
