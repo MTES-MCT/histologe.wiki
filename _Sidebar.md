@@ -15,6 +15,9 @@
 * [Principes](/MTES-MCT/histologe/wiki/Principes)
 * [Formulaire](/MTES-MCT/histologe/wiki/Formulaire)
 * [Parcours du signalement](/MTES-MCT/histologe/wiki/Signalement)
+
+#### 💼 Back-office
+* [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
 * [Statistiques](/MTES-MCT/histologe/wiki/Statistiques)
