@@ -125,7 +125,7 @@ Par défaut :
 ## Tableau de bord Super Admin
 **Les infos concernent tous les signalements de tous les territoires**
 
-![Dashboard - Super Admin](https://user-images.githubusercontent.com/97226289/212469395-58b97f2c-ff8b-4f7c-806d-e01b277a249f.png)
+![Dashboard - Super Admin](https://user-images.githubusercontent.com/97226289/214123211-61e27f16-b8cf-4b8d-8203-35d151f1d2a5.png)
 
 ### Bandeau statistiques (non cliquable) : 
 - Nombre de nouveaux signalements = signalements statut nouveau
@@ -201,3 +201,13 @@ Par défaut :
 - Le nb de résultats est indiqué sous le tableau
 - Une pagination permet de naviguer dans les résultats du tableau
 - Si pas de données on affiche la mention "Aucun résultat"
+
+**Connexions ESABORA**     
+➡️ Tableau à titre informatif. Permet d'identifier les signalements sur lesquels la connexion Esabora est faite pour éventuellement débugger.
+
+| Colonne | Description | Type | Tri
+| :--- | :--- | :--: | :---
+| Référence | Référence du signalement | Texte | Possible du plus récent au plus ancien
+| Dernière synchro. | Date de la dernière synchronisation Esabora | Date DD/MM/YYYY | Plus récent au plus ancien
+| Partenaire | Nom du partenaire | Texte | Possible par ordre alphabétique / inversé
+| Statut | Statut de la connexion Esabora | Label | Possible par statut
