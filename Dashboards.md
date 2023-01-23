@@ -213,3 +213,10 @@ Par défaut :
 | Dernière synchro. | Date de la dernière synchronisation Esabora | Date DD/MM/YYYY | Plus récent au plus ancien
 | Partenaire | Nom du partenaire | Texte | Possible par ordre alphabétique / inversé
 | Statut | Statut de la connexion Esabora | Label | Possible par statut
+
+Par défaut : 
+- On affiche 5 lignes
+- les signalements affichés sont classés par référence (de la plus récente à la plus ancienne)
+- Le nb de résultats est indiqué sous le tableau
+- Une pagination permet de naviguer dans les résultats du tableau
+- Si pas de données on affiche la mention "Aucun résultat"
