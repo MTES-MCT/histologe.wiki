@@ -169,6 +169,8 @@ Par défaut, le filtre est sur "territoire" qui affiche les infos pour tous les 
     - Compteur : mis à jour à la visite de la page signalement
     - Couleur compteur : bleu info
 
+### Tableaux d'info
+
 **Signalements sur les territoires**     
 ➡️ Permet d'identifier les territoires qui ne gèrent pas les signalements entrant et / ou ne les affectent pas
 
