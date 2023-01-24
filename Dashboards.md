@@ -9,7 +9,7 @@ Les maquettes sont [dispo ici](https://xd.adobe.com/view/788436dd-5c75-46d0-a1b8
 ## Tableau de bord Agent
 **Les infos concernent uniquement les signalements affectés au partenaire**
 
-![Dashboard - Agent](https://user-images.githubusercontent.com/97226289/212469379-f82f491d-cd64-497a-89d9-0b1a651b9c84.png)
+![Dashboard - Agent](https://user-images.githubusercontent.com/97226289/214263883-d46a2d08-770e-4fc5-8189-6f944838af93.png)
 
 ### Bandeau statistiques (non cliquable) : 
 - Nombre de nouveaux signalements affectés = affectations statut nouveau
@@ -43,6 +43,8 @@ Sous titre : Bienvenue sur votre tableau de bord !
 ## Tableau de bord Admin partenaire
 **Les infos concernent uniquement les signalements affectés au partenaire**
 
+![Dashboard - admin partenaire](https://user-images.githubusercontent.com/97226289/214263957-68f213d3-613a-4a47-a7b7-61b521af7c4e.png)
+
 ➡️ Idem à l'agent avec 2 infos supplémentaires dans le bandeau statistiques : 
 - Nombre de comptes actifs au sein du partenaire
 - Nombre de comptes inactifs au sein du partenaire
@@ -52,7 +54,7 @@ Sous titre : Bienvenue sur votre tableau de bord !
 ## Tableau de bord Responsable territoire
 **Les infos concernent uniquement les signalements du territoire**
 
-![Dashboard - RT](https://user-images.githubusercontent.com/97226289/212469387-e781f65f-a4d3-4021-9b55-744d2afd7222.png)
+![Dashboard - RT](https://user-images.githubusercontent.com/97226289/214264006-d7365248-07eb-471c-b24e-d32bedfbbcf4.png)
 
 ### Bandeau statistiques (non cliquable) : 
 - Nombre de nouveaux signalements = signalements statut nouveau sur le territoire
@@ -125,7 +127,7 @@ Par défaut :
 ## Tableau de bord Super Admin
 **Les infos concernent tous les signalements de tous les territoires**
 
-![Dashboard - Super Admin](https://user-images.githubusercontent.com/97226289/214123211-61e27f16-b8cf-4b8d-8203-35d151f1d2a5.png)
+![Dashboard - Super Admin](https://user-images.githubusercontent.com/97226289/214264048-95f7c84c-0aaf-4e46-86f2-37704b015e99.png)
 
 ### Bandeau statistiques (non cliquable) : 
 - Nombre de nouveaux signalements = signalements statut nouveau
