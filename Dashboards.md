@@ -16,7 +16,9 @@ Les maquettes sont [dispo ici](https://xd.adobe.com/view/788436dd-5c75-46d0-a1b8
 - Nombre de signalements en cours = signalement en cours avec affectation acceptée
 - Nombre de signalements fermés = signalements avec statut clôturés pour le partenaire
 - Nombre de signalements refusés = signalements pour lesquelles le partenaire a refusé l'affectation
-- Nombre de suivis moyens = moy. du nb. de suivis renseignés par le partenaire sur ses signalements à l'affectation acceptée
+- Nombre de suivis moyens = moy. du nb. de suivis non automatiques (partenaires & usagers) sur ses signalements à l'affectation acceptée
+- Nombre de suivis partenaires : total de suivis non automatiques renseignés par des partenaires sur le BO, sur ses signalements à l'affectation acceptée
+- Nombre de suivis usagers : total de suivis non automatiques renseignés par les usagers depuis leur page de suivi, sur ses signalements à l'affectation acceptée
 
 Titre de la page : Bonjour {prénom}     
 Sous titre : Bienvenue sur votre tableau de bord ! 
@@ -61,7 +63,9 @@ Sous titre : Bienvenue sur votre tableau de bord !
 - Nombre de signalements en cours = signalements statut en cours sur le territoire
 - Nombre de signalements fermés = signalements statut fermé sur le territoire
 - Nombre de signalements refusés = signalements statut refusé sur le territoire
-- Nombre de suivis moyens = moy. du nb. de suivis renseignés par tous les partenaires sur les signalements acceptés du territoire
+- Nombre de suivis moyens = moy. du nb. de suivis non automatiques (partenaires & usagers) sur les signalements acceptés du territoire
+- Nombre de suivis partenaires : total de suivis non automatiques renseignés par des partenaires sur le BO, sur les signalements acceptés du territoire
+- Nombre de suivis usagers : total de suivis non automatiques renseignés par les usagers depuis leur page de suivi, sur les signalements acceptés du territoire
 - Nombre de comptes actifs au sein de tous les partenaires du territoire
 - Nombre de comptes inactifs au sein tous les partenaires du territoire
 
@@ -78,7 +82,7 @@ Sous titre : Bienvenue sur votre tableau de bord !
     - Compteur : nb de signalements avec nouveau suivi -> mis à jour à la visite de la page signalement (même système que pour les notifs)
     - Couleur compteur : bleu info
 - **Sans suivi** : 
-    - Accès : Listing des signalement filtré sur les signalements sans nouveau suivi non-automatique depuis 30 jours ou plus
+    - Accès : Listing des signalement filtré sur les signalements sans nouveau suivi non automatique depuis 30 jours ou plus
     - Compteur : Nb de signalements sans suivi -> mis à jour quand nouveau signalement
     - Couleur compteur : bleu info
 - **Clôtures partenaires** : 
@@ -134,7 +138,9 @@ Par défaut :
 - Nombre de signalements en cours = signalements statut en cours
 - Nombre de signalements fermés = signalements statut fermé
 - Nombre de signalements refusés = signalements statut refusé
-- Nombre de suivis moyens = moy. du nb. de suivis renseignés par tous les partenaires sur les signalements
+- Nombre de suivis moyens = moy. du nb. de suivis non automatiques (partenaires & usagers) sur les signalements
+- Nombre de suivis partenaires : total de suivis non automatiques renseignés par des partenaires sur le BO, sur les signalements
+- Nombre de suivis usagers : total de suivis non automatiques renseignés par les usagers depuis leur page de suivi, sur les signalements
 - Nombre de comptes actifs au sein de tous les partenaires
 - Nombre de comptes inactifs au sein tous les partenaires
 
