@@ -6,10 +6,10 @@ Différentes actions sur la plateforme (FO & BO) déclenchent l'envoi d'email au
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
 | **[login_link_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/login_link_email.html.twig)** | Un utilisateur demande l'activation de son compte | Erreur si le compte n'existe pas sur la plateforme
-| **A créer** |  Le compte utilisateur a été créé depuis 10 jours et n'a pas été activé | Si des signalements ont été affectés au partenaire, on affiche le compte dans l'email
+| **Idem** |  Le compte utilisateur a été créé depuis 10 jours et n'a pas été activé | Si des signalements ont été affectés au partenaire, on affiche le compte dans l'email
 | **[lost_pass_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/lost_pass_email.html.twig)** | Un utilisateur demande la réinitialisation de son mot de passe | Erreur si le compte n'existe pas sur la plateforme
-| **A créer** | Un compte utilisateur a été supprimé par un admin partenaire ou responsable de territoire | /
-| **A créer** | Un compte utilisateur a été transféré sur un autre partenaire par un responsable de territoire |
+| **[delete_account_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/delete_account_email.html.twig)** | Un compte utilisateur a été supprimé par un admin partenaire ou responsable de territoire | /
+| **[transfer_account_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/transfer_account_email.html.twig)** | Un compte utilisateur a été transféré sur un autre partenaire par un responsable de territoire |
 | **[nouveau_mail_front](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_mail_front.html.twig)** | Un internaute a envoyé un message depuis le formulaire de contact | Envoyé à l'équipe Histologe
 
 ## Emails pour l'usager
@@ -22,7 +22,7 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 | **[validation_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/validation_signalement_email.html.twig)** | Validation du signalement par un Responsable territoire | / |
 | **[refus_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/refus_signalement_email.html.twig)** | Refus du signalement par un RT | L'email contient le motif du refus saisi par le responsable territoire
 |**[nouveau_suivi_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | /
-| **A créer** | Le signalement a été clôturé (clôture totale) | Le motif de clôture saisi est envoyé dans l'email
+| **[closed_to_usager_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_usager_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | Le motif de clôture saisi est envoyé dans l'email
 
 
 ## Emails pour les partenaires
@@ -39,8 +39,9 @@ Le tableau ci-dessous liste les emails générés par la plateforme, l'action qu
 | **[new_signalement_email.html.twig](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/new_signalement_email.html.twig)** | Nouveau signalement déposé depuis le formulaire | O | O | O | N | /
 | **[affectation_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/affectation_email.html.twig)** | Le partenaire a été affecté au signalement | O | O | O | N | L'email est envoyé au RT uniquement si son partenaire est affecté
 | **[nouveau_suivi_signalement_back_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_back_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi
-| **A créer** | Le partenaire a clôturé le signalement pour lui | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi 
-| **A créer** | Le signalement a été clôturé (clôture totale) | O | O | N | N | /
+| **[closed_to_partner_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_partner_signalement_email.html.twig)** | Le partenaire a clôturé le signalement pour lui | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi 
+| **[closed_to_partners_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_partners_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | O | O | N | N | /
+| **A créer** | Le compte archivé a été réactivé par un SA | O | O | O | O | /
 
 _\* AP : Admin partenaire_   
 _RT : responsable territoire_   
