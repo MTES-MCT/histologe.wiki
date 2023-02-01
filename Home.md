@@ -20,6 +20,7 @@
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
+* [Comptes archivés](/MTES-MCT/histologe/wiki/Comptes-archives)
 * [Statistiques](/MTES-MCT/histologe/wiki/Statistiques)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
 
