@@ -26,9 +26,9 @@ Pour donner plus de liberté aux super admin, la réactivation d'un compte archi
 - L'utilisateur n'est plus visite dans la liste des utilisateurs archivés
 
 ### Page de réactivation
-**Titre** : Réactivation du compte {email}
+**Titre** : Réactivation du compte {email}     
 **Texte** : 
-Pour réactiver le compte {email}, veuillez vérifier les champs ci-dessous et les modifier si besoin. 
+Pour réactiver le compte {email}, veuillez vérifier les champs ci-dessous et les modifier si besoin.      
 Tous les champs sont obligatoires.
 
 **Champs disponibles**
