@@ -22,6 +22,7 @@
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
 * [Statistiques](/MTES-MCT/histologe/wiki/Statistiques)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
+* [Comptes archivés](/MTES-MCT/histologe/wiki/Comptes-archives)
 
 ### ⚙️ Technique
 * [Interfaçage Esabora](/MTES-MCT/histologe/wiki/Esabora)
