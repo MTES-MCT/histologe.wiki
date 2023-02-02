@@ -4,7 +4,7 @@ L'ouverture d'un territoire sur la plateforme Histologe nécessite un import de 
 
 
 ## Téléchargement de la grille
-* Télécharger la grille d'affectation au format CSV et déposez le sur le dossier `data/grid-affectation` en respectant la nomenclature suivante: `grille_affectation_[code_territoire_2_chiffre].csv`
+* Télécharger la grille d'affectation au format CSV et la déposer sur le dossier `data/grid-affectation` en respectant la nomenclature suivante: `grille_affectation_[code_territoire_2_chiffre].csv`
 
     * > Exemple: data/grid-affectation/grille_affectation_07.csv pour le territoire de l'Ardèche.
 
