@@ -25,6 +25,7 @@
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
 
 ### ⚙️ Technique
+* [Ouverture de territoire](/MTES-MCT/histologe/wiki/grille-affectation)
 * [Interfaçage Esabora](/MTES-MCT/histologe/wiki/Esabora)
 * [Cartographie](/MTES-MCT/histologe/wiki/Cartographie)
 * [DPE](/MTES-MCT/histologe/wiki/DPE)
