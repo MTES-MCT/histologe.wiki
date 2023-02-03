@@ -2,8 +2,6 @@
 
 ## Reprise des images
 
-Voici les différentes étapes permettant de rattacher des images fourni par le territoire aux différents signalements
-
 ### Historique
 L'Isère est le premier territoire à fournir des images pour ses signalements historiques. Le territoire a fourni un lien drive afin de télécharger les documents (~10GB) et le fichier de mapping est sur le drive Histologe.
 
@@ -62,10 +60,10 @@ Afficher la liste des fichiers du répertoire csv
 $ aws s3 ls [BUCKET_URL]/csv
 ```
 
-## Exécution
+## Etapes
 ### 1. Préparation  (Ces étapes ne sont pas à faire en production)
-- [x] Créer un répertoire `data/images/import_[code_territoire]` et déposer quelques images, mettre des références de signalement qui existent en base de donnée
-- [x] Créer un fichier `data/images/mapping_doc_signalement_[code_territoire].csv` en suivant le format définit en description, vous devez avoir autant de lignes de CSV que d'images dans le répertoire.
+- [ ] Créer un répertoire `data/images/import_[code_territoire]` et déposer quelques images, mettre des références de signalement qui existent en base de donnée
+- [ ] Créer un fichier `data/images/mapping_doc_signalement_[code_territoire].csv` en suivant le format définit en description, vous devez avoir autant de lignes de CSV que d'images dans le répertoire.
 -
 ### 2. Exécution des commandes en local
 - [ ] Exécuter la commande ` ./scripts/upload-s3.sh mapping-doc [code_territoire]` qui va permettre de pousser votre fichier de mapping sur le bucket.
