@@ -78,4 +78,10 @@ $ aws s3 ls [BUCKET_URL]/csv
 - [ ] Vérifier en base de données que les colonnes documents et photos ne sont pas vides pour les signalements qui vous intéresse.
 - [ ] Afficher la page de signalement et vérifier que les images et documents s'affichent correctement.
 
-La commande ` make upload action=process-all zip="01"` permet d'executer l'étape 2 et 3 pour l'environnement local
+> La commande ` make upload action=process-all zip="01"` permet d'executer l'étape 2 et 3 pour l'environnement local
+
+Pour la production
+```bash
+$ scalingo -a [nom-application] run php bin/console app:update-doc-signalement [code_territoire]
+```
+
