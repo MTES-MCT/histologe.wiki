@@ -68,10 +68,10 @@ $ aws s3 ls [BUCKET_URL]/csv
 - [x] Créer un fichier `data/images/mapping_doc_signalement_[code_territoire].csv` en suivant le format définit en description, vous devez avoir autant de lignes de CSV que d'images dans le répertoire.
 -
 ### 2. Exécution des commandes en local
-- [x] Exécuter la commande ` ./scripts/upload-s3.sh mapping-doc [code_territoire]` qui va permettre de pousser votre fichier de mapping sur le bucket.
-- [x] Vérifier que le fichier a bien été poussé `aws s3 ls [BUCKET_URL]/csv/`
-- [x] Exécuter la commande en local uniquement `app:slugify-doc-signalement'` qui va vous créer un nouveau fichier csv avec des noms d'images slugifié et renommer les noms de fichiers de votre repertoire `data/images/import_[code_territoire]`.
-- [x] Exécuter la commande `./scripts/upload-s3.sh image [code_territoire]`afin de pousser vos images slugifié sur le bucket 
+- [ ] Exécuter la commande ` ./scripts/upload-s3.sh mapping-doc [code_territoire]` qui va permettre de pousser votre fichier de mapping sur le bucket.
+- [ ] Vérifier que le fichier a bien été poussé `aws s3 ls [BUCKET_URL]/csv/`
+- [ ] Exécuter la commande en local uniquement `app:slugify-doc-signalement'` qui va vous créer un nouveau fichier csv avec des noms d'images slugifié et renommer les noms de fichiers de votre repertoire `data/images/import_[code_territoire]`.
+- [ ] Exécuter la commande `./scripts/upload-s3.sh image [code_territoire]`afin de pousser vos images slugifié sur le bucket 
 
 ### 3. Exécution de la commande en production
 - [ ] Le nouveau fichier est disponible sur le bucket, vous pouvez exécuter la commande `app:update-doc-signalement` qui va mettre à jour les signalements.
