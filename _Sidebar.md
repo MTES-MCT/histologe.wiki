@@ -15,7 +15,10 @@
 * [Principes](/MTES-MCT/histologe/wiki/Principes)
 * [Formulaire](/MTES-MCT/histologe/wiki/Formulaire)
 * [Parcours du signalement](/MTES-MCT/histologe/wiki/Signalement)
-* [Non décence énergétique](/MTES-MCT/histologe/wiki/Non-Decence)
+
+### 📈 Non décence énergétique
+* [Contexte](MTES-MCT/histologe/wiki/Non-Decence---Contexte)
+* [Parcours](MTES-MCT/histologe/wiki/Non-Decence---Parcours)
 
 #### 💼 Back-office
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
