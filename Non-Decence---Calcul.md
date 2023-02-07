@@ -14,10 +14,10 @@ La seule formule à automatiser est une division : **(kWh/an) / m2**
 
 Par exemple : 
 - Un logement de 55m² a une consommation d'énergie finale annuelle de 6 710 kWhef/an
-- Sa consommation d'énergie finale est donc de 122 kWh/m²/an
+- Sa consommation d'énergie finale est donc de 6710 / 55 = 122 kWh/m²/an
 - Il est en dessous du seuil de non décence énergétique
 
 Autre exemple : 
 - Un logement de 34m² a une consommation d'énergie finale annuelle de 16 980 kWhef/an
-- Sa consommation d'énergie finale est donc de 499 kWh/m²/an
+- Sa consommation d'énergie finale est donc de 16 980 / 34 = 499 kWh/m²/an
 - Il est concerné par la non décence énergétique
