@@ -10,14 +10,17 @@ Le calcul n'est donc pas nécessaire.
 
 ## DPE réalisés avant janvier 2023
 Pour les DPE réalisés avant janvier 2023, il faut trouver la _consommation annuelle en énergie finale_ et la diviser par la _surface habitable du logement_.
-La seule formule à automatiser est une division : **(kWh/an) / m2**
+On applique dont la division suivante : **(kWh/an) / m2**    
+
+Dans les deux cas, on compare le résultat au seuil de non décence :     
+**Pas de non décence < 450 kWh/m²/an > Non décence énergétique**
 
 Par exemple : 
 - Un logement de 55m² a une consommation d'énergie finale annuelle de 6 710 kWhef/an
 - Sa consommation d'énergie finale est donc de 6710 / 55 = **122 kWh/m²/an**
-- Il est en dessous du seuil de non décence énergétique
+- Ce logement n'est pas concerné par la non décence énergétique (< 450 kWh/m²/an)
 
 Autre exemple : 
 - Un logement de 34m² a une consommation d'énergie finale annuelle de 16 980 kWhef/an
 - Sa consommation d'énergie finale est donc de 16 980 / 34 = **499 kWh/m²/an**
-- Il est concerné par la non décence énergétique
+- Il est concerné par la non décence énergétique (> 450 kWh/m²/an)
