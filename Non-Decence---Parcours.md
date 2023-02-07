@@ -15,7 +15,6 @@ La phase 1 consiste à adapter le formulaire Histologe existant pour identifier 
 | Châteldon | 63102 | 63290
 | Courpière | 63125 | 63120
 
-## Calcul 
 **Yonne (89)**
 | Commune | Code INSEE | Code postal
 | :--- | :--: | :--:
