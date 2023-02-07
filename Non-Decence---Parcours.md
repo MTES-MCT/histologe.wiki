@@ -15,10 +15,11 @@ La phase 1 consiste à adapter le formulaire Histologe existant pour identifier 
 | Châteldon | 63102 | 63290
 | Courpière | 63125 | 63120
 
+## Calcul 
 **Yonne (89)**
 | Commune | Code INSEE | Code postal
 | :--- | :--: | :--:
 | Joigny | 89206 | 89300
-| Saint-julien-du-sault | 89348 | 89330
+| Saint-Julien-du-Sault | 89348 | 89330
 | Seignelay | 89382 | 89250
 | Tonnerre | 89418 | 89700
