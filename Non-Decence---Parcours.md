@@ -68,7 +68,7 @@ L'usager dépose le signalement. Lors du dépôt, plusieurs informations sont v�
 ### Tags du signalement
 - **Non décence énergétique** : la date du bail est à partir du 01/01/2023 et la conso énergétique est **supérieure** à 450kWh/m²/an
 - **Energie OK** : la date du bail est à partir du 01/01/2023 et la conso énergétique est **inférieure ou égale** à 450kWh/m²/an
-- **DPE à vérifier** : la date du bail est à partir du 01/01/2023 mais l'usager n'avait pas son DPE
+- **Energie à vérifier** : la date du bail est à partir du 01/01/2023 mais l'usager n'avait pas son DPE
 
 ### Zones permis à louer
 Pour les communes concernées par le permis de louer : 
