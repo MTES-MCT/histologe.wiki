@@ -9,5 +9,4 @@ Les manipulations doivent être faites pour chacun des services une fois par sem
 # Sauvegardes des fichiers
 * Utiliser la cli aws pour copier les fichiers directement
 * Se placer dans le dossier du disque dur
-* Saisir la commande ci-dessous :
-`aws s3 cp s3://URL / --recursive`
+* Saisir la commande suivante : `aws s3 cp s3://URL / --recursive`
