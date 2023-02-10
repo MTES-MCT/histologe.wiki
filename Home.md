@@ -27,6 +27,7 @@
 ### ⚙️ Technique
 * [Ouverture de territoire](/MTES-MCT/histologe/wiki/Ouverture-de-territoire:-import-grille-d'affectation)
 * [Reprise de données](/MTES-MCT/histologe/wiki/Reprise-de-données)
+* [Sauvegardes internes](/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 * [Interfaçage Esabora](/MTES-MCT/histologe/wiki/Esabora)
 * [Cartographie](/MTES-MCT/histologe/wiki/Cartographie)
 * [DPE](/MTES-MCT/histologe/wiki/DPE)
