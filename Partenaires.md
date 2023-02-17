@@ -1,3 +1,4 @@
+
 # Gestion des partenaires
 
 Accès rapide : 
@@ -51,7 +52,7 @@ Prérequis :
 - Avoir un compte actif sur la plateforme
 - Avoir le rôle Responsable de territoire ou supérieur
 
-User flow
+User flow :
 1. Accéder à la liste des partenaires
 2. Cliquer sur le bouton "Ajouter un partenaire"
 3. Accéder au formulaire de création
@@ -59,38 +60,73 @@ User flow
 5. Remplir les champs supplémentaires (en fonction du type)
 6. Cliquer sur "Enregistrer"
 
-Conséquences
+Conséquences :
 - Retour à la liste des partenaires avec success message "Le partenaire a bien été créé."
 - Le partenaire et créé et apparaît dans la liste
 - Le partenaire peut être affecté aux signalements du territoire en prenant en compte des codes INSEE sur les partenaires concernés
 
+### Champs disponibles
+Les champs à remplir dans le formulaire de création dépendent du type de partenaire (voir partie dédiée).
+| Champ | Type de champ | Obligatoire | Dépend du type | Resp. territoire | SA
+| :--- | :--- | :---: | :---: | :---: | :---:
+| Territoire | Dropdown liste territoires | O | N | N | O
+| Nom du partenaire | champ texte | O | N | O | O
+| Email générique | champ texte avec vérif format email | O | N | O | O
+| Type | dropdown liste types | O | N | O | O
+| Compétences | autocomplete sélection multiple | O | N | O | O
+| Codes INSEE | champ texte | O | O | O | O
+| Zone permis de louer* | champ texte | N | O | O | O
+| URL Esabora | champ texte | O | O | O | O
+| Token Esabora | champ texte | O | O | O | O
+
+*Pour la zone permis de louer : on renseigne les codes INSEE concernés.
 
 ### Types de partenaires
-Plusieurs types de partenaires sont disponibles.
+Plusieurs [types de partenaires](https://docs.google.com/spreadsheets/d/1j5AjRJ0Oa4ib4VjjbOB10R_aDyvuLILnECFVx-Kp9w0/edit#gid=0) sont disponibles.
 En fonction du type de partenaire sélectionné, différents champs vont être affichés dans le formulaire.
 
-| Type | Champ INSEE | Champs ESABORA
-| :--- | :---: | :---:
-| ADIL | N | N
-| ARS | N | N
-| Association | N | N
-| Bailleur social | N | N
-| CAF / MSA | N | N
-| CCAS | O | N
-| Commune / SCHS | O | O
-| Conciliateurs | N | N
-| Conseil départemental | N | N
-| DDETS | N | N
-| DDT/M | N | N
-| Dispositif rénovation habitat | N | N
-| EPCI | O | N
-| Opérateur visites et travaux | N | N
-| Police / Gendarmerie | N | N
-| Préfecture | N | N
-| Tribunal | N | N
-| Autre | N | N
+| Type | Champ INSEE | Champs ESABORA | Champ zone permis de louer
+| :--- | :---: | :---: | :---:
+| ADIL | N | N | N
+| ARS | N | N | N
+| Association | N | N | N
+| Bailleur social | N | N | N
+| CAF / MSA | N | N | N
+| CCAS | O | N | N
+| Commune / SCHS | O | O | O
+| Conciliateurs | N | N | N
+| Conseil départemental | N | N | N
+| DDETS | N | N | N
+| DDT/M | N | N | N
+| Dispositif rénovation habitat | N | N | N
+| EPCI | O | N | O
+| Opérateur visites et travaux | N | N | N
+| Police / Gendarmerie | N | N | N
+| Préfecture | N | N | N
+| Tribunal | N | N | N
+| Autre | N | N | N
 
 ### Compétences
+Les compétences vont permettre d'automatiser certaines actions sur le BO ou d'afficher des informations différentes.     
+Un partenaire peut avoir plusieurs compétences.     
+Les compétences disponibles sont les suivantes (A valider): 
+ - Accompagnement juridique
+ - Accompagnement social
+ - Accompagnement travaux
+ - Allocataires 
+ - Arrêtés 
+ - Conciliation 
+ - Consignation AL 
+ - DALO 
+ - Diogène / Incurie 
+ - FSL 
+ - Hébergement / relogement 
+ - Insalubrité 
+ - Mise en sécurité / Péril 
+ - Non décence énergétique 
+ - Nuisibles 
+ - RSD 
+ - Visites
 
 ## Editer un partenaire
 
