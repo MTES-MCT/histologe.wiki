@@ -42,7 +42,7 @@ Dans le header de la page :
 - Créer un partenaire
 
 Dans le tableau
-- Editer le partenaire
+- Voir le partenaire
 - Gérer les utilisateurs
 - Supprimer le partenaire
 
@@ -128,7 +128,30 @@ Les compétences disponibles sont les suivantes (A valider):
  - RSD 
  - Visites
 
+-----
+
 ## Editer un partenaire
+
+Prérequis : 
+- Avoir un compte actif sur la plateforme
+- Avoir le rôle admin partenaire ou supérieur
+
+Accès par rôle : 
+- L'admin partenaire : menu > outil admin > Mon partenaire
+- Le responsable territoire & SA : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
+
+User flow :
+1. Accéder à la liste des partenaires
+2. Cliquer sur le bouton "Ajouter un partenaire"
+3. Accéder au formulaire de création
+4. Saisir le nom et type de partenaire
+5. Remplir les champs supplémentaires (en fonction du type)
+6. Cliquer sur "Enregistrer"
+
+Conséquences :
+- Retour à la liste des partenaires avec success message "Le partenaire a bien été créé."
+- Le partenaire et créé et apparaît dans la liste
+- Le partenaire peut être affecté aux signalements du territoire en prenant en compte des codes INSEE sur les partenaires concernés
 
 ## Gérer les utilisateurs d'un partenaire
 
