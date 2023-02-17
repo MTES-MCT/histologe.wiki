@@ -76,8 +76,8 @@ Les champs à remplir dans le formulaire de création dépendent du type de part
 | Compétences | autocomplete sélection multiple | O | N | O | O
 | Codes INSEE | champ texte | O | O | O | O
 | Zone permis de louer* | champ texte | N | O | O | O
-| URL Esabora | champ texte | O | O | O | O
-| Token Esabora | champ texte | O | O | O | O
+| URL Esabora | champ texte | N | O | O | O
+| Token Esabora | champ texte | N | O | O | O
 
 *Pour la zone permis de louer : on renseigne les codes INSEE concernés.
 
