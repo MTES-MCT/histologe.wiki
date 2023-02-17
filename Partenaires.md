@@ -32,8 +32,8 @@ Elle reprend la liste des partenaires :
 | Dpt. | Numéro du département | Oui ordre de grandeur | Non | Oui
 | Partenaire | Nom du partenaire -> Sur 2 lignes max sinon on tronque et ajoute "..." | Par défaut : ordre alphabétique | Oui | Oui
 | Type | Type de partenaire | Oui ordre alpha | Oui | Oui
-| Compétences | Tags compétences -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Oui | Oui
-| INSEE | labels codes INSEE -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Oui | Oui
+| Compétences | Tags compétences -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Non | Oui | Oui
+| INSEE | labels codes INSEE -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Non | Oui | Oui
 | Actions | 3 boutons d'action | Non | Oui | Oui
 
 ### Actions disponibles
