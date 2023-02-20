@@ -62,7 +62,7 @@ User flow :
 
 Conséquences :
 - Retour à la liste des partenaires avec success message "Le partenaire a bien été créé."
-- Le partenaire et créé et apparaît dans la liste
+- Le partenaire est créé et apparaît dans la liste
 - Le partenaire peut être affecté aux signalements du territoire en prenant en compte des codes INSEE sur les partenaires concernés
 
 ### Champs disponibles
@@ -109,20 +109,20 @@ En fonction du type de partenaire sélectionné, différents champs vont être a
 ### Compétences
 Les compétences vont permettre d'automatiser certaines actions sur le BO ou d'afficher des informations différentes.     
 Un partenaire peut avoir plusieurs compétences.     
-Les compétences disponibles sont les suivantes (A valider): 
- - Accompagnement juridique
- - Accompagnement social
+Les compétences disponibles sont les suivantes : 
+ - Accompagnement juridique 
+ - Accompagnement social 
  - Accompagnement travaux
- - Allocataires 
  - Arrêtés 
  - Conciliation 
  - Consignation AL 
  - DALO 
- - Diogène / Incurie 
+ - Diogène 
  - FSL 
  - Hébergement / relogement 
  - Insalubrité 
  - Mise en sécurité / Péril 
+ - Non décence 
  - Non décence énergétique 
  - Nuisibles 
  - RSD 
@@ -141,18 +141,92 @@ Accès par rôle :
 - Le responsable territoire & SA : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
 
 User flow :
-1. Accéder à la liste des partenaires
-2. Cliquer sur le bouton "Ajouter un partenaire"
-3. Accéder au formulaire de création
-4. Saisir le nom et type de partenaire
-5. Remplir les champs supplémentaires (en fonction du type)
+1. Accéder à la fiche partenaire
+2. Cliquer sur le bouton d'édition
+3. Accéder au formulaire d'édition
+4. Modifier les champs voulus
 6. Cliquer sur "Enregistrer"
 
 Conséquences :
-- Retour à la liste des partenaires avec success message "Le partenaire a bien été créé."
-- Le partenaire et créé et apparaît dans la liste
-- Le partenaire peut être affecté aux signalements du territoire en prenant en compte des codes INSEE sur les partenaires concernés
+- Retour à la fiche partenaire avec success message "Le partenaire a bien été modifié."
+- Le partenaire est modifié
+
+-----
 
 ## Gérer les utilisateurs d'un partenaire
+### Ajouter un utilisateur
+Prérequis : 
+- Avoir un compte actif sur la plateforme
+- Avoir le rôle admin partenaire ou supérieur
+
+Accès par rôle : 
+- L'admin partenaire : menu > outil admin > Mon partenaire
+- Le responsable territoire & SA : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
+
+User flow :
+1. Accéder à la fiche partenaire
+2. Cliquer sur le bouton "Ajouter un utilisateur"
+3. Accéder au formulaire
+4. Remplir les champs -> vérification sur l'adresse email
+6. Cliquer sur "Enregistrer"
+
+Conséquences :
+- Retour à la fiche partenaire avec success message "L'utilisateur a bien été créé. Un email de confirmation a été envoyé à {{email}}"
+- L'utilisateur est créé et visible dans la liste des users du partenaire (sur la fiche partenaire)
+- Un email d'activation est envoyé au user
+
+### Editer un utilisateur
+Prérequis : 
+- Avoir un compte actif sur la plateforme
+- Avoir le rôle admin partenaire ou supérieur
+
+Accès par rôle : 
+- L'admin partenaire : menu > outil admin > Mon partenaire
+- Le responsable territoire & SA : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
+
+User flow :
+1. Accéder à la fiche partenaire
+2. Cliquer sur le bouton "Edition" du user
+3. Accéder au formulaire
+4. Modifier les champs concernés
+6. Cliquer sur "Enregistrer"
+
+Conséquences :
+- Retour à la fiche partenaire avec success message "L'utilisateur a bien été modifié."
+- L'utilisateur est modifié et visible dans la liste des users du partenaire (sur la fiche partenaire)
+- Si modification de l'adresse email : un email d'activation est envoyé au user
+
+-----
 
 ## Supprimer un partenaire
+Prérequis : 
+- Avoir un compte actif sur la plateforme
+- Avoir le rôle admin responsable territoire ou supérieur
+
+Accès : Menu > Outil admin > Partenaires
+
+User flow :
+1. Accéder à la liste des partenaires
+2. Cliquer sur le bouton de suppression
+3. Accéder à la modale de confirmation
+4. Cliquer sur "Valider"
+
+Conséquences :
+- Retour au listing partenaire avec le success message "Le partenaire a bien été supprimé."
+- Les comptes utilisateurs du partenaire sont supprimés
+- Des emails de suppression sont envoyés aux users du partenaire
+- Le partenaire est modifié
+
+**Modale de confirmation**
+*Titre* : Suppression du partenaire {{nom partenaire}}
+*Texte* :      
+Vous êtes sur le point de supprimer le partenaire.
+Une fois le partenaire supprimé : 
+- Les signalements en cours du partenaire seront...
+- Les affectations en attente du partenaire seront refusés
+- Tous les comptes utilisateurs du partenaires seront supprimés.
+Voulez-vous vraiment supprimer le partenaire ?
+
+*Boutons* : 
+- A droite : Oui, supprimer
+- A gauche : Non, annuler
