@@ -8,13 +8,13 @@ L'expérimentation a lieu sur deux territoires :
 - Puy de dôme (63) 
 - Yonne (89)
 
-## Etape 1 - Identité
+## Etape - Identité
 Sur la page d'accueil, l'usager saisit le code postal de son logement.
 OU, sur la page /signalement, l'usager saisit l'adresse et le code postal de son logement    
 - Le logement est localisé sur l'un des territoires d'expérimentation (63 ou 89), on continue le parcours non décence énergétique
 - Le logement est localisé dans un autre territoire -> parcours classique Histologe
 
-## Etape 2 - Problèmes
+## Etape - Problèmes
 Si le locataire saisit au moins l'un des désordres suivant (catégorie "confort du logement") : 
 1. Le chauffage ne fonctionne pas bien
     - Très mauvais état : *il fait très chaud dans mon logement l’été (ex : baies vitrées avec forte exposition au soleil, absence de stores…) ou le système de chauffage ne fonctionne pas en hiver.*
@@ -34,11 +34,11 @@ Si le locataire saisit au moins l'un des désordres suivant (catégorie "confort
 Si un des critères ci-dessus est sélectionné ➡️ On continue vers le parcours non décence énergétique     
 S'il sélectionne d'autres désordres mais aucun de ceux ci-dessus ➡️ Parcours Histologe classique
 
-## Etape 3 - Détails
+## Etape - Détails
 L'usager saisit les détails de ses désordres comme sur le parcours classique.     
 Toutes les questions ne sont pas affichées par défaut. Elles sont affichées une à une en fonction des réponses de l'usager.
 
-## Etape 3.b - Consommation énergétique
+## 🆕 Etape - Consommation énergétique
 Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant les conditions énoncées aux étapes précédentes.
 1. Quelle est votre date d'entrée dans le logement ?
     - En 2023 -> On passe à la question 3
@@ -90,9 +90,9 @@ D'après les informations renseignées, votre logement n'est pas concerné par l
 D'après les informations renseignées, votre logement est en situation de non décence énergétique. 
 Vous allez bénéficier d'un accompagnement spécifique sur les problèmes de consommation énergétique dans votre logement. Cliquez sur le bouton "Suivant" pour compléter votre signalement et le déposer sur Histologe !
 
-## Etape 4 - Logement
+## Etape - Logement
 Questions habituelles du formulaire Histologe.     
-On reporte la surface du logement si renseignée en étape 3.B.
+On reporte la surface du logement en m² si renseignée en étape 3.B.
 
 ## Etape 5 - Validation
 On ajoute un récapitulatif concernant la non décence énergétique.    
