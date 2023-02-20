@@ -1,7 +1,7 @@
 # Gérer les signalements non décence énergétique
 Sommaire : 
-- [Afficher les infos NDE](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/_edit#afficher-les-infos-nde)
-- [Modifier les infos NDE]()
+- [Afficher les infos NDE](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/#afficher-les-infos-nde)
+- [Modifier les infos NDE](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/#modifier-les-infos-nde)
 - [Affecter les partenaires concernés]()
 - [Envoyer un courrier type]()
 
