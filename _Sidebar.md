@@ -20,6 +20,7 @@
 * [Contexte](/MTES-MCT/histologe/wiki/Non-Decence---Contexte)
 * [Parcours](/MTES-MCT/histologe/wiki/Non-Decence---Parcours)
 * [Calcul seuil non décence](/MTES-MCT/histologe/wiki/Non-Decence---Calcul)
+* [Gérer les signalements NDE](/MTES-MCT/histologe/wiki/Gestion-NDE/)
 
 #### 💼 Back-office
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
