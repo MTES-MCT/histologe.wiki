@@ -220,7 +220,7 @@ Conséquences :
     - On ajoute une mention "partenaire supprimé" sur les suivis qu'il a renseignés dans le signalement
 - Les affectations en attente sont supprimées
 
-**Modale de confirmation**
+**Modale de confirmation**     
 *Titre* : Suppression du partenaire {{nom partenaire}}
 *Texte* :      
 Vous êtes sur le point de supprimer le partenaire.
