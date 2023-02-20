@@ -16,18 +16,22 @@
 * [Formulaire](/MTES-MCT/histologe/wiki/Formulaire)
 * [Parcours du signalement](/MTES-MCT/histologe/wiki/Signalement)
 
+### 📈 Non décence énergétique
+* [Contexte](/MTES-MCT/histologe/wiki/Non-Decence---Contexte)
+* [Parcours](/MTES-MCT/histologe/wiki/Non-Decence---Parcours)
+* [Calcul seuil non décence](/MTES-MCT/histologe/wiki/Non-Decence---Calcul)
+* [Gérer les signalements NDE](/MTES-MCT/histologe/wiki/Gestion-NDE/)
+
 #### 💼 Back-office
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
+* [Partenaires](/MTES-MCT/histologe/wiki/Partenaires)
 * [Comptes archivés](/MTES-MCT/histologe/wiki/Comptes-archives)
 * [Statistiques](/MTES-MCT/histologe/wiki/Statistiques)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
 
 ### ⚙️ Technique
-* [Ouverture de territoire](/MTES-MCT/histologe/wiki/Ouverture-de-territoire:-import-grille-d'affectation)
-* [Reprise de données](/MTES-MCT/histologe/wiki/Reprise-de-données)
-* [Sauvegardes internes](/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 * [Interfaçage Esabora](/MTES-MCT/histologe/wiki/Esabora)
 * [Cartographie](/MTES-MCT/histologe/wiki/Cartographie)
 * [DPE](/MTES-MCT/histologe/wiki/DPE)
