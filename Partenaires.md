@@ -33,7 +33,7 @@ Elle reprend la liste des partenaires :
 | Dpt. | Numéro du département | Oui ordre de grandeur | Non | Oui
 | Partenaire | Nom du partenaire -> Sur 2 lignes max sinon on tronque et ajoute "..." | Par défaut : ordre alphabétique | Oui | Oui
 | Type | Type de partenaire | Oui ordre alpha | Oui | Oui
-| Compétences | Tags compétences -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Non | Oui | Oui
+| Compétences | Pastille avec le nb de compétences renseignées | Non | Oui | Oui
 | INSEE | labels codes INSEE -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Non | Oui | Oui
 | Actions | 3 boutons d'action | Non | Oui | Oui
 
@@ -73,7 +73,7 @@ Les champs à remplir dans le formulaire de création dépendent du type de part
 | Nom du partenaire | champ texte | O | N | O | O
 | Email générique | champ texte avec vérif format email | O | N | O | O
 | Type | dropdown liste types | O | N | O | O
-| Compétences | autocomplete sélection multiple | O | N | O | O
+| Compétences | autocomplete sélection multiple | N | N | O | O
 | Codes INSEE | champ texte | O | O | O | O
 | Zone permis de louer* | champ texte | N | O | O | O
 | URL Esabora | champ texte | N | O | O | O
