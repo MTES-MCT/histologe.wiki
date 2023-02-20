@@ -71,7 +71,7 @@ Une fois ces infos renseignées, on passe à l'étape suivante.
 ### Les sorties possibles
 En fonction des informations renseignées, on va afficher un message d'info à l'usager avant de le laisser passer à l'étape suivante (étape Logement). En fonction de la sortie, le signalement va être tagué de manière différente dans le BO : 
 - Sortie A : signalement classique, pas de tag non décence énergétique
-- Sortie B : tag "Soupçon NDE"
+- Sortie B : tag "NDE à vérifier"
 - Sortie C : tag "décent énergétiquement"
 - Sortie D : tag "NDE avérée"
 
