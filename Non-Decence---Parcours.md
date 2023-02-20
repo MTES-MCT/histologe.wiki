@@ -71,9 +71,9 @@ Une fois ces infos renseignées, on passe à l'étape suivante.
 ### Les sorties possibles
 En fonction des informations renseignées, on va afficher un message d'info à l'usager avant de le laisser passer à l'étape suivante (étape Logement). En fonction de la sortie, le signalement va être tagué de manière différente dans le BO : 
 - Sortie A : signalement classique, pas de tag non décence énergétique
-- Sortie B : tag "NDE à vérifier"
-- Sortie C : tag "décent énergétiquement"
-- Sortie D : tag "NDE avérée"
+- Sortie B : tag "Non décence énergétique à vérifier"
+- Sortie C : tag "Décence énergétique OK"
+- Sortie D : tag "Non décence énergétique avérée"
 
 **Sortie A : Sortie A - Bail avant 01/01/2023**    
 Votre logement n'est pas concerné par les changements de législation.
@@ -102,9 +102,9 @@ L'usager dépose le signalement. Lors du dépôt, plusieurs informations sont v�
 - Si l'occupant est allocataire
 
 ### Tags du signalement
-- **Non décence énergétique** : la date du bail est à partir du 01/01/2023 et la conso énergétique est **supérieure** à 450kWh/m²/an
-- **Energie OK** : la date du bail est à partir du 01/01/2023 et la conso énergétique est **inférieure ou égale** à 450kWh/m²/an
-- **Energie à vérifier** : la date du bail est à partir du 01/01/2023 mais l'usager n'avait pas son DPE
+- **Non décence énergétique avérée** : la date du bail est à partir du 01/01/2023 et la conso énergétique est **supérieure** à 450kWh/m²/an
+- **Décence énergétique OK** : la date du bail est à partir du 01/01/2023 et la conso énergétique est **inférieure ou égale** à 450kWh/m²/an
+- **Non décence énergétique à vérifier** : la date du bail est à partir du 01/01/2023 mais l'usager n'avait pas son DPE
 
 ### Zones permis à louer
 Pour les communes concernées par le permis de louer : 
