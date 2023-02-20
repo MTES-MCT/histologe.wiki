@@ -2,8 +2,8 @@
 Sommaire : 
 - [Afficher les infos NDE](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/#afficher-les-infos-nde)
 - [Modifier les infos NDE](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/#modifier-les-infos-nde)
-- [Affecter les partenaires concernés]()
-- [Envoyer un courrier type]()
+- [Affecter les partenaires concernés](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/#affecter-les-partenaires-concern%C3%A9s)
+- [Envoyer un courrier type](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/#envoyer-un-courrier-type)
 
 ## Afficher les infos NDE
 Les infos sur la non décence énergétique sont affichés sur les signalements concernés, pour :
