@@ -35,7 +35,8 @@ Si un des critères ci-dessus est sélectionné ➡️ On continue vers le parco
 S'il sélectionne d'autres désordres mais aucun de ceux ci-dessus ➡️ Parcours Histologe classique
 
 ## Etape 3 - Détails
-L'usager saisit les détails de ses désordres comme sur le parcours classique.
+L'usager saisit les détails de ses désordres comme sur le parcours classique.     
+Toutes les questions ne sont pas affichées par défaut. Elles sont affichées une à une en fonction des réponses de l'usager.
 
 ## Etape 3.b - Consommation énergétique
 Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant les conditions énoncées aux étapes précédentes.
