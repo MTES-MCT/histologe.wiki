@@ -30,8 +30,8 @@ Si le locataire saisit au moins l'un des désordres suivant (catégorie "confort
 5. J'utilise un appareil d'appoint pour le chauffage
     - Très mauvais état : *J’utilise plusieurs chauffages d'appoint et/ou des pièces principales ne possèdent pas de moyen de chauffage.*
     - Mauvais état : *J'utilise régulièrement un chauffage d'appoint ?*
-➡️ On continue vers le parcours non décence énergétique
 
+Si un des critères ci-dessus est sélectionné ➡️ On continue vers le parcours non décence énergétique     
 S'il sélectionne d'autres désordres mais aucun de ceux ci-dessus ➡️ Parcours Histologe classique
 
 ## Etape 3 - Détails
