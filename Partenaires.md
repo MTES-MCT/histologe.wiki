@@ -215,15 +215,18 @@ Conséquences :
 - Retour au listing partenaire avec le success message "Le partenaire a bien été supprimé."
 - Les comptes utilisateurs du partenaire sont supprimés
 - Des emails de suppression sont envoyés aux users du partenaire
-- Le partenaire est modifié
+- Affectations acceptées sur signalement en cours : 
+    - le partenaire est désaffecté 
+    - On ajoute une mention "partenaire supprimé" sur les suivis qu'il a renseignés dans le signalement
+- Les affectations en attente sont supprimées
 
 **Modale de confirmation**
 *Titre* : Suppression du partenaire {{nom partenaire}}
 *Texte* :      
 Vous êtes sur le point de supprimer le partenaire.
 Une fois le partenaire supprimé : 
-- Les signalements en cours du partenaire seront...
-- Les affectations en attente du partenaire seront refusés
+- Le partenaire sera retiré des signalements en cours
+- Les affectations en attente du partenaire seront supprimées
 - Tous les comptes utilisateurs du partenaires seront supprimés.
 Voulez-vous vraiment supprimer le partenaire ?
 
