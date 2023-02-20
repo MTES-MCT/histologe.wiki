@@ -24,7 +24,8 @@ Elle reprend la liste des partenaires :
 | Nom | Recherche libre sur le nom du partenaire | Oui | Oui
 | Territoire | Dropdown liste des territoires classés par numéro de département -> sélection unique | Non | Oui
 | Type | Dropdown liste des types par ordre alphabétique -> sélection unique | Oui | Oui
-| Compétences | Dropdown liste compétences par ordre alphabétique -> sélection unique | Oui | Oui
+
+![image](https://user-images.githubusercontent.com/97226289/220194717-b1dcf8e1-090c-4deb-9443-6861a26eeb4e.png)
 
 ### Tableau / infos
 | Colonne | Desc. | Tri | Resp. territoire | Super Admin
@@ -37,6 +38,8 @@ Elle reprend la liste des partenaires :
 | INSEE | labels codes INSEE -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Non | Oui | Oui
 | Actions | 3 boutons d'action | Non | Oui | Oui
 
+![image](https://user-images.githubusercontent.com/97226289/220194792-10f38d3c-8794-4348-a080-ac4b63ea6e7a.png)
+
 ### Actions disponibles
 Dans le header de la page : 
 - Créer un partenaire
@@ -47,12 +50,13 @@ Dans le tableau
 - Supprimer le partenaire
 
 ## Créer un partenaire
+![image](https://user-images.githubusercontent.com/97226289/220194842-4656b4c4-1156-4010-95e0-1cafc42aa770.png)
 
 Prérequis : 
 - Avoir un compte actif sur la plateforme
 - Avoir le rôle Responsable de territoire ou supérieur
 
-User flow :
+[User flow](https://xd.adobe.com/view/6078cc0b-9cbe-4039-b94d-ba77d50c97f8-352b/) :
 1. Accéder à la liste des partenaires
 2. Cliquer sur le bouton "Ajouter un partenaire"
 3. Accéder au formulaire de création
@@ -131,6 +135,7 @@ Les compétences disponibles sont les suivantes :
 -----
 
 ## Editer un partenaire
+![image](https://user-images.githubusercontent.com/97226289/220195123-6a8ae26f-7241-4566-9d83-e76bce7ebb2c.png)
 
 Prérequis : 
 - Avoir un compte actif sur la plateforme
@@ -140,7 +145,7 @@ Accès par rôle :
 - L'admin partenaire : menu > outil admin > Mon partenaire
 - Le responsable territoire & SA : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
 
-User flow :
+[User flow](https://xd.adobe.com/view/6078cc0b-9cbe-4039-b94d-ba77d50c97f8-352b/screen/68772178-9ecc-4fd0-83ca-e9a25637e47c/) :
 1. Accéder à la fiche partenaire
 2. Cliquer sur le bouton d'édition
 3. Accéder au formulaire d'édition
@@ -155,6 +160,8 @@ Conséquences :
 
 ## Gérer les utilisateurs d'un partenaire
 ### Ajouter un utilisateur
+![image](https://user-images.githubusercontent.com/97226289/220195176-0b4698e8-1bd8-4b82-8b2c-19cd9b4653c1.png)
+
 Prérequis : 
 - Avoir un compte actif sur la plateforme
 - Avoir le rôle admin partenaire ou supérieur
@@ -163,7 +170,7 @@ Accès par rôle :
 - L'admin partenaire : menu > outil admin > Mon partenaire
 - Le responsable territoire & SA : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
 
-User flow :
+[User flow](https://xd.adobe.com/view/6078cc0b-9cbe-4039-b94d-ba77d50c97f8-352b/screen/b79a45d9-4567-4b5c-861d-0446217ad5c9/) :
 1. Accéder à la fiche partenaire
 2. Cliquer sur le bouton "Ajouter un utilisateur"
 3. Accéder au formulaire
@@ -176,6 +183,8 @@ Conséquences :
 - Un email d'activation est envoyé au user
 
 ### Editer un utilisateur
+![image](https://user-images.githubusercontent.com/97226289/220195295-b044fbf2-48b0-4f01-a452-c365d95e1b0f.png)
+
 Prérequis : 
 - Avoir un compte actif sur la plateforme
 - Avoir le rôle admin partenaire ou supérieur
@@ -184,7 +193,7 @@ Accès par rôle :
 - L'admin partenaire : menu > outil admin > Mon partenaire
 - Le responsable territoire & SA : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
 
-User flow :
+[User flow](https://xd.adobe.com/view/6078cc0b-9cbe-4039-b94d-ba77d50c97f8-352b/screen/5a3e987e-ae90-459d-b5c1-5eadfa313795) :
 1. Accéder à la fiche partenaire
 2. Cliquer sur le bouton "Edition" du user
 3. Accéder au formulaire
@@ -199,13 +208,15 @@ Conséquences :
 -----
 
 ## Supprimer un partenaire
+![image](https://user-images.githubusercontent.com/97226289/220195990-596a93c8-5fb7-4b87-84e0-1da2d65d095a.png)
+
 Prérequis : 
 - Avoir un compte actif sur la plateforme
 - Avoir le rôle admin responsable territoire ou supérieur
 
 Accès : Menu > Outil admin > Partenaires
 
-User flow :
+[User flow](https://xd.adobe.com/view/6078cc0b-9cbe-4039-b94d-ba77d50c97f8-352b/screen/cea71ec1-13e3-41d1-a8d9-290d85ff2bda) :
 1. Accéder à la liste des partenaires
 2. Cliquer sur le bouton de suppression
 3. Accéder à la modale de confirmation
