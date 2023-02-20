@@ -37,22 +37,57 @@ S'il sélectionne d'autres désordres mais aucun de ceux ci-dessus ➡️ Parcou
 ## Etape 3 - Détails
 L'usager saisit les détails de ses désordres comme sur le parcours classique.
 
-## Etape 3.b - Non décence énergétique
+## Etape 3.b - Consommation énergétique
 Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant les conditions énoncées aux étapes précédentes.
-1. Question date bail (établissement ou renouvellement)
-    - Si avant 01/01/2023 -> On passe à l'étape 4 - Logement (retour parcours classique Histologe)
-    - Si à partir 01/01/2023 -> question suivante
-2. Question diagnostic DPE disponible ?
-    - Si Oui -> Question suivante
-    - Si non -> On passe à l'étape 4 - Logement et le signalement sera taggé "DPE à vérifier"
-3. Question date DPE ?
-    - Si à partir du 01/01/2023 -> 1 seul champ à renseigner
-    - Avant 01/01/2023 -> 2 champs à renseigner + [calcul](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) à faire
-4. Comparaison [seuil de non décence](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul)
-    - Si > à 450kWh/m²/an -> Tag "non décence énergétique"
-    - Si < ou = à 450kWh/m²/an -> Tag "décence énergétique OK"
+1. Quelle est votre date d'entrée dans le logement ?
+    - En 2023 -> On passe à la question 3
+    - Avant 2023 -> On affiche la question 2
+2. Savez-vous à quelle date votre bail a été renouvelé pour la dernière fois ?
+    - En 2023 -> On passe à la question 3
+    - Avant 2023 -> Sortie A
+    - Je ne sais pas -> Sortie B
+3. Avez-vous un DPE (diagnostic de performance énergétique) pour votre logement ?
+    - Oui -> On passe à la question 4
+    - Non -> Sortie B
+    - Je ne sais pas -> Sortie B 
+4. Quand le DPE de votre logement a-t-il été réalisé ?
+    - En 2023 -> On passe à la question 5 / champ unique
+    - Avant 2023 -> On passe à la question 5 / 2 champs à renseigner + [calcul](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) à faire
+5. Quelle est la consommation en énergie finale indiquée sur votre DPE ?
+    - Affichée si on répond "En 2023" à la question 4
+[Champ texte / chiffres seulement] kWh/m²/an
+Bouton "OK"
+    - Affichée si on répond "Avant 2023" à la question 4
+[Champ texte/ chiffres] m²
+[Champ texte / chiffres seulement] kWh/an
+Bouton "OK"
+6. La consommation d'énergie finale de votre logement est de [chiffre] kWh/m²/an
+    - Si [seuil](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) n'est dépassé -> Sortie C
+    - Si [seuil](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) dépassé -> Sortie D
 
 Une fois ces infos renseignées, on passe à l'étape suivante.
+
+### Les sorties possibles
+En fonction des informations renseignées, on va afficher un message d'info à l'usager avant de le laisser passer à l'étape suivante (étape Logement). En fonction de la sortie, le signalement va être tagué de manière différente dans le BO : 
+- Sortie A : signalement classique, pas de tag non décence énergétique
+- Sortie B : tag "NDE à vérifier"
+- Sortie C : tag "décence énergie OK"
+- Sortie D : tag "NDE avérée"
+
+**Sortie A : Sortie A - Bail avant 01/01/2023**    
+Votre logement n'est pas concerné par les changements de législation.
+Cliquez sur le bouton "Suivant" pour continuer votre signalement sur Histologe !
+
+**Sortie B - infos manquantes**     
+Il nous manque des informations pour déterminer la consommation énergétique de votre logement ! Ces informations pourront vous être demandées plus tard.    
+Cliquez sur le bouton "Suivant" pour compléter votre signalement et le déposer sur Histologe.
+
+**Sortie C. Seuil < ou =450 kWh/m²/an**    
+D'après les informations renseignées, votre logement n'est pas concerné par la non décence énergétique. Cliquez sur le bouton "Suivant" pour compléter votre signalement et le déposer sur Histologe.
+
+**Sortie D - Seuil >450 kWh/m2/an**
+D'après les informations renseignées, votre logement est en situation de non décence énergétique. 
+Vous allez bénéficier d'un accompagnement spécifique sur les problèmes de consommation énergétique dans votre logement. Cliquez sur le bouton "Suivant" pour compléter votre signalement et le déposer sur Histologe !
 
 ## Etape 4 - Logement
 Questions habituelles du formulaire Histologe.     
