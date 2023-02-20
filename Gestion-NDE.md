@@ -1,4 +1,9 @@
 # Gérer les signalements non décence énergétique
+Sommaire : 
+- [Afficher les infos NDE](https://github.com/MTES-MCT/histologe/wiki/Gestion-NDE/_edit#afficher-les-infos-nde)
+- [Modifier les infos NDE]()
+- [Affecter les partenaires concernés]()
+- [Envoyer un courrier type]()
 
 ## Afficher les infos NDE
 Les infos sur la non décence énergétique sont affichés sur les signalements concernés, pour :
@@ -19,6 +24,12 @@ Voir [la maquette](https://xd.adobe.com/view/3fe7a859-dfae-4bc6-99a6-650ce6a179d
 - Ajout d'un label "Non décence énergétique" sous le titre du signalement
 - Ajout d'une box déroulante "Non décence énergétique" reprenant les informations saisies par l'usager
 
+![image](https://user-images.githubusercontent.com/97226289/220177571-65d95d7b-8ade-4400-9789-8659d2efe64e.png)
+
+Le label change en fonction des infos :     
+![image](https://user-images.githubusercontent.com/97226289/220177692-448433e6-681a-491c-9a6b-3d6c9e652600.png)
+![image](https://user-images.githubusercontent.com/97226289/220177772-31968d12-08c6-4d7b-88d4-26017132e18b.png)
+
 ### Infos sur le dashboard
 Sur les territoires d'expérimentation et pour les rôles définis, on ajoute une carte "Non décence énergétique" sur le tableau de bord. Elle permet une redirection vers le listing des signalements avec le filtre "NDE> Tous" actif. 
 
@@ -33,6 +44,8 @@ La carte présentera les infos suivantes :
 -----
 
 ## Modifier les infos NDE
+![image](https://user-images.githubusercontent.com/97226289/220177896-ba64232d-79b3-4c56-acfb-f53b7bbd1691.png)
+
 ### Prérequis : 
 - Avoir le rôle resp. territoire ou super admin
 - Avoir le rôle agent ou admin partenaire + la compétence "non décence énergétique"
