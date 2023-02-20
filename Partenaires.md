@@ -198,12 +198,49 @@ Accès par rôle :
 2. Cliquer sur le bouton "Edition" du user
 3. Accéder au formulaire
 4. Modifier les champs concernés
-6. Cliquer sur "Enregistrer"
+5. Cliquer sur "Enregistrer"
 
 Conséquences :
 - Retour à la fiche partenaire avec success message "L'utilisateur a bien été modifié."
 - L'utilisateur est modifié et visible dans la liste des users du partenaire (sur la fiche partenaire)
 - Si modification de l'adresse email : un email d'activation est envoyé au user
+
+### Transférer un utilisateur (existant)
+Prérequis : 
+- Avoir un compte actif sur la plateforme
+- Avoir le rôle responsable territoire ou supérieur
+
+Accès par rôle : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
+
+User flow:
+1. Accéder à la fiche partenaire
+2. Cliquer sur le bouton "Transfert" du user
+3. Accéder à la modale
+4. Sélectionner un partenaire
+5. Cliquer sur "Enregistrer"
+
+Conséquences :
+- Retour à la fiche partenaire avec success message "L'utilisateur a bien été transféré."
+- L'utilisateur est modifié, il apparaît dans le nouveau partenaire et plus dans l'ancien
+- Un email de transfert est envoyé au user
+
+### Supprimer un utilisateur (existant)
+Prérequis : 
+- Avoir un compte actif sur la plateforme
+- Avoir le rôle responsable territoire ou supérieur
+
+Accès par rôle : Menu > Outil admin > Partenaires > Bouton "voir le partenaire"
+
+User flow:
+1. Accéder à la fiche partenaire
+2. Cliquer sur le bouton "Suppression" du user
+3. Accéder à la modale de confirmation
+4. Cliquer sur "Oui, supprimer"
+
+Conséquences :
+- Retour à la fiche partenaire avec success message "L'utilisateur a bien été supprimé."
+- Le compte user est archivé, il apparaît pour le super admin dans la liste des comptes archivés
+- Un email est envoyé au user pour l'informer de la suppression de son compte
 
 -----
 
