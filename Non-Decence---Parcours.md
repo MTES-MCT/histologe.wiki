@@ -49,7 +49,7 @@ Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant 
     - Je ne sais pas -> Sortie B
 3. Avez-vous un DPE (diagnostic de performance énergétique) pour votre logement ?
     - Oui -> On passe à la question 4
-    - Non -> Sortie B
+    - Non -> Sortie D
     - Je ne sais pas -> Sortie B 
 4. Quand le DPE de votre logement a-t-il été réalisé ?
     - En 2023 -> On passe à la question 5 / champ unique
@@ -58,6 +58,7 @@ Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant 
     - Affichée si on répond "En 2023" à la question 4
 [Champ texte / chiffres seulement] kWh/m²/an
 Bouton "OK"
+        - Mon DPE est vide (option possible pour les DPE 2023) -> Sortie D
     - Affichée si on répond "Avant 2023" à la question 4
 [Champ texte/ chiffres] m²
 [Champ texte / chiffres seulement] kWh/an
