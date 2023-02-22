@@ -78,7 +78,7 @@ En fonction des informations renseignées, on va afficher un message d'info à l
 - Sortie D : tag "Non décence énergétique avérée"
 
 **Sortie A : Sortie A - Bail avant 01/01/2023**    
-Votre logement n'est pas concerné par les changements de législation.
+Votre logement n'est pas concerné par les changements de législation concernant la consommation énergétique.
 Cliquez sur le bouton "Suivant" pour continuer votre signalement sur Histologe !
 
 **Sortie B - infos manquantes**     
