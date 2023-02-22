@@ -56,16 +56,17 @@ Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant 
     - Avant 2023 -> On passe à la question 5 / 2 champs à renseigner + [calcul](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) à faire
 5. Quelle est la consommation en énergie finale indiquée sur votre DPE ?
     - Affichée si on répond "En 2023" à la question 4
-[Champ texte / chiffres seulement] kWh/m²/an
-Bouton "OK"
-        - Mon DPE est vide (option possible pour les DPE 2023) -> Sortie D
+        - [Champ texte / chiffres seulement] kWh/m²/an
+        - Bouton "OK"
+        - Mon DPE est vide -> Sortie D
     - Affichée si on répond "Avant 2023" à la question 4
-[Champ texte/ chiffres] m²
-[Champ texte / chiffres seulement] kWh/an
-Bouton "OK"
+        - [Champ texte/ chiffres] m²
+        - [Champ texte / chiffres seulement] kWh/an
+        - Bouton "OK"
 6. La consommation d'énergie finale de votre logement est de [chiffre] kWh/m²/an
     - Si [seuil](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) n'est dépassé -> Sortie C
     - Si [seuil](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) dépassé -> Sortie D
+    - Si DPE vide -> Sortie D
 
 Une fois ces infos renseignées, on passe à l'étape suivante.
 
