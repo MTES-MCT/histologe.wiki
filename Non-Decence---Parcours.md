@@ -40,7 +40,7 @@ Toutes les questions ne sont pas affichées par défaut. Elles sont affichées u
 
 ## 🆕 Etape - Consommation énergétique
 
-### Intro de la page (cf. [board Miro](https://miro.com/app/board/uXjVPCmxBhw=/?share_link_id=112681180357)
+### Intro de la page (cf. [board Miro](https://miro.com/app/board/uXjVPCmxBhw=/?share_link_id=112681180357))
 Titre : Consommation d'énergie
 
 Texte : Vous avez sélectionné des désordres concernant le chauffage et / ou la consommation d'énergie de votre logement.
