@@ -67,10 +67,12 @@ Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant 
     - Avant 2023 -> On passe à la question 5 / 2 champs à renseigner + [calcul](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Calcul) à faire
 5. Quelle est la consommation en énergie finale indiquée sur votre DPE ?
     - Affichée si on répond "En 2023" à la question 4
+        - ℹ️ Comment trouver l'information sur mon DPE ? -> ouvre la modale DPE 2023
         - [Champ texte / chiffres seulement] kWh/m²/an
         - Bouton "OK"
         - Mon DPE est vide -> Sortie D
     - Affichée si on répond "Avant 2023" à la question 4
+       - ℹ️ Comment trouver l'information sur mon DPE ? -> ouvre une modale DPE avant 2023
         - [Champ texte/ chiffres] m²
         - [Champ texte / chiffres seulement] kWh/an
         - Bouton "OK"
@@ -80,6 +82,22 @@ Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant 
     - Si DPE vide -> Sortie D
 
 Une fois ces infos renseignées, on passe à l'étape suivante.
+
+### Modales
+#### Modale DPE 2023
+Titre : Trouver les informations sur votre DPE    
+Corps :      
+Sur la première page de votre DPE, chercher la **consommation d'énergie primaire**, indiquée en kWh/m²/an.
+Le nombre est situé sur la première page, à côté de l'indice performance du logement (une lettre de A à G).
+
+
+#### Modale DPE avant 2023
+Titre : Trouver les informations sur votre DPE     
+Corps :      
+Vous devez récupérer deux informations sur votre DPE : 
+- La **surface habitable** de votre logement, indiquée en m²
+- La **consommation en énergie finale** de votre logement, indiquée en kWh avec la mention "é.f" (kWhef ou kWhef/an ou kWh é.f.)
+
 
 ### Les sorties possibles
 En fonction des informations renseignées, on va afficher un message d'info à l'usager avant de le laisser passer à l'étape suivante (étape Logement). En fonction de la sortie, le signalement va être tagué de manière différente dans le BO : 
@@ -108,7 +126,27 @@ Questions habituelles du formulaire Histologe.
 On reporte la surface du logement en m² si renseignée en étape 3.B.
 
 ## Etape 5 - Validation
-On ajoute un récapitulatif concernant la non décence énergétique.    
+On ajoute un récapitulatif concernant la non décence énergétique avec le titre "Consommation énergétique".   
+Les infos affichées varient en fonction de la sortie. On n'affiche rien pour la sortie A.
+
+Sortie B : 
+- Situation : à vérifier
+- DPE : à renseigner
+- Bail : à renseigner
+- Consommation : non calculée
+
+Sortie C : 
+- Situation : décence énergétique OK
+- DPE : {date DPE}
+- Bail : {date DPE}
+- Consommation : [chiffre] kWh/m²/an
+
+Sortie D : 
+- Situation : non décence énergétique
+- DPE : {date DPE}
+- Bail : {date DPE}
+- Consommation : [chiffre] kWh/m²/an
+    
 L'usager dépose le signalement. Lors du dépôt, plusieurs informations sont vérifiées : 
 - Les infos précédemment citées pour tagguer le signalement correctement
 - Si la commune du logement fait partie d'une zone permis de louer (voir ci-dessous)
