@@ -39,6 +39,17 @@ L'usager saisit les détails de ses désordres comme sur le parcours classique.
 Toutes les questions ne sont pas affichées par défaut. Elles sont affichées une à une en fonction des réponses de l'usager.
 
 ## 🆕 Etape - Consommation énergétique
+
+### Intro de la page (cf. [board Miro](https://miro.com/app/board/uXjVPCmxBhw=/?share_link_id=112681180357)
+Titre : Consommation d'énergie
+
+Texte : Vous avez sélectionné des désordres concernant le chauffage et / ou la consommation d'énergie de votre logement.
+Depuis le 1er janvier 2023, la législation concernant la consommation d'énergie a évolué ! En effet, les logements consommant le plus d'énergie peuvent être qualifiés de "non décents".
+Répondez aux questions suivantes pour savoir si votre logement est concerné et nous permettre de vous accompagner au mieux !
+
+Message d'info : ℹ️ Les champs marqués d'un astérisque (*) sont obligatoires.
+
+### Questions
 Il s'agit ici de créer une étape supplémentaire pour les usagers remplissant les conditions énoncées aux étapes précédentes.
 1. Quelle est votre date d'entrée dans le logement ?
     - En 2023 -> On passe à la question 3
