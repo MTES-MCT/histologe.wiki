@@ -139,13 +139,13 @@ Sortie B :
 Sortie C : 
 - Situation : décence énergétique OK
 - DPE : {date DPE}
-- Bail : {date DPE}
+- Bail : {date Bail}
 - Consommation : [chiffre] kWh/m²/an
 
 Sortie D : 
 - Situation : non décence énergétique
 - DPE : {date DPE}
-- Bail : {date DPE}
+- Bail : {date Bail}
 - Consommation : [chiffre] kWh/m²/an
     
 L'usager dépose le signalement. Lors du dépôt, plusieurs informations sont vérifiées : 
