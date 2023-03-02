@@ -118,6 +118,7 @@ Cliquez sur le bouton "Continuer" pour compléter votre signalement et le dépos
 D'après les informations renseignées, votre logement n'est pas concerné par la non décence énergétique. Cliquez sur le bouton "Continuer" pour compléter votre signalement et le déposer sur Histologe.
 
 **Sortie D - Seuil >450 kWh/m2/an**
+
 D'après les informations renseignées, votre logement est en situation de non décence énergétique. 
 Vous allez bénéficier d'un accompagnement spécifique sur les problèmes de consommation énergétique dans votre logement. Cliquez sur le bouton "Continuer" pour compléter votre signalement et le déposer sur Histologe !
 
