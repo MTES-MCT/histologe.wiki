@@ -108,18 +108,18 @@ En fonction des informations renseignées, on va afficher un message d'info à l
 
 **Sortie A : Sortie A - Bail avant 01/01/2023**    
 Votre logement n'est pas concerné par les changements de législation concernant la consommation énergétique.
-Cliquez sur le bouton "Suivant" pour continuer votre signalement sur Histologe !
+Cliquez sur le bouton "Continuer" pour compléter votre signalement sur Histologe !
 
 **Sortie B - infos manquantes**     
 Il nous manque des informations pour déterminer la consommation énergétique de votre logement ! Ces informations pourront vous être demandées plus tard.    
-Cliquez sur le bouton "Suivant" pour compléter votre signalement et le déposer sur Histologe.
+Cliquez sur le bouton "Continuer" pour compléter votre signalement et le déposer sur Histologe.
 
 **Sortie C. Seuil < ou =450 kWh/m²/an**    
-D'après les informations renseignées, votre logement n'est pas concerné par la non décence énergétique. Cliquez sur le bouton "Suivant" pour compléter votre signalement et le déposer sur Histologe.
+D'après les informations renseignées, votre logement n'est pas concerné par la non décence énergétique. Cliquez sur le bouton "Continuer" pour compléter votre signalement et le déposer sur Histologe.
 
 **Sortie D - Seuil >450 kWh/m2/an**
 D'après les informations renseignées, votre logement est en situation de non décence énergétique. 
-Vous allez bénéficier d'un accompagnement spécifique sur les problèmes de consommation énergétique dans votre logement. Cliquez sur le bouton "Suivant" pour compléter votre signalement et le déposer sur Histologe !
+Vous allez bénéficier d'un accompagnement spécifique sur les problèmes de consommation énergétique dans votre logement. Cliquez sur le bouton "Continuer" pour compléter votre signalement et le déposer sur Histologe !
 
 ## Etape - Logement
 Questions habituelles du formulaire Histologe.     
