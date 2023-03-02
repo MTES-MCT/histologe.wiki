@@ -12,7 +12,8 @@ Le calcul n'est donc pas nécessaire.
 Pour les DPE réalisés avant janvier 2023, il faut trouver la _consommation annuelle en énergie finale_ et la diviser par la _surface habitable du logement_.
 On applique dont la division suivante : **(kWh/an) / m2**    
 
-Dans les deux cas, on compare le résultat au seuil de non décence :     
+## Dans les deux cas
+On compare le résultat au seuil de non décence :     
 **Pas de non décence =< 450 kWh/m²/an > Non décence énergétique**
 
 Par exemple : 
