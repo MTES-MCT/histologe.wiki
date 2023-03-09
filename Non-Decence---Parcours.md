@@ -169,6 +169,8 @@ Pour les communes concernées par le permis de louer :
 | Thiers | 63430 | 63300
 | Châteldon | 63102 | 63290
 | Courpière | 63125 | 63120
+| Puy-Guillaume |  63291 | 63290
+| La Monnerie-le Montel | 63261 | 63650
 
 **Yonne (89)**
 | Commune | Code INSEE | Code postal
