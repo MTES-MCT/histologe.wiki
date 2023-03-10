@@ -78,12 +78,13 @@ Les champs à remplir dans le formulaire de création dépendent du type de part
 | Email générique | champ texte avec vérif format email | O | N | O | O
 | Type | dropdown liste types | O | N | O | O
 | Compétences | autocomplete sélection multiple | N | N | O | O
-| Codes INSEE | champ texte | O | O | O | O
-| Zone permis de louer* | champ texte | N | O | O | O
+| Codes INSEE* | champ texte | O | O | O | O
+| Zone permis de louer** | champ texte | N | O | O | O
 | URL Esabora | champ texte | N | O | O | O
 | Token Esabora | champ texte | N | O | O | O
 
-*Pour la zone permis de louer : on renseigne les codes INSEE concernés.
+*Pour les codes INSEE : si aucun code renseigné, on considère qu'il est compétent pour le territoire complet.     
+**Pour la zone permis de louer : on renseigne les codes INSEE concernés.
 
 ### Types de partenaires
 Plusieurs [types de partenaires](https://docs.google.com/spreadsheets/d/1j5AjRJ0Oa4ib4VjjbOB10R_aDyvuLILnECFVx-Kp9w0/edit#gid=0) sont disponibles.
@@ -91,24 +92,24 @@ En fonction du type de partenaire sélectionné, différents champs vont être a
 
 | Type | Champ INSEE | Champs ESABORA | Champ zone permis de louer
 | :--- | :---: | :---: | :---:
-| ADIL | N | N | N
-| ARS | N | N | N
-| Association | N | N | N
-| Bailleur social | N | N | N
-| CAF / MSA | N | N | N
+| ADIL | O | N | N
+| ARS | O | N | N
+| Association | O | N | N
+| Bailleur social | O | N | N
+| CAF / MSA | O | N | N
 | CCAS | O | N | N
 | Commune / SCHS | O | O | O
-| Conciliateurs | N | N | N
-| Conseil départemental | N | N | N
-| DDETS | N | N | N
-| DDT/M | N | N | N
+| Conciliateurs | O | N | N
+| Conseil départemental | O | N | N
+| DDETS | O | N | N
+| DDT/M | O | N | N
 | Dispositif rénovation habitat | O | N | N
 | EPCI | O | N | O
 | Opérateur visites et travaux | O | N | N
 | Police / Gendarmerie | O | N | N
 | Préfecture | O | N | N
-| Tribunal | N | N | N
-| Autre | N | N | N
+| Tribunal | O | N | N
+| Autre | O | N | N
 
 ### Compétences
 Les compétences vont permettre d'automatiser certaines actions sur le BO ou d'afficher des informations différentes.     
