@@ -105,7 +105,7 @@ En fonction du type de partenaire sélectionné, différents champs vont être a
 | Dispositif rénovation habitat | O | N | N
 | EPCI | O | N | O
 | Opérateur visites et travaux | O | N | N
-| Police / Gendarmerie | N | N | N
+| Police / Gendarmerie | O | N | N
 | Préfecture | O | N | N
 | Tribunal | N | N | N
 | Autre | N | N | N
