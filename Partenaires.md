@@ -102,11 +102,11 @@ En fonction du type de partenaire sélectionné, différents champs vont être a
 | Conseil départemental | N | N | N
 | DDETS | N | N | N
 | DDT/M | N | N | N
-| Dispositif rénovation habitat | N | N | N
+| Dispositif rénovation habitat | O | N | N
 | EPCI | O | N | O
-| Opérateur visites et travaux | N | N | N
+| Opérateur visites et travaux | O | N | N
 | Police / Gendarmerie | N | N | N
-| Préfecture | N | N | N
+| Préfecture | O | N | N
 | Tribunal | N | N | N
 | Autre | N | N | N
 
