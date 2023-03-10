@@ -107,7 +107,7 @@ En fonction du type de partenaire sélectionné, différents champs vont être a
 | EPCI | O | N | O
 | Opérateur visites et travaux | O | N | N
 | Police / Gendarmerie | O | N | N
-| Préfecture | O | N | N
+| Préfecture / Sous-préfecture | O | N | N
 | Tribunal | O | N | N
 | Autre | O | N | N
 
