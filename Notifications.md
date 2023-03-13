@@ -9,6 +9,7 @@ Des notifications sont disponibles sur le BO de la plateforme.
 | Déclencheur | Contenu | Agents | Resp. territoire | Super Admin
 | :--- | :--- | :---: | :---: | :---:
 | Une date de visite future a été renseignée | ID signalement / Date / Une visite du logement a été programmée / Auteur | O <br/> (sauf partenaire concerné) | O <br/> (sauf si auteur) | N
+| Aucune date de visite renseignée 15 jours après que le partenaire avec la compétence "visite" a accepté l'affectation | ID signalement / Date / Veuillez renseigner une date de visite / Message automatique | O <br/> (si compétence visite) | O | N
 | Modification de la date de visite | ID signalement / Date / La date de visite du logement a été modifiée / Auteur | O <br/> (sauf partenaire concerné) | O <br/> (sauf si auteur) | N
 | Rappel visite à J-2 | ID signalement / Date / La date de visite du logement a été modifiée / Message automatique | O <br/> (partenaire concerné uniquement) | N | N
 | Rappel à J+2 pour renseigner la conclusion (si non renseignée) | ID signalement / Date / Veuillez renseigner la conclusion de la visite du logement / Message automatique | O <br/> (partenaire concerné uniquement) | N | N
