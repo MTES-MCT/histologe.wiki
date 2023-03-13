@@ -49,7 +49,7 @@ Le tableau ci-dessous liste les emails générés par la plateforme, l'action qu
 | **Reactivation compte** | Le compte archivé a été réactivé par un SA | O | O | O | O | /
 | **A créer** Date de visite | Une date de visite a été renseignée | O (hors auteur) | O (hors partenaire auteur) | O (sauf si auteur) | N
 | **A créer** Rappel de visite J-2 | Rappel de la date de visite à J-2 | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
-| **A créer** Conclusion de visite à renseigner | Rappel à J+2 pour renseigner la conclusion (si non renseignée) | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
+| **A créer** Conclusion de visite à renseigner J+2 | Rappel à J+2 pour renseigner la conclusion (si non renseignée) | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
 | **A créer** Conclusion de visite disponible | La conclusion de visite a été renseignée | O (hors auteur) | O (hors partenaire auteur) | O (sauf si auteur) | N
 
 _\* AP : Admin partenaire_   
