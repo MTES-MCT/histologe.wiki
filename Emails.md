@@ -24,7 +24,6 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 |**[nouveau_suivi_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | /
 | **[closed_to_usager_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_usager_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | Le motif de clôture saisi est envoyé dans l'email
 | **A créer** Date de visite | Une date de visite est prévue | /
-| **A créer** Date de visite à renseigner | Aucune date de visite renseignée 15 jours après que le partenaire avec la compétence "visite" a accepté l'affectation | /
 | **A créer** Rappel date visite | Rappel date de visite : J-2 de la date | /
 | **A créer** Modification date visite | La date de visite a été modifiée | /
 | **A créer** Conclusion visite | La conclusion de visite renseignée | /
@@ -49,6 +48,7 @@ Le tableau ci-dessous liste les emails générés par la plateforme, l'action qu
 | **[closed_to_partners_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_partners_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | O | O | N | N | /
 | **Reactivation compte** | Le compte archivé a été réactivé par un SA | O | O | O | O | /
 | **A créer** Date de visite | Une date de visite a été renseignée | O (hors auteur) | O (hors partenaire auteur) | O (sauf si auteur) | N
+| **A créer** Date de visite à renseigner | Aucune date de visite renseignée 15 jours après que le partenaire avec la compétence "visite" a accepté l'affectation | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
 | **A créer** Rappel de visite J-2 | Rappel de la date de visite à J-2 | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
 | **A créer** Conclusion de visite à renseigner J+2 | Rappel à J+2 pour renseigner la conclusion (si non renseignée) | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
 | **A créer** Conclusion de visite disponible | La conclusion de visite a été renseignée | O (hors auteur) | O (hors partenaire auteur) | O (sauf si auteur) | N
