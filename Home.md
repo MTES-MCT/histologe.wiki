@@ -26,6 +26,7 @@
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
+* [Suivis automatiques](/MTES-MCT/histologe/wiki/Suivis-automatiques)
 * [Visite](/MTES-MCT/histologe/wiki/Visite)
 * [Partenaires](/MTES-MCT/histologe/wiki/Partenaires)
 * [Comptes archivés](/MTES-MCT/histologe/wiki/Comptes-archives)
