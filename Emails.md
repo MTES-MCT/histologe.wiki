@@ -25,6 +25,7 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 | **[closed_to_usager_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_usager_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | Le motif de clôture saisi est envoyé dans l'email
 | **A créer** Date de visite | Une date de visite est prévue | /
 | **A créer** Rappel date visite | Rappel date de visite : J-2 de la date | /
+| **A créer** Modification date visite | La date de visite a été modifiée | /
 | **A créer** Conclusion visite | La conclusion de visite renseignée | /
 | **A créer** Annulation visite | La visite est annulée | /
 
