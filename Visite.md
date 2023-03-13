@@ -13,15 +13,14 @@ Principes :
 
 
 ## Définir une date de visite
-
-![image](https://user-images.githubusercontent.com/97226289/224675007-1cfcaebc-58f3-4065-82a8-828d97714988.png)
-
 User flow: 
 1. Accéder à la page de signalement
 2. Cliquer sur le bouton "ajouter une visite"
 3. Accéder à la modale
 4. Renseigner la date 
 5. Cliquer sur "Enregistrer"
+
+![image](https://user-images.githubusercontent.com/97226289/224676026-8169bf19-f624-4769-9561-b587864c8d9e.png)
 
 Champs disponible : 
 | Champ | Type | Role | Obligatoire
