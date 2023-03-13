@@ -24,6 +24,7 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 |**[nouveau_suivi_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | /
 | **[closed_to_usager_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_usager_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | Le motif de clôture saisi est envoyé dans l'email
 | **A créer** Date de visite | Une date de visite est prévue | /
+| **A créer** Date de visite à renseigner | Aucune date de visite renseignée 15 jours après que le partenaire avec la compétence "visite" a accepté l'affectation | /
 | **A créer** Rappel date visite | Rappel date de visite : J-2 de la date | /
 | **A créer** Modification date visite | La date de visite a été modifiée | /
 | **A créer** Conclusion visite | La conclusion de visite renseignée | /
