@@ -23,6 +23,10 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 | **[refus_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/refus_signalement_email.html.twig)** | Refus du signalement par un RT | L'email contient le motif du refus saisi par le responsable territoire
 |**[nouveau_suivi_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | /
 | **[closed_to_usager_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_usager_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | Le motif de clôture saisi est envoyé dans l'email
+| **A créer** Date de visite | Une date de visite est prévue | /
+| **A créer** Rappel date visite | Rappel date de visite : J-2 de la date | /
+| **A créer** Conclusion visite | La conclusion de visite renseignée | /
+| **A créer** Annulation visite | La visite est annulée | /
 
 
 ## Emails pour les partenaires
@@ -41,7 +45,11 @@ Le tableau ci-dessous liste les emails générés par la plateforme, l'action qu
 | **[nouveau_suivi_signalement_back_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/nouveau_suivi_signalement_back_email.html.twig)** | Un nouveau suivi a été ajouté au signalement | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi
 | **[closed_to_partner_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_partner_signalement_email.html.twig)** | Le partenaire a clôturé le signalement pour lui | O | O | O | N | Envoyé uniquement aux users d'un autre partenaire que l'auteur du suivi 
 | **[closed_to_partners_signalement_email](https://github.com/MTES-MCT/histologe/blob/main/templates/emails/closed_to_partners_signalement_email.html.twig)** | Le signalement a été clôturé (clôture totale) | O | O | N | N | /
-| **A créer** | Le compte archivé a été réactivé par un SA | O | O | O | O | /
+| **Reactivation compte** | Le compte archivé a été réactivé par un SA | O | O | O | O | /
+| **A créer** Date de visite | Une date de visite a été renseignée | O (hors auteur) | O (hors partenaire auteur) | O (sauf si auteur) | N
+| **A créer** Rappel de visite J-2 | Rappel de la date de visite à J-2 | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
+| **A créer** Conclusion de visite à renseigner | Rappel à J+2 pour renseigner la conclusion (si non renseignée) | O (opérateur uniquement) | O (partenaire opérateur uniquement) | O (si opérateur) | N
+| **A créer** Conclusion de visite disponible | La conclusion de visite a été renseignée | O (hors auteur) | O (hors partenaire auteur) | O (sauf si auteur) | N
 
 _\* AP : Admin partenaire_   
 _RT : responsable territoire_   
