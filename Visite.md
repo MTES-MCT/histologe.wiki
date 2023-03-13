@@ -14,6 +14,8 @@ Principes :
 
 ## Définir une date de visite
 
+![image](https://user-images.githubusercontent.com/97226289/224675007-1cfcaebc-58f3-4065-82a8-828d97714988.png)
+
 User flow: 
 1. Accéder à la page de signalement
 2. Cliquer sur le bouton "ajouter une visite"
@@ -26,6 +28,8 @@ Champs disponible :
 | :--- | :--- | :--- | :---:
 | Date | date picker | Tous | O
 | Opérateur de visite | Dropdown avec liste des partenaires ayant la compétence visite | Resp. territoire et + | O
+
+![image](https://user-images.githubusercontent.com/97226289/224675090-7a6fa405-fc5a-4ea1-afbe-80e91e06d373.png)
 
 Conséquences : 
 - Retour à la page signalement avec un success message "La date de visite a bien été définie".
@@ -66,6 +70,8 @@ Conséquences :
 Prérequis : 
 - une date de visite future doit être définie
 - doit être agent du partenaire responsable de la visite ou rôle supérieur
+
+![image](https://user-images.githubusercontent.com/97226289/224675399-049a860a-ad86-4a6b-82a9-42cf959b1931.png)
 
 User flow: 
 1. Accéder à la page de signalement
@@ -111,6 +117,7 @@ Conséquences :
 Prérequis : 
 - être le jour ou après la date de visite prévue
 - doit être agent du partenaire responsable de la visite ou rôle supérieur
+![image](https://user-images.githubusercontent.com/97226289/224675261-dd644055-9ed7-4639-a30c-5f8d87f73713.png)
 
 User flow: 
 1. Accéder à la page de signalement
@@ -118,6 +125,8 @@ User flow:
 3. Accéder à la modale
 4. Renseigner les infos (champs différents si visite non effectuée)
 5. Cliquer sur "Enregistrer"
+
+![image](https://user-images.githubusercontent.com/97226289/224675547-ca80568a-e39f-40d1-95f1-be426d5b7655.png)
 
 Champs disponible : 
 | Champ | Type | Role | Obligatoire
@@ -138,3 +147,5 @@ Conséquences :
 - Si visite non effectuée : 
     - Retour à la page signalement avec un success message "Les informations de la visite ont bien été renseignées.".
     - Un suivi automatique "conclusion visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
+
+![image](https://user-images.githubusercontent.com/97226289/224675653-ce9fb515-cb86-4d66-ab17-71907db0018d.png)
