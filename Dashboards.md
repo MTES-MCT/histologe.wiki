@@ -29,11 +29,11 @@ Sous titre : Bienvenue sur votre tableau de bord !
     - Compteur : nb de nouvelles affectations -> mis à jour quand les affectations sont acceptées ou refusées
     - Couleur compteur : orange terre battue
 - **Nouveaux suivis** : 
-    - Accès : listing des signalements filtré sur ceux ayant eu un au moins un suivi non-automatique (saisi par un partenaire ou l'usager) depuis la dernière visite sur le suivi
+    - Accès : listing des signalements acceptés ou en attente filtré sur ceux ayant eu un au moins un suivi non-automatique (saisi par un partenaire ou l'usager) depuis la dernière visite sur le suivi
     - Compteur : nb de signalements avec nouveau suivi -> mis à jour à la visite de la page signalement (même système que pour les notifs)
     - Couleur compteur : bleu info
 - **Sans suivi** : 
-    - Accès : Listing des signalement filtré sur les signalements sans nouveau suivi non-automatique depuis 30 jours ou plus
+    - Accès : Listing des signalement acceptés ou en attente filtré sur les signalements sans nouveau suivi non-automatique depuis 30 jours ou plus
     - Compteur : Nb de signalements sans suivi -> mis à jour quand nouveau signalement
     - Couleur compteur : bleu info
 - **Tous les signalements**
@@ -78,11 +78,11 @@ Sous titre : Bienvenue sur votre tableau de bord !
     - Compteur : nb de nouveaux signalements -> mis à jour quand les signalements sont acceptés ou refusés
     - Couleur compteur : orange terre battue
 - **Nouveaux suivis** : 
-    - Accès : listing des signalements filtré sur ceux ayant eu un au moins un suivi non-automatique (saisi par un partenaire ou l'usager) depuis la dernière visite sur le suivi
+    - Accès : listing des signalements acceptés ou en attente filtré sur ceux ayant eu un au moins un suivi non-automatique (saisi par un partenaire ou l'usager) depuis la dernière visite sur le suivi
     - Compteur : nb de signalements avec nouveau suivi -> mis à jour à la visite de la page signalement (même système que pour les notifs)
     - Couleur compteur : bleu info
 - **Sans suivi** : 
-    - Accès : Listing des signalement filtré sur les signalements sans nouveau suivi non automatique depuis 30 jours ou plus
+    - Accès : Listing des signalement acceptés ou en attente filtré sur les signalements sans nouveau suivi non automatique depuis 30 jours ou plus
     - Compteur : Nb de signalements sans suivi -> mis à jour quand nouveau signalement
     - Couleur compteur : bleu info
 - **Clôtures partenaires** : 
