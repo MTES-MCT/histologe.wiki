@@ -12,8 +12,8 @@ Les manipulations doivent être faites pour chacun des services une fois par sem
 * Saisir la commande suivante : `aws s3 cp s3://URL / --recursive`
 
 
-# Automatisation
-Un script est disponible à déposer sur `~/histologe/scripts/local/backup.sh`
+## Automatisation
+Un script est disponible permettant de faire les sauvegardes nécessaires et il est à déposer sur `~/histologe/scripts/local/backup.sh`
 
 ```bash
 #!/bin/bash
