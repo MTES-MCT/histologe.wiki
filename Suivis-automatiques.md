@@ -2,6 +2,19 @@
 
 Certains suivis sont créés automatiquement suites à des actions dans le BO. Ils sont détaillés ici.
 
+## Suivis auto existants 
+- Signalement validé
+- Le signalement a été refusé avec le motif suivant {{motif refus}}
+- Modification du signalement par un partenaire
+- Ajout de documents au signalement : {{liste des documents}}
+- Ajout de photos au signalement : {{liste des photos}}
+- Signalement clôturé car non valide avec le motif suivant : {{motif refus}}
+- Signalement rouvert pour {{partenaire}}
+- Signalement rouvert pour tous les partenaires
+- Le signalement a été clôturé pour tous les partenaires avec le motif suivant {{motif clôture}}
+- Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}}
+
+
 ## Suivis visite
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager 
