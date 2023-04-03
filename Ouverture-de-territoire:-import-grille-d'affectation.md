@@ -10,6 +10,8 @@ L'ouverture d'un territoire sur la plateforme Histologe nécessite un import de 
 
 
 ## Pré-requis
+> Cette étape de pré-requis est temporaire mais doit nécessiter le traitement de ce ticket. 
+https://github.com/MTES-MCT/histologe/issues/842
 
 ### Nettoyage csv
 
