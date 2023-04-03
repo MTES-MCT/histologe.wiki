@@ -54,6 +54,7 @@ Vérifier que les emails utilisateur sont unique et que ce n'est pas e-mail part
 
 Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
 
+### Pensez à bien sauvegarder vos mises à jour.
 
 ### AWS client S3
 Vérfier que le client aws S3 est bien installé
