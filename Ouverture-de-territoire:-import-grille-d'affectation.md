@@ -4,13 +4,56 @@ L'ouverture d'un territoire sur la plateforme Histologe nécessite un import de 
 
 
 ## Téléchargement de la grille
-* Télécharger la grille d'affectation au format CSV et la déposer sur le dossier `data/grid-affectation` en respectant la nomenclature suivante: `grille_affectation_[code_territoire_2_chiffre].csv`
+* Télécharger la grille d'affectation depuis la google sheet `0.Déploiement HISTOLOGE.xlsx` au format CSV et la déposer sur le dossier de votre projet histologe `data/grid-affectation` en respectant la nomenclature suivante: `grille_affectation_[code_territoire_2_chiffre].csv`
 
     * > Exemple: data/grid-affectation/grille_affectation_07.csv pour le territoire de l'Ardèche.
 
 
 ## Pré-requis
 
+### Nettoyage csv
+
+#### 1. Suppression de la première ligne
+
+Supprimer la première ligne vide du CSV puis enregistrer à nouveau
+![image](https://user-images.githubusercontent.com/5757116/229451308-bbdbb178-fe20-4bf4-b598-23bba7840205.png)
+
+#### 1. Déplacement des colonnes
+
+Les colonnes doivent être mises dans un ordre afin que la commande puisse traiter la grille
+
+| Institution | Partenaire | Codes insee |  E-mail d'équipe | Rôle | Prénom | Nom | E-mail |
+|-------------|------------|-------------|------------------|------|--------|-----|--------|
+
+#### 1. Revue des valeurs de colonne 
+
+##### Colonne n°2: `Partenaire`
+
+* Si l’institution est un partenaire alors laisser la colonne vide
+* Si l'institution est une commune alors écrire `commune`
+
+##### Colonne n°4: `E-mail d'équipe`:
+Vérifier que les emails de partenaires sont unique.
+
+Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
+
+
+##### Colonne n°5 `Rôle`:
+
+Vérifier que les rôles `Responsable Territoire` et `Utilisateur` ont bien été attribué. L'orthographe des rôles et la casse doivent être respectées.
+
+Il est important d'avoir un responsable territoire pour la bonne gestion du territoire.
+
+Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
+
+##### Colonne n°8 `E-mail`:
+
+Vérifier que les emails utilisateur sont unique et que ce n'est pas e-mail partenaire
+
+Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
+
+
+### AWS client S3
 Vérfier que le client aws S3 est bien installé
 
 ```bash
@@ -19,16 +62,20 @@ aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
 ```
 [Documention installation AWS CLI](https://docs.ovh.com/fr/storage/object-storage/s3/getting-started-with-object-storage/)
 
-Définir la variable d'environnement du bucket afin de pouvoir exécuter le script shell
+
+
+## Téléversement de la grille
+
+1. Ouvrir un terminal depuis le projet Histologe
+
+1. Définir variable d'environnement du bucket
 ```bash
 $ export BUCKET_URL=my-bucket-name
 ```
 Il s'agit dans le projet de la variable d'environnement `S3_BUCKET` de `.env.local`
 
 
-## Téléversement de la grille
-1. Supprimer la première ligne vide du CSV puis enregistrer à nouveau
-1. Depuis un terminal, exécuter la commande ci dessous afin de déposer le fichier dans le service de stockage de fichier.
+1. Exécuter la commande ci dessous afin de déposer le fichier CSV dans le bucket
 
 ```bash
 $ # ./scripts/upload-s3.sh grid [code_territoire_2_chiffres]
