@@ -65,6 +65,8 @@ aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
 
 ## Téléversement de la grille
 
+### Effectuer la procédure en local dans un premier temps, puis en préprod en définissant le BUCKET de la preprod
+
 1. Ouvrir un terminal depuis le projet Histologe
 
 2. Définir variable d'environnement du bucket
@@ -104,3 +106,4 @@ Le support reçoit également un mail de confirmation
 
 ![image](https://user-images.githubusercontent.com/5757116/216337191-90677101-19aa-4238-be4d-154d3648b5f3.png)
 
+### Si tout est OK, téléverser la grille en mettant à jour la variable d'environnement et exécuter la commande en production
