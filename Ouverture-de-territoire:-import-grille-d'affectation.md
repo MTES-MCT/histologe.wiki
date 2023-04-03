@@ -44,7 +44,7 @@ Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
 
 Vérifier que les rôles `Responsable Territoire` et `Utilisateur` ont bien été attribué. L'orthographe des rôles et la casse doivent être respectées.
 
-Il est important d'avoir un responsable territoire pour la bonne gestion du territoire.
+Il est important d'avoir un/des responsable(s) territoire pour la bonne gestion du territoire et en général c'est la DDT 
 
 Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
 
