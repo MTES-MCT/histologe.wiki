@@ -3,6 +3,8 @@
 ### Historique
 Merci de prendre en compte le dernier sur les derniers signalements importés: 18, 48, 73, 38, 81
 
+https://github.com/MTES-MCT/histologe/issues/761
+
 ### Description
 Une commande permet de faire un import d'une liste de signalement rempli saisie dans une feuille excel. Ces derniers seront tagués comme étant importés. 
 
@@ -21,6 +23,8 @@ Définir la variable d'environnement du bucket de DEV afin de pouvoir exécuter 
 $ export BUCKET_URL=my-bucket-name
 ```
 Il s'agit dans le projet de la variable d'environnement `S3_BUCKET` de `.env.local`
+
+Lors l'import en production, mettre à jour la variable d'environnement
 
 ## Étapes
 ### 1. Préparation
