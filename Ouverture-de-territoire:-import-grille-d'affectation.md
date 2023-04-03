@@ -18,14 +18,14 @@ L'ouverture d'un territoire sur la plateforme Histologe nécessite un import de 
 Supprimer la première ligne vide du CSV puis enregistrer à nouveau
 ![image](https://user-images.githubusercontent.com/5757116/229451308-bbdbb178-fe20-4bf4-b598-23bba7840205.png)
 
-#### 1. Déplacement des colonnes
+#### 2. Déplacement des colonnes
 
 Les colonnes doivent être mises dans un ordre afin que la commande puisse traiter la grille
 
 | Institution | Partenaire | Codes insee |  E-mail d'équipe | Rôle | Prénom | Nom | E-mail |
 |-------------|------------|-------------|------------------|------|--------|-----|--------|
 
-#### 1. Revue des valeurs de colonne 
+#### 3. Revue des valeurs de colonne 
 
 ##### Colonne n°2: `Partenaire`
 
@@ -63,19 +63,18 @@ aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
 [Documention installation AWS CLI](https://docs.ovh.com/fr/storage/object-storage/s3/getting-started-with-object-storage/)
 
 
-
 ## Téléversement de la grille
 
 1. Ouvrir un terminal depuis le projet Histologe
 
-1. Définir variable d'environnement du bucket
+2. Définir variable d'environnement du bucket
 ```bash
 $ export BUCKET_URL=my-bucket-name
 ```
 Il s'agit dans le projet de la variable d'environnement `S3_BUCKET` de `.env.local`
 
 
-1. Exécuter la commande ci dessous afin de déposer le fichier CSV dans le bucket
+3. Exécuter la commande ci dessous afin de déposer le fichier CSV dans le bucket
 
 ```bash
 $ # ./scripts/upload-s3.sh grid [code_territoire_2_chiffres]
