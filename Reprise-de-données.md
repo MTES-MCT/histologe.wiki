@@ -41,7 +41,7 @@ make console app="import-signalement 81"
 
 Pour la pré-production et production
 ```bash
-$ scalingo -a [nom-application] run php bin/console app:update-doc-signalement [code_territoire]
+$ scalingo -a [nom-application] run php bin/console app:import-signalement [code_territoire]
 ```
 
 ## Reprise des images
