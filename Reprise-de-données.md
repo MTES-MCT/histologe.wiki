@@ -31,13 +31,15 @@ Il s'agit dans le projet de la variable d'environnement `S3_BUCKET` de `.env.loc
 - [ ] Exécuter la commande ` ./scripts/upload-s3.sh signalement [code_territoire]` qui va permettre de pousser le fichier sur le bucket.
 - [ ] Vérifier que le fichier a bien été poussé `aws s3 ls [BUCKET_URL]/csv/`
 
-### 3. Exécution de la commande
+### 3. Exécution de la commande Symfony
 
 En local
 
-` make console action=process-all zip="01"` permet d'executer l'étape 2 et 3 pour l'environnement local
+```bash
+make console app="import-signalement 81"
+```
 
-Pour la production
+Pour la pré-production et production
 ```bash
 $ scalingo -a [nom-application] run php bin/console app:update-doc-signalement [code_territoire]
 ```
