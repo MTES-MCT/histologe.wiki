@@ -91,5 +91,5 @@ Exemple: Template actuel
 
 **Full Changelog**: https://github.com/MTES-MCT/histologe/compare/1.7.2...1.7.3
 ```
-### Informer l'équipe en collant la release note sur le channel mattermost
+1. Informer l'équipe en collant la release note sur le channel mattermost
 
