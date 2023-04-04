@@ -5,16 +5,21 @@ Scalingo est utilisé pour gérer les déploiements Histologe
 Pour pouvoir faire un déploiement, vous devez au préalable être rajouté dans l'organisation github et scalingo par un membre de l'équipe.
 
 ### ⚙️ Staging
-Le projet est automatiquement déployé lorsqu'une pull request est mergé sur la branche **develop** et **l'intégration contnue est validé**.
+Le projet est automatiquement déployé lorsqu'une pull request est mergée sur la branche **develop** et **l'intégration continue est validée**.
 
 Le suivi du déploiement se fait sur la plateforme scalingo
 
 Cliquer sur _histologe-staging_ puis l'onglet _Déploiement_
 
+Si besoin de jouer une commande sur la staging : 
+```
+scalingo -a histologe-staging run php bin/console app:nom-commande-a-jouer
+```
+
 ### 🚀 Production
 
 #### 🤓 Remarque sur le système de numérotation des tags/releases
-Le système de numérotation de version utilisé est des plus classique MAJOR.MINOR.PATCH, voici une brève description de comment elle est utilisé chez Histologe.
+Le système de numérotation de version utilisé est des plus classiques : MAJOR.MINOR.PATCH, voici une brève description de comment elle est utilisée chez Histologe.
 
 > La _MAJOR_ version est utilisée lorsqu'il y a des changements importants dans l'application qui peuvent nécessiter des mises à jour importantes dans les systèmes utilisant l'application.
 
@@ -27,14 +32,14 @@ La mise en production est faite par un membre de l'équipe depuis son poste en m
 
 Une fois les mises à jour poussées vers main, le déploiement se fait automatiquement.
 
-🔧 1. Mises à jour de la branches locale `develop`
+🔧 1. Mise à jour de la branche locale `develop`
 
 ```bash
 $ git checkout develop
 $ git pull origin develop
 ```
 
-🔧 2. Mises à jour de la branches locale `main`
+🔧 2. Mise à jour de la branche locale `main`
 
 ```bash
 $ git checkout main
@@ -54,24 +59,25 @@ $ git merge develop
 $ git push origin main
 ```
 
-Le projet est automatiquement déployé lorsque **l'intégration continue est validé**.
+Le projet est automatiquement déployé lorsque **l'intégration continue est validée**.
 
 Le suivi du déploiement se fait sur la plateforme scalingo
 
 Cliquer sur _histologe_ puis l'onglet _Déploiement_
 
 ### 📚 Publication de la release note
+
+Nous utilisons les tags pour marquer la version de l'application. 
+
+Consultez la liste des tags afin de créer le tag de la prochaine version
+https://github.com/MTES-MCT/histologe/tags
+
 🔧 1. Créer un tag de release `main`
 
 ```bash
 $ git tag 1.7.4
 $ git push origin 1.7.4
 ```
-Nous utilisons les tags pour marquer la version de l'application. 
-
-Consultez la liste des tags afin de créer le tag de la prochaine version
-https://github.com/MTES-MCT/histologe/tags
-
 
 🔧 2. Créer une release à partir du tag
 
@@ -79,7 +85,7 @@ https://github.com/MTES-MCT/histologe/tags
 
 🔧 4. Créer une release à partir du tag précédemment crée en cliquant [Draft a new release](https://github.com/MTES-MCT/histologe/releases/new)
 
-🔧 5. Générer la release note afin de récupérer les titres des pull request et faire les modifications nécéssaires en vous basant des précédentes releases.
+🔧 5. Générer la release note afin de récupérer les titres des pull request et faire les modifications nécéssaires en vous basant sur les précédentes releases.
 
 Exemple: Template actuel
 ```
@@ -94,7 +100,7 @@ Exemple: Template actuel
 
 **Full Changelog**: https://github.com/MTES-MCT/histologe/compare/1.7.2...1.7.3
 ```
-🔧 6. Informer l'équipe en collant la release note sur le channel mattermost
+🔧 6. Informer l'équipe en collant la release note sur le channel mattermost histologe---dev-et-ux
 
 
 ### :abacus: Commandes
@@ -102,5 +108,5 @@ Exemple: Template actuel
 Vérifier avec l'équipe technique s'il y a des commandes à jouer.
 
 ```
-scalingo -a histologe run php bin/console app:nom-nommande-a-jouer
+scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 ```
