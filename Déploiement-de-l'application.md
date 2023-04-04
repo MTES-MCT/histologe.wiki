@@ -25,7 +25,7 @@ Le système de numérotation de version utilisé est des plus classique MAJOR.MI
 
 La mise en production est faite par un membre de l'équipe depuis son poste en mergeant develop vers main.
 
-Une fois les mises à jour poussé vers main, le déploiement se fait automatiquement.
+Une fois les mises à jour poussées vers main, le déploiement se fait automatiquement.
 
 🔧 1. Mises à jour de la branches locale `develop`
 
