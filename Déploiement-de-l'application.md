@@ -96,3 +96,11 @@ Exemple: Template actuel
 ```
 🔧 6. Informer l'équipe en collant la release note sur le channel mattermost
 
+
+### :abacus: Commandes
+
+Vérifier avec l'équipe technique s'il y a des commandes à jouer.
+
+```
+scalingo -a histologe run php bin/console app:nom-nommande-a-jouer
+```
