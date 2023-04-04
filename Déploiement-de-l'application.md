@@ -25,7 +25,7 @@ Le système de numérotation de version utilisé est des plus classiques : MAJOR
 
 > La _MINOR_ version est utilisée lorsqu'une nouvelle fonctionnalité est ajoutée à l'application.
 
-> La _PATCH_ version est utilisée lorsqu'une modification est apportée à l'application pour corriger un bogue.
+> La _PATCH_ version est utilisée lorsqu'une modification est apportée à l'application pour corriger un bogue ou apporter une amélioration.
 
 
 La mise en production est faite par un membre de l'équipe depuis son poste en mergeant develop vers main.
@@ -72,7 +72,7 @@ Nous utilisons les tags pour marquer la version de l'application.
 Consultez la liste des tags afin de créer le tag de la prochaine version
 https://github.com/MTES-MCT/histologe/tags
 
-🔧 1. Créer un tag de release `main`
+🔧 1. Créer un tag de release depuis `main`
 
 ```bash
 $ git tag 1.7.4
