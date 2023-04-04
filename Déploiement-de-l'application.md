@@ -13,7 +13,7 @@ Cliquer sur _histologe-staging_ puis l'onglet _Déploiement_
 
 ### 🚀 Production
 
-#### Remarque sur le système de numérotation des tags/releases
+#### 🤓 Remarque sur le système de numérotation des tags/releases
 Le système de numérotation de version utilisé est des plus classique MAJOR.MINOR.PATCH, voici une brève description de comment elle est utilisé chez Histologe.
 
 > La _MAJOR_ version est utilisée lorsqu'il y a des changements importants dans l'application qui peuvent nécessiter des mises à jour importantes dans les systèmes utilisant l'application.
@@ -27,28 +27,28 @@ La mise en production est faite par un membre de l'équipe depuis son poste en m
 
 Une fois les mises à jour poussé vers main, le déploiement se fait automatiquement.
 
-1. Mises à jour de la branches locale `develop`
+🔧 1. Mises à jour de la branches locale `develop`
 
 ```bash
 $ git checkout develop
 $ git pull origin develop
 ```
 
-2. Mises à jour de la branches locale `main`
+🔧 2. Mises à jour de la branches locale `main`
 
 ```bash
 $ git checkout main
 $ git pull origin main
 ```
 
-3. Merger `develop` dans `main`
+🔧 3. Merger `develop` dans `main`
 
 ```bash
 $ git checkout main
 $ git merge develop
 ```
 
-4. Pousser les mises à jour depuis `main`
+🔧 4. Pousser les mises à jour depuis `main`
 
 ```bash
 $ git push origin main
@@ -61,7 +61,7 @@ Le suivi du déploiement se fait sur la plateforme scalingo
 Cliquer sur _histologe_ puis l'onglet _Déploiement_
 
 ### 📚 Publication de la release note
-1. Créer un tag de release `main`
+🔧 1. Créer un tag de release `main`
 
 ```bash
 $ git tag 1.7.4
@@ -73,10 +73,10 @@ Consultez la liste des tags afin de créer le tag de la prochaine version
 https://github.com/MTES-MCT/histologe/tags
 
 
-1. Créer une release à partir du tag
-1. Cliquer sur [Releases](https://github.com/MTES-MCT/histologe/releases)
-1. Créer une release à partir du tag précédemment crée en cliquant [Draft a new release](https://github.com/MTES-MCT/histologe/releases/new)
-1. Générer la release note afin de récupérer les titres des pull request et faire les modifications nécéssaires en vous basant des précédentes releases.
+🔧 1. Créer une release à partir du tag
+🔧 1. Cliquer sur [Releases](https://github.com/MTES-MCT/histologe/releases)
+🔧 1. Créer une release à partir du tag précédemment crée en cliquant [Draft a new release](https://github.com/MTES-MCT/histologe/releases/new)
+🔧 1. Générer la release note afin de récupérer les titres des pull request et faire les modifications nécéssaires en vous basant des précédentes releases.
 
 Exemple: Template actuel
 ```
@@ -91,5 +91,5 @@ Exemple: Template actuel
 
 **Full Changelog**: https://github.com/MTES-MCT/histologe/compare/1.7.2...1.7.3
 ```
-5. Informer l'équipe en collant la release note sur le channel mattermost
+🔧 5. Informer l'équipe en collant la release note sur le channel mattermost
 
