@@ -1,17 +1,17 @@
-## Déploiement
+## 🔥 Déploiement
 Scalingo est utilisé pour gérer les déploiements Histologe
 
-### Prérequis
+### 💡Prérequis
 Pour pouvoir faire un déploiement, vous devez au préalable être rajouté dans l'organisation github et scalingo par un membre de l'équipe.
 
-### Staging
+### ⚙️ Staging
 Le projet est automatiquement déployé lorsqu'une pull request est mergé sur la branche **develop** et **l'intégration contnue est validé**.
 
 Le suivi du déploiement se fait sur la plateforme scalingo
 
 Cliquer sur _histologe-staging_ puis l'onglet _Déploiement_
 
-### Production
+### 🚀 Production
 
 #### Remarque sur le système de numérotation des tags/releases
 Le système de numérotation de version utilisé est des plus classique MAJOR.MINOR.PATCH, voici une brève description de comment elle est utilisé chez Histologe.
@@ -60,7 +60,7 @@ Le suivi du déploiement se fait sur la plateforme scalingo
 
 Cliquer sur _histologe_ puis l'onglet _Déploiement_
 
-### Publication de la release note
+### 📚 Publication de la release note
 1. Créer un tag de release `main`
 
 ```bash
@@ -91,5 +91,5 @@ Exemple: Template actuel
 
 **Full Changelog**: https://github.com/MTES-MCT/histologe/compare/1.7.2...1.7.3
 ```
-1. Informer l'équipe en collant la release note sur le channel mattermost
+5. Informer l'équipe en collant la release note sur le channel mattermost
 
