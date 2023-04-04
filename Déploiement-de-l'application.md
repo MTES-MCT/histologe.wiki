@@ -73,10 +73,13 @@ Consultez la liste des tags afin de créer le tag de la prochaine version
 https://github.com/MTES-MCT/histologe/tags
 
 
-🔧 1. Créer une release à partir du tag
-🔧 1. Cliquer sur [Releases](https://github.com/MTES-MCT/histologe/releases)
-🔧 1. Créer une release à partir du tag précédemment crée en cliquant [Draft a new release](https://github.com/MTES-MCT/histologe/releases/new)
-🔧 1. Générer la release note afin de récupérer les titres des pull request et faire les modifications nécéssaires en vous basant des précédentes releases.
+🔧 2. Créer une release à partir du tag
+
+🔧 3. Cliquer sur [Releases](https://github.com/MTES-MCT/histologe/releases)
+
+🔧 4. Créer une release à partir du tag précédemment crée en cliquant [Draft a new release](https://github.com/MTES-MCT/histologe/releases/new)
+
+🔧 5. Générer la release note afin de récupérer les titres des pull request et faire les modifications nécéssaires en vous basant des précédentes releases.
 
 Exemple: Template actuel
 ```
@@ -91,5 +94,5 @@ Exemple: Template actuel
 
 **Full Changelog**: https://github.com/MTES-MCT/histologe/compare/1.7.2...1.7.3
 ```
-🔧 5. Informer l'équipe en collant la release note sur le channel mattermost
+🔧 6. Informer l'équipe en collant la release note sur le channel mattermost
 
