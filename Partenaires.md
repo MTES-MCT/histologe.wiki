@@ -36,7 +36,7 @@ Elle reprend la liste des partenaires :
 | Type | Type de partenaire | Oui ordre alpha | Oui | Oui
 | Compétences | Pastille avec le nb de compétences renseignées | Non | Oui | Oui
 | INSEE | labels codes INSEE -> en mettre sur 2 lignes max puis un "+N" (nombre restant) | Non | Oui | Oui
-| Actions | 3 boutons d'action | Non | Oui | Oui
+| Actions | 2 boutons d'action | Non | Oui | Oui
 
 ![image](https://user-images.githubusercontent.com/97226289/220194792-10f38d3c-8794-4348-a080-ac4b63ea6e7a.png)
 
@@ -46,7 +46,6 @@ Dans le header de la page :
 
 Dans le tableau
 - Voir le partenaire
-- Gérer les utilisateurs
 - Supprimer le partenaire
 
 ## Créer un partenaire
