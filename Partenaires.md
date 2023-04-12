@@ -77,7 +77,7 @@ Les champs à remplir dans le formulaire de création dépendent du type de part
 | Email générique | champ texte avec vérif format email | O | N | O | O
 | Type | dropdown liste types | O | N | O | O
 | Compétences | autocomplete sélection multiple | N | N | O | O
-| Codes INSEE* | champ texte | O | O | O | O
+| Codes INSEE* | champ texte | O | N | O | O
 | Zone permis de louer** | champ texte | N | O | O | O
 | URL Esabora | champ texte | N | O | O | O
 | Token Esabora | champ texte | N | O | O | O
