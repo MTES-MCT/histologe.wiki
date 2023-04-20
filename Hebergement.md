@@ -1,4 +1,4 @@
-La plateforme histologe est hébérgé par Scalingo sur la région osc-fr1
+La plateforme histologe est hébérgé par [Scalingo](https://scalingo.com/) sur la région osc-fr1
 
 ## DNS
 
