@@ -10,7 +10,7 @@ Actuellement l’adresse IP de nos différents environnement est: **171.33.105.2
 
 ### Plages IP
 
-Cependant elle peut changer à l'avenir et l'équipe technique en est notifié au plus tard 1 mois avant.
+**Cependant elle peut changer** et l'équipe technique en est notifié au plus tard 1 mois avant.
 
 S'il y'a un besoin de liste exhaustive des adresses IP de sortie possibles, voici celle fourni par le fournisseur 
 
