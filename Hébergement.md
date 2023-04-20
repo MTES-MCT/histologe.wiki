@@ -1,14 +1,14 @@
 La plateforme histologe est hébérgé par [Scalingo](https://scalingo.com/) sur la région osc-fr1
 
-## DNS
+## 🖥️ DNS
 
 Tout le trafic sortant des applications hébergées provient des adresses IP résolues par le DNS **egress.osc-fr1.scalingo.com**
 
-## Adresse IP
+## 💻 Adresse IP
 
 Actuellement l’adresse IP de nos différents environnement est: **171.33.105.206**
 
-### Plages IP
+### 🤖 Plages IP
 
 **Cependant elle peut changer** et l'équipe technique en est notifié au plus tard 1 mois avant.
 
