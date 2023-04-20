@@ -156,6 +156,18 @@ Conséquences :
 - Retour à la fiche partenaire avec success message "Le partenaire a bien été modifié."
 - Le partenaire est modifié
 
+### Modifier le territoire d'un partenaire
+En tant que Super Admin, je peux modifier le territoire d'un partenaire. Cela équivaut à "transférer" le partenaire et ses users d'un territoire à un autre.     
+Dans ce cas, d'autres conséquences sont à prévoir : 
+- Des emails de transfert sont envoyés aux users du partenaire
+- Affectations acceptées sur signalement en cours :
+    - le partenaire est désaffecté
+    - On ajoute une mention "partenaire supprimé" sur les suivis qu'il a renseignés dans le signalement
+- Les affectations en attente sont supprimées
+- Si partenaire a la compétence "visite"
+    - Les visites planifiées sont annulées
+    - Les visites terminées (la date planifiée est dépassée) sans conclusion : on retire le partenaire de la visite pour que le responsable territoire ou un autre partenaire avec la compétence visite puisse compléter la conclusion -> On envoie la notif et l'email "conclusion à renseigner" aux responsables de territoire et aux partenaires affectés au signalement (affectation acceptée ou en attente) ayant la compétence visite.
+
 -----
 
 ## Gérer les utilisateurs d'un partenaire
