@@ -26,7 +26,7 @@ Champs disponible :
 | Champ | Type | Role | Obligatoire
 | :--- | :--- | :--- | :---:
 | Date | date picker | Tous | O
-| Opérateur de visite | Dropdown avec liste des partenaires ayant la compétence visite | Resp. territoire et + | O
+| Opérateur de visite | Dropdown avec liste des partenaires affectés (accepté/en attente) ayant la compétence visite | Resp. territoire et + | O
 
 ![image](https://user-images.githubusercontent.com/97226289/224675090-7a6fa405-fc5a-4ea1-afbe-80e91e06d373.png)
 
