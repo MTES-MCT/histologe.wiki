@@ -279,6 +279,8 @@ Une fois le partenaire supprimé :
 - Le partenaire sera retiré des signalements en cours
 - Les affectations en attente du partenaire seront supprimées
 - Tous les comptes utilisateurs du partenaires seront supprimés.
+- Les visites planifiées par le partenaire seront annulées.
+
 Voulez-vous vraiment supprimer le partenaire ?
 
 *Boutons* : 
