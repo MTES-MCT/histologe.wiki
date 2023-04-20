@@ -12,7 +12,7 @@ Actuellement l’adresse IP de nos différents environnement est: **171.33.105.2
 
 **Cependant elle peut changer** et l'équipe technique en est notifié au plus tard 1 mois avant.
 
-S'il y'a un besoin de liste exhaustive des adresses IP de sortie possibles, voici celle fourni par le fournisseur 
+S'il y'a un besoin de fournir une liste exhaustive de plage d'adresses IP, voici celle fourni par l'hébergeur. 
 
 * 5.104.96.0/21 (5.104.96.0-5.104.103.255)
 
