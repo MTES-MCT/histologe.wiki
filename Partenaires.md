@@ -267,6 +267,9 @@ Conséquences :
     - le partenaire est désaffecté 
     - On ajoute une mention "partenaire supprimé" sur les suivis qu'il a renseignés dans le signalement
 - Les affectations en attente sont supprimées
+- Si partenaire a la compétence "visite"
+    - Les visites planifiées sont annulées
+    - Les visites terminées sans conclusion : on retire le partenaire de la visite pour que le responsable territoire ou un autre partenaire avec la compétence visite puisse compléter la conclusion
 
 **Modale de confirmation**     
 *Titre* : Suppression du partenaire {{nom partenaire}}
