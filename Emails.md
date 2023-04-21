@@ -27,6 +27,7 @@ Pendant le traitement de son signalement (après validation), l'usager peut acc�
 | **A créer** Rappel date visite | Rappel date de visite : J-2 de la date | /
 | **A créer** Modification date visite | La date de visite a été modifiée | /
 | **A créer** Conclusion visite | La conclusion de visite renseignée | /
+| **A créer** Conclusion visite non effectuée | La conclusion de visite renseignée et indique que la visite n'a pas été effectuée | /
 | **A créer** Annulation visite | La visite est annulée | /
 
 
