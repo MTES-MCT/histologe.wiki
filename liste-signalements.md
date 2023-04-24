@@ -13,41 +13,84 @@ Elle reprend la liste des signalements :
 ## Filtres
 Différents filtres sont disponibles en fonction des rôles. Un rôle supérieur aura accès aux filtres des rôles inférieurs.     
 
-### Tous les rôles
-| Champ | Description | Options
-| :--- | :--- |  :---
-| Recherche | champ recherche libre | recherche sur le nom de l'occupant ou du tiers déclarant / L'email de l'occupant ou du tiers / La référence du signalement 
-| Statut | Filtre sur statut du signalement | Nouveau / En cours / Fermés
-| Commune | La liste des communes et arrondissements | ordre alphabétique 
-| Etiquettes | la liste des étiquettes disponibles pour les signalements | ordre alphabétique
-| Parc | Si le logement est un logement social ou non | Public / Privé / Tous 
-| Déposé le | Date de dépôt du signalement | Date picker
-| Allocataire | Filtre si l'occupant est bénéficiaire de la CAF ou MSA | Non / CAF / MSA / Tous
-| Déclarant | permet de connaître le type de déclarant | Occupant / Tiers / Professionnel / Tous
-| Enfants de - 6 ans | / | Oui / Non / Tous
-| Date du dernier suivi | Date du dernier suivi non automatique | Date picker
-| Non décence énergétique | Uniquement si le partenaire a la compétence et sur les territoires d'expé | Non / A vérifier / Avérée / Pas de NDE / Tous
-| Procédure estimée | permet de filtrer sur la préqualification de procédure calculée depuis la criticité | Suspicion Non décence/RSD / Suspicion Insalubrité / Suspicion manquement à la salubrité
-| Danger occupant | Indique si un danger potentiel pour l'occupant a été repéré | Oui / Non / Tous
-| Visite | Filtre en fonction du statut de la visite | A planifier / Programmée / Réalisée
+### Filtres affichés par défaut
+Pour les responsables de territoire et les super admin, 2 étiquettes cliquables sont disponibles en haut de page pour filtrer les résultats : 
+- Afficher mes affectations uniquement 
+     -  Par défaut : Tous les signalements sont affichés
+     -  Si actif :  Seuls les signalements affectés au partenaire du user en cours sont affichés
+- Afficher les signalements importés
+    - Par défaut : seuls les signalements déposés sur la plateforme sont affichés 
+    - Si actif : on affiche également les signalements importés
+    - NB : Ne pas afficher l'étiquette s'il n'y a pas de signalements importés sur le territoire
 
-### Responsable territoire
-- Statut du signalement : on ajoute les signalements refusés
-- Partenaires : la liste des partenaires du territoire par ordre alphabétique
+![image](https://user-images.githubusercontent.com/97226289/233974562-9ba67933-b271-4ded-9fc0-c771ef0ee47c.png)
 
-### Super Admin
-- Partenaire : si un territoire est sélectionné, le filtre se met à jour avec uniquement les partenaires du territoire sélectionné
-- Commune : si un territoire est sélectionné, le filtre se met à jour avec uniquement les communes du territoire sélectionné
-- Etiquettes : si un territoire est sélectionné, le filtre se met à jour avec uniquement les étiquettes du territoire sélectionné
+| Champ | Description | Options | Rôles
+| :--- | :--- |  :--- | :---:
+| Territoire | Liste des territoires n° dpt + nom | Croissant (numéro de dpt) | Super Admin
+| Recherche | champ recherche libre <br/> Placeholder : `Taper un nom, référence ou email` | recherche sur le nom de l'occupant ou du tiers déclarant / L'email de l'occupant ou du tiers / La référence du signalement | Tous
+| Statut | Filtre sur statut du signalement | Nouveau / En cours / Fermé / Refusé | Tous (Pour les agents et admin partenaire : on se base sur le statut des affectations)
+| Commune | Recherche avec suggestion par nom de commune ou CP <br/> Placeholder : `Commune ou code postal` <br/> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique | Tous
 
-| Champ| Type de champ | Agent | Admin partenaire | Resp. territoire | Super Admin | 
-| :--- | :---- | :---: | :---: | :---: | :---:
-| Recherche | Champ de recherche libre | O | O | O | O
-| Territoire | Dropdown liste des territoires classés par numéro de département -> sélection unique | N | N | N | O
-| Statut | Dropdown liste des types par ordre alphabétique -> sélection unique | Oui | Oui
-| Compétences | Dropdown liste compétences par ordre alphabétique -> sélection unique | Oui | Oui
+### Filtres "plus d'options" 
+Plus de filtres sont disponibles en cliquant sur le bouton "plus d'options de recherche".    
+![image](https://user-images.githubusercontent.com/97226289/233974646-6a87e899-84a8-4962-9c5e-96b56e22b109.png)
+ 
+Lorsqu'un filtre est actif, son contenu est affiché en étiquettes à côté du bouton "Masquer les options" afin de guider l'utilisateur.     
+Si l'utilisateur clique sur "Masquer les options" alors que des filtres sont actifs, les étiquettes restent visibles.
+![image](https://user-images.githubusercontent.com/97226289/233974835-03f8d41a-8ec6-42e9-b611-b967ded596da.png)
 
-### Tableau / infos
-| Colonne | Desc. | Tri | Commentaire|
-| :--- | :---- | :---- | :---|
-|  |  |  |  
+Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
+
+| Champ | Description | Options | Rôles
+| :--- | :--- |  :--- | :---:
+| Etiquettes | la liste des étiquettes disponibles pour les signalements -> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique + sélection multiple | Tous
+| Date de dépôt | Date de dépôt du signalement | Date picker, possible de sélectionner une plage de dates | Tous
+| Procédure estimée | permet de filtrer sur la préqualification de procédure calculée depuis la criticité | Non décence/RSD / Non décence énergétique / Manquement à la salubrité / Insalubrité / Danger occupant | Tous
+| Partenaires affectés | la liste des partenaires actifs du territoire -> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique + sélection multiple | Tous
+| Statut de la visite | Filtre en fonction du statut de la visite | Non planifiée / Planifiée / Conclusion à renseigner / Terminée | Tous
+| Type de dernier suivi | Filtre sur le type du dernier suivi | Partenaire / Occupant / Automatique | Tous
+| Date du dernier suivi | Date du dernier suivi | Date picker, possible de sélectionner une plage de dates | Tous
+| Clôture partenaire  | Filtre sur le statut des affectations partenaire | Au moins un partenaire / Aucun partenaire | Resp. territoire & SA
+| Criticité | Filtre sur le score de criticité | 2 compteurs permettant de définir un score minimum et un score max | Resp. territoire & SA
+| Déclarant |  Filtre sur le type de déclarant | Occupant / Tiers / Professionnel | Tous
+| Nature du parc | Si le logement est un logement social ou non | Public / Privé / Non renseigné | Tous
+| Allocataire | Filtre si l'occupant est bénéficiaire de la CAF ou MSA | Non / CAF / MSA / Non renseigné | Tous
+| Enfants de - 6 ans | / | Oui / Non / Non renseigné | Tous
+| Situation | Permet de filtrer sur les infos du logement  | Attente relogement / Bail en cours / Préavis de départ | Tous
+
+----
+
+## Liste des signalements
+On affiche le nombre de signalements trouvés avec la recherche.    
+On affiche 25 signalements sur la page. Une pagination en bas de page permet d'accéder aux signalements suivants.     
+Un bouton "Exporter les résultats" permet d'exporter la liste des signalements filtrés en .CSV
+
+![image](https://user-images.githubusercontent.com/97226289/233975341-1610286e-2d05-432a-acad-bb087b1c19bb.png)
+
+### Tri
+Les résultats peuvent être triés selon différents critères, à choisir dans une liste déroulante : 
+- Ordre décroissant : par défaut, les signalements sont affichés par référence en ordre décroissant
+- Ordre croissant : par référence, en ordre croissant
+- Ordre alphabétique (A -> Z) : par ordre alphabétique sur le nom de l'occupant
+- Ordre alphabétique inversé (Z -> A) : sur le nom de l'occupant, en commençant par la fin de l'alphabet
+- Le plus récent : par date de dépôt, du plus récent au plus ancien
+- Le plus ancien : par date de dépôt, du plus ancien du plus récent
+
+### Cartes
+Les résultats sont affichés sous forme de carte. Chaque carte contient différent types d'info et de boutons d'action, en fonction du rôle de l'utilisateur.
+
+| Info | Type | Position | Rôle 
+| :--- | :--- | :--- | :---:
+| Nom et prénom de l'occupant | Texte | En-tête | Tous
+| Référence du signalement | Texte | En-tête, après le nom | Tous
+| Date de dépôt du signalement | Texte | En-tête, sous le nom | Tous
+| Statut du signalement* | Badge | En-tête, aligné à droite | Tous
+| Procédure(s) suspectée(s) | Badges | Corps | Tous
+| Adresse postale du logement | Texte | Corps | Tous
+| Dernier suivi : nom du partenaire ou type de suivi et date | Texte | Corps | Tous
+| Nom du partenaire avec statut des affectations | Badges | Corps | Tous
+| Afficher le signalement | Bouton | Corps, aligné à droite | Tous
+| Supprimer le signalement | Bouton | Corps, aligné à droite | Resp. Territoire & SA
+
+*Pour les agents et admin partenaire, le statut correspond à celui de l'affectation. Pour les responsables de territoire et super admin, il s'agit du statut du signalement.
