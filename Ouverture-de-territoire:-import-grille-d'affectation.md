@@ -10,10 +10,9 @@ L'ouverture d'un territoire sur la plateforme Histologe nécessite un import de 
 
 
 ## Pré-requis
-> Suite au traitement de ce ticket, la commande opère un certain nombres de vérifications et remonte éventuellement des alertes à copier/coller à l'équipe Impact. Tant que la commande remonte des alertes, aucun partenaire ni utilisateur n'est créé, et le territoire n'est pas ouvert.
-https://github.com/MTES-MCT/histologe/issues/842
+Suite au traitement du ticket #842`https://github.com/MTES-MCT/histologe/issues/842`, la commande opère un certain nombres de vérifications et remonte éventuellement des alertes à copier/coller à l'équipe Impact. Tant que la commande remonte des alertes, aucun partenaire ni utilisateur n'est créé, et le territoire n'est pas ouvert.
 
-Il reste néanmoins un petit nettoyage préalable à faire
+> Il reste néanmoins un petit nettoyage préalable à faire (future évolution ?)
 
 ### Nettoyage csv
 
