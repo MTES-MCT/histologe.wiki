@@ -10,8 +10,10 @@ L'ouverture d'un territoire sur la plateforme Histologe nécessite un import de 
 
 
 ## Pré-requis
-> Cette étape de pré-requis est temporaire mais doit nécessiter le traitement de ce ticket. 
+> Suite au traitement de ce ticket, la commande opère un certain nombres de vérifications et remonte éventuellement des alertes à copier/coller à l'équipe Impact. Tant que la commande remonte des alertes, aucun partenaire ni utilisateur n'est créé, et le territoire n'est pas ouvert.
 https://github.com/MTES-MCT/histologe/issues/842
+
+Il reste néanmoins un petit nettoyage préalable à faire
 
 ### Nettoyage csv
 
@@ -20,39 +22,14 @@ https://github.com/MTES-MCT/histologe/issues/842
 Supprimer la première ligne vide du CSV puis enregistrer à nouveau
 ![image](https://user-images.githubusercontent.com/5757116/229451308-bbdbb178-fe20-4bf4-b598-23bba7840205.png)
 
-#### 2. Déplacement des colonnes
 
-Les colonnes doivent être mises dans un ordre afin que la commande puisse traiter la grille
-
-| Institution | Partenaire | Codes insee |  E-mail d'équipe | Rôle | Prénom | Nom | E-mail |
-|-------------|------------|-------------|------------------|------|--------|-----|--------|
-
-#### 3. Revue des valeurs de colonne 
-
-##### Colonne n°2: `Partenaire`
-
-* Si l’institution est un partenaire alors laisser la colonne vide
-* Si l'institution est une commune alors écrire `commune`
-
-##### Colonne n°4: `E-mail d'équipe`:
-Vérifier que les emails de partenaires sont unique.
-
-Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
-
-
-##### Colonne n°5 `Rôle`:
-
-Vérifier que les rôles `Responsable Territoire` et `Utilisateur` ont bien été attribué. L'orthographe des rôles et la casse doivent être respectées.
+#### 2. Vérification des rôles
 
 Il est important d'avoir un/des responsable(s) territoire pour la bonne gestion du territoire et en général c'est la DDT 
 
 Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
 
-##### Colonne n°8 `E-mail`:
 
-Vérifier que les emails utilisateur sont unique et que ce n'est pas e-mail partenaire
-
-Si ce n'est pas le cas, faites le remonter à l'équipe déploiement.
 
 ### Pensez à bien sauvegarder vos mises à jour.
 
