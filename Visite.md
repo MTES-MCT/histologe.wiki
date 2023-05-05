@@ -131,7 +131,7 @@ Champs disponible :
 | Champ | Type | Role | Obligatoire
 | :--- | :--- | :--- | :---:
 | Visite effectuée | Bouton radio Oui ou non | Tous | O
-| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Péril, Autre | Tous | O
+| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité, Autre | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Affiché si oui -> Bouton upload fichier | Tous | N
 
