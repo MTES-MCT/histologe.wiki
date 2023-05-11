@@ -51,6 +51,7 @@ aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
 2. Définir variable d'environnement du bucket
 ```bash
 $ export BUCKET_URL=my-bucket-name
+$ export BUCKET_URL=dev.histologe.beta.gouv.fr
 ```
 Il s'agit dans le projet de la variable d'environnement `S3_BUCKET` de `.env.local`
 
@@ -79,12 +80,12 @@ S'il y a des erreurs, les remonter à l'équipe impact pour correction du csv. P
                                                                                 
 ```
 
-## Import de la grille d'affectation en preprod ou en prod
+## Import de la grille d'affectation en preprod
 Depuis un terminal, exécuter la commande d'import en passant par la CLI Scalingo
 
 ```bash
 # scalingo -a [nom_application] run php bin/console app:import-grid-affectation [code_territoire_2_chiffres]
-$ scalingo -a histologe run php bin/console app:import-grid-affectation 07
+$ scalingo -a histologe-staging run php bin/console app:import-grid-affectation 07
 ```
 ```bash
 -----> Connecting to container [one-off-1764]...  
@@ -95,6 +96,19 @@ $ scalingo -a histologe run php bin/console app:import-grid-affectation 07
  [OK] Ardèche has been activated                                                
                                                                                 
 ```
+
+
+## Import de la grille d'affectation en prod
+Quand tout est OK, refaire les mêmes manipulations en prod :
+
+```bash
+$ export BUCKET_URL=histologe.beta.gouv.fr
+$ ./scripts/upload-s3.sh grid 07
+$ scalingo -a histologe run php bin/console app:import-grid-affectation 07
+```
+
+
+
 ## Ouverture du territoire confirmée
 Une fois l'opération terminé, tous les utilisateurs du territoire reçoivent un e-mail d'invitation d'activation de compte.
 
