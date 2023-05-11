@@ -107,7 +107,7 @@ NB : En staging il y a des erreurs de type, car les mails ne peuvent pas être e
                                      
 ```
 
-## Import de la grille d'affectation en prod
+## Si tout est OK, téléverser la grille en mettant à jour la variable d'environnement et exécuter la commande en production
 Quand tout est OK, refaire les mêmes manipulations en prod :
 
 ```bash
@@ -125,4 +125,9 @@ Le support reçoit également un mail de confirmation
 
 ![image](https://user-images.githubusercontent.com/5757116/216337191-90677101-19aa-4238-be4d-154d3648b5f3.png)
 
-### Si tout est OK, téléverser la grille en mettant à jour la variable d'environnement et exécuter la commande en production
+
+### Informer l'équipe en collant la release note sur le channel mattermost histologe---dev-et-ux
+
+```
+### :world_map: Le territoire des Yvelines ( :european_castle: ) est ouvert ! :musc A nous l'île de france !  :eiffel_tower: 
+```
