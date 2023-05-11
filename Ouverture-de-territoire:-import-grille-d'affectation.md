@@ -91,12 +91,21 @@ $ scalingo -a histologe-staging run php bin/console app:import-grid-affectation 
 -----> Connecting to container [one-off-1764]...  
 -----> Process 'php bin/console app:import-grid-affectation 07' is starting...  
 
- [OK] 31 partner(s) created, 52 user(s) created                                 
+ [OK] No error detected in file   
+
+ [OK] 31 partner(s) created, 52 user(s) created, 0 user(s) updated                                 
                                                                                 
  [OK] Ardèche has been activated                                                
                                                                                 
 ```
-
+NB : En staging il y a des erreurs de type, car les mails ne peuvent pas être envoyés, c'est normal :
+```bash
+{"message":"Request: \"POST https://api.sendinblue.com/v3/smtp/email\"","context":{},"level":200,"level_name":"INFO","channel":"http_client","datetime":"2023-05-11T08:51:19.209388+00:00","extra":{}}
+{"message":"Response: \"401 https://api.sendinblue.com/v3/smtp/email\"","context":{},"level":200,"level_name":"INFO","channel":"http_client","datetime":"2023-05-11T08:51:19.233420+00:00","extra":{}}
+{"message":"[TYPE_CRON] Unable to send an email: Key not found (code 401).","context":{},"level":400,"level_name":"ERROR","channel":"app","datetime":"2023-05-11T08:51:19.233622+00:00","extra":{}}
+08:51:19 ERROR     [app] [TYPE_CRON] Unable to send an email: Key not found (code 401).
+                                     
+```
 
 ## Import de la grille d'affectation en prod
 Quand tout est OK, refaire les mêmes manipulations en prod :
