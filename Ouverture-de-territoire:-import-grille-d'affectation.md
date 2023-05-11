@@ -62,7 +62,24 @@ $ # ./scripts/upload-s3.sh grid [code_territoire_2_chiffres]
 $ ./scripts/upload-s3.sh grid 07
 ```
 
-## Import de la grille d'affectation
+## Import de la grille d'affectation en local
+```bash
+$ make console app="import-grid-affectation 78"
+
+```
+S'il y a des erreurs, les remonter à l'équipe impact pour correction du csv. Par exemple : 
+```bash
+-----> Connecting to container [one-off-7278]...  
+-----> Process 'php bin/console app:import-grid-affectation 78' is starting...  
+
+
+                                                                                
+ [ERROR] line 19 : Email manquant pour  , partenaire DDETS -                    
+         Hébergement/Relogement (compte vide)                                   
+                                                                                
+```
+
+## Import de la grille d'affectation en preprod ou en prod
 Depuis un terminal, exécuter la commande d'import en passant par la CLI Scalingo
 
 ```bash
