@@ -55,7 +55,7 @@ Champs disponible :
 | :--- | :--- | :--- | :---:
 | Date | date picker | Tous | O
 | Opérateur de visite | Dropdown avec liste des partenaires ayant la compétence visite | Resp. territoire et + | O
-| Conclusion de la visite | Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Péril, Autre | Tous | O
+| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Bouton upload fichier | Tous | N
 
@@ -131,7 +131,7 @@ Champs disponible :
 | Champ | Type | Role | Obligatoire
 | :--- | :--- | :--- | :---:
 | Visite effectuée | Bouton radio Oui ou non | Tous | O
-| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité, Autre | Tous | O
+| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Affiché si oui -> Bouton upload fichier | Tous | N
 
