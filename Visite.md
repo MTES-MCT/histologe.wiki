@@ -1,12 +1,13 @@
 # Visite du logement
 
-La visite du logement est essentielle dans le traitement d'un signalement. Elle permet de déterminer dans quelle procédure s'inscrivent les désordres du logement (non décence, infraction RSD, insalubrité, péril).
+La visite du logement est essentielle dans le traitement d'un signalement. Elle permet de déterminer dans quelle procédure s'inscrivent les désordres du logement (Non décence, Infraction RSD, Insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel).
 
 Principes : 
 - On peut ajouter une visite sur les signalements validés et en cours
 - La visite peut être gérée par les agent et admin des partenaires ayant la compétence "visite", les responsables territoire et les super admin
 - Il est possible d'ajouter plusieurs visites
 - La première visite doit être terminée pour en ajouter une deuxième
+- Si un partenaire a un visite en cours (non terminée), il ne peut pas en créer une autre. La visite doit être confirmée ou annulée.
 - La visite passe par plusieurs étapes : saisie de la date, envoi de rappels, conclusion de la visite
 
 ![UX - fiche signalement - Parcours visite (1)](https://user-images.githubusercontent.com/97226289/224671596-9a3a984e-4b04-4263-9604-a8ffe15c7315.jpg)
@@ -55,7 +56,7 @@ Champs disponible :
 | :--- | :--- | :--- | :---:
 | Date | date picker | Tous | O
 | Opérateur de visite | Dropdown avec liste des partenaires ayant la compétence visite | Resp. territoire et + | O
-| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
+| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Bouton upload fichier | Tous | N
 
@@ -131,7 +132,7 @@ Champs disponible :
 | Champ | Type | Role | Obligatoire
 | :--- | :--- | :--- | :---:
 | Visite effectuée | Bouton radio Oui ou non | Tous | O
-| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
+| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Affiché si oui -> Bouton upload fichier | Tous | N
 
