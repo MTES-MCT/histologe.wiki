@@ -32,6 +32,9 @@ Champs disponible :
 
 ![image](https://user-images.githubusercontent.com/97226289/224675090-7a6fa405-fc5a-4ea1-afbe-80e91e06d373.png)
 
+Erreur : 
+- Le super admin veut valider une visite pour un partenaire ayant déjà une visite en cours. On affiche le message d'erreur suivant, sous le champ Opérateur : `Ce partenaire a déjà une visite en cours. Veuillez terminer ou annuler la visite ou sélectionner un autre partenaire.`
+
 Conséquences : 
 - Retour à la page signalement avec un success message "La date de visite a bien été définie".
 - La date de visite + le nom du partenaire sont affichés sur la page signalement
