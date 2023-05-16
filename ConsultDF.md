@@ -7,5 +7,6 @@
 # Accès API
 * Site : https://consultdf.cerema.fr/consultdf
 * Swagger pour tester : https://apidf-preprod.cerema.fr/swagger/
+  * Si nécessaire, cliquer sur le cadenas, et saisir `Token XXXX` (où XXXX est le token reçu précédemment)
 * Guide de documentation : http://doc-datafoncier.cerema.fr/static/fiches/guide.pdf
  
