@@ -40,6 +40,13 @@ Lorsqu'un filtre est actif, son contenu est affiché en étiquettes à côté du
 Si l'utilisateur clique sur "Masquer les options" alors que des filtres sont actifs, les étiquettes restent visibles.
 ![image](https://user-images.githubusercontent.com/97226289/233974835-03f8d41a-8ec6-42e9-b611-b967ded596da.png)
 
+Les filtres sont cumulatifs : si on sélectionne deux filtres par exemple, les deux sont actifs.    
+Exemple : 
+- je suis responsable de territoire
+- je sélectionne un partenaire dans le filtre `Partenaires affectés`
+- je sélectionne également "En attente" dans le filtre `Statut de l'affectation`
+--> Résultat attendu : liste de signalements avec l'affectation "en attente" pour le partenaire sélectionné
+
 Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 
 | Champ | Description | Options | Rôles
@@ -49,9 +56,9 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 | Procédure estimée | permet de filtrer sur la préqualification de procédure calculée depuis la criticité | Non décence/RSD / Non décence énergétique / Manquement à la salubrité / Insalubrité / Danger occupant | Tous
 | Partenaires affectés | la liste des partenaires actifs du territoire -> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique + sélection multiple | Tous
 | Statut de la visite | Filtre en fonction du statut de la visite | Non planifiée / Planifiée / Conclusion à renseigner / Terminée | Tous
-| Type de dernier suivi | Filtre sur le type du dernier suivi | Partenaire / Occupant / Automatique | Tous
+| Type de dernier suivi | Filtre sur le type du dernier suivi | Partenaire / Usager / Automatique | Tous
 | Date du dernier suivi | Date du dernier suivi | Date picker, possible de sélectionner une plage de dates | Tous
-| Clôture partenaire  | Filtre sur le statut des affectations partenaire | Au moins un partenaire / Aucun partenaire | Resp. territoire & SA
+| Statut de l'affectation  | Filtre sur le statut des affectations partenaire | Accepté / En attente / Clôturé par au moins un partenaire / Clôturé par tous les partenaires / Refusé | Resp. territoire & SA
 | Criticité | Filtre sur le score de criticité | 2 compteurs permettant de définir un score minimum et un score max | Resp. territoire & SA
 | Déclarant |  Filtre sur le type de déclarant | Occupant / Tiers / Professionnel | Tous
 | Nature du parc | Si le logement est un logement social ou non | Public / Privé / Non renseigné | Tous
