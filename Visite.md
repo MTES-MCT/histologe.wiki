@@ -61,6 +61,9 @@ Champs disponible :
 | Date | date picker | Tous | O
 | Heure | time picker | Tous | N
 | Opérateur de visite | Dropdown avec liste des partenaires ayant la compétence visite | Resp. territoire et + | O
+| Visite effectuée | Bouton radio Oui ou non | Tous | O
+| Occupant présent | Oui / Non -> Affiché si "Oui" à question précédente | Tous | Oui
+| Propriétaire présent | Oui / Non -> Affiché si "Oui" à question visite effectuée | Tous | Oui
 | Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Bouton upload fichier | Tous | N
@@ -137,6 +140,8 @@ Champs disponible :
 | Champ | Type | Role | Obligatoire
 | :--- | :--- | :--- | :---:
 | Visite effectuée | Bouton radio Oui ou non | Tous | O
+| Occupant présent | Oui / Non -> Affiché si "Oui" à question précédente | Tous | Oui
+| Propriétaire présent | Oui / Non -> Affiché si "Oui" à question visite effectuée | Tous | Oui
 | Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Affiché si oui -> Bouton upload fichier | Tous | N
@@ -147,10 +152,11 @@ Conséquences :
     - Les info sont affichées sur la page signalement (commentaire du partenaire + tag analyse)
     - Si un rapport a été ajouté en PJ : le bouton "voir le rapport" est affiché
     - Si pas de rapport ajouté, un bouton "Ajouter le rapport" est affiché
-    - Le bouton "ajouter une date est affiché" -> Si on clique dessus, un nouvel encart "Visite #N" est affiché à la suite
+    - Le partenaire peut créer une nouvelle visite
     - Un suivi automatique "conclusion visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
 - Si visite non effectuée : 
     - Retour à la page signalement avec un success message "Les informations de la visite ont bien été renseignées.".
     - Un suivi automatique "conclusion visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
+    - Le partenaire peut créer une nouvelle visite
 
 ![image](https://user-images.githubusercontent.com/97226289/224675653-ce9fb515-cb86-4d66-ab17-71907db0018d.png)
