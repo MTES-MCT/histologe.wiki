@@ -101,3 +101,61 @@ La partie procédures permet de :
 A la fin du signalement, l'usager peut modifier sa déclaration et / ou renseigner des informations complémentaires. 
 - Les info complémentaires possibles varient en fonction du profil déclarant
 - Toutes les info complémentaires sont facultatives
+
+## Conclusions possibles
+En fonction des informations renseignées, différentes conclusions du formulaire sont possibles : 
+- Problème de mal logement suspecté
+- Non décence énergétique suspectée
+- ANAH
+- Hors PDLHI
+
+Ces conclusions peuvent se cumuler.
+
+### Problème de mal logement suspecté
+On affiche un message disant : 
+- Que d'après les info renseignée, on suspecte une situation de mal logement 
+- Que les partenaires compétents vont prendre en charge et revenir vers eux pour confirmer la qualif
+- Que les partenaires vont lui indiquer la procédure à suivre
+
+On affiche également un warning en disant que c'est indicatif et que c'est à vérifier par les services compétents.
+
+### Non décence énergétique suspectée
+Affiché si l'un ou plusieurs des critères suivant sont sélectionnés : 
+- Si l'occupant locataire du logement indique ne pas avoir reçu de DPE
+- Si l'occupant locataire a un DPE et renseigne une conso d'énergie finale > 450 kWh/m²/an
+- Logement > Chauffage > Les fenêtres laissent passer beaucoup d'air ou laissent passer l'eau quand il pleut
+- Logement > Chauffage > J'ai du mal à chauffer mon logement
+- Logement > Chauffage > Mon chauffage ne fonctionne pas, je dois utiliser un chauffage d'appoint
+
+Dans ce cas, on applique les conséquences [du parcours non décence énergétique](https://github.com/MTES-MCT/histologe/wiki/Non-Decence---Parcours#les-sorties-possibles)
+
+### ANAH
+Cette conclusion est possible uniquement si le profil déclarant est bailleur occupant ou tiers bailleur et qu'un ou plusieurs des critères suivants sont sélectionnés : 
+-   Pas de DPE fait sur le logement
+-   Logement > Chauffage (tous critères)
+-   Logement > Aération (tous critères)
+-   Bâtiment > Isolation (tous critères)
+
+Dans ce cas : 
+-   On ajoute info + lien vers site France Renov' à la fin
+-   On tag en base les signalements comme "ANAH" (pas visible dans le BO)
+-   On fait un export (mensuel ?) de ces signalements qu'on transmet à l'ANAH -> Manuel
+
+Dans un second temps, si intégration avec ANAH : 
+-   On ajoute un tag "Prime Rénov" aux signalements
+-   Si date de naissance bailleur occupant > 70 ans, on ajoute un tag "Bien vieillir"
+-   Si date de naissance locataire (tiers bailleur) > 70 ans, on ajoute un tag "Bien vieillir"
+
+### Hors PDLHI
+Cette conclusion est affichée sélection d'un seul ou plusieurs des désordres suivants uniquement : 
+-   Logement > Nuisibles > Punaises de lit
+-   Logement > Nuisibles > Cafards / Rongeurs
+-   Propreté > Logement très sale
+-   Aération > Ne fonctionne pas > Nettoyage > NON / Je ne sais pas
+-   Moisissure > La moisissure revient après nettoyage ? -> Non / Je ne sais pas
+
+Dans ce cas : 
+-   On ajoute un tag "Hors PDLHI" dans les procédures suspectées
+-   On indique que certains problèmes sont hors PDLHI donc peut-être pas pris en charge
+-   On ajoute un lien vers stop-punaises quand punaises sélectionnées
+-   Si ces problèmes sont sélectionnés avec d'autres problèmes : on leur indique qu'un ou plusieurs des problèmes sélectionnés relèvent peut-être de leur responsabilité et son hors PDLHI
