@@ -15,7 +15,7 @@ Afin de s’assurer que la plateforme puisse être utilisée par le plus grand n
 
 Les choix produits pour le formulaire sont : 
 - Un formulaire interactif (arbre décisionnel) qui s'adapte aux réponses des utilisateur·ices
-- La prise en charge de 5 profils de déclarant avec des formulations adaptées (traductions)
+- La prise en charge de 6 profils de déclarant avec des formulations adaptées (traductions)
 - Une criticité et un type de procédure calculés en fonction des données renseignées  
 - Des tags ajoutés sur les signalements en fonction des données renseignées
 - Un langage simplifié pour faciliter la compréhension
@@ -55,7 +55,7 @@ Le formulaire est découpé comme suit :
  6. Informations complémentaires
 
 #### Profil déclarant & coordonnées
-Le formulaire prend en charge de 5 profils déclarant différents : 
+Le formulaire prend en charge de 6 profils déclarant différents : 
 - Profils occupant le logement : 
     - Locataire
     - Propriétaire / bailleur
