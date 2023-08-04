@@ -2,7 +2,9 @@
 
 Metabase est installé sur Scalingo grâce à un buildpack fourni par Scalingo.
 
-Cloner le repo qui est ici : `https://github.com/Scalingo/metabase-scalingo`
+Cloner le repository qui est ici : `https://github.com/Scalingo/metabase-scalingo`
+
+Ajouter un alias `scalingo` qui pointe vers ce repository : `git@ssh.osc-fr1.scalingo.com:histologe-metabase.git`
 
 L'outil est directement lié à une base de données.
 
