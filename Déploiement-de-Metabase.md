@@ -2,6 +2,8 @@
 
 Metabase est installé sur Scalingo grâce à un buildpack fourni par Scalingo.
 
+Cloner le repo qui est ici : `https://github.com/Scalingo/metabase-scalingo`
+
 L'outil est directement lié à une base de données.
 
 # Mise à jour de Metabase
