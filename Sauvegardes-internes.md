@@ -15,8 +15,15 @@ Les manipulations doivent être faites pour chacun des services une fois par sem
 
 ## Automatisation
 Un script est disponible permettant de faire les sauvegardes nécessaires et il est à déposer sur `~/histologe/scripts/local/backup.sh`
-Les sauvegardes de bdd se font dans des dossiers datés.
-Les sauvegardes de fichiers se font par projet à la racine de FILES. Ils ne sont plus dans des dossiers datés pour éviter de saturer le DD. L'utilisation de la commande sync permet également de gagner du temps
+* Les sauvegardes de bdd se font dans des dossiers datés.
+* Les sauvegardes de fichiers se font par projet à la racine de FILES. Ils ne sont plus dans des dossiers datés pour éviter de saturer le DD. * L'utilisation de la commande sync permet également de gagner du temps
+
+### Variables
+* Chemin absolu du projet Histologe : chemin où est stocké le fichier
+* Chemin absolu disque dur : Probablement `/media/USERNAME/LaCie/Histologe/`
+* histologe_id et stop_punaises_id : identifiant sur Scalingo
+* s3_url_histologe et s3_url_stop_punaises : s3://XXX.fr/
+
 
 ```bash
 #!/bin/bash
