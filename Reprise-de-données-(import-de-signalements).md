@@ -31,6 +31,7 @@ Lors l'import en production, mettre à jour la variable d'environnement
 - [ ] Se rendre sur le drive afin d'exporter le google sheet en CSV
 - [ ] Le fichier doit être avec des séparateurs `,`
 - [ ] Le fichier ne doit pas contenir de sauts de ligne
+- [ ] Lors de l'import, il y a parfois des colonnes trop longues par rapport à la BDD, il faudra les modifier un à un lors de l'étape suivante
 
 ### 2. Envoi
 - [ ] Créer un répertoire `data/signalement/` et déposer le fichier `signalement_[code_territoire].csv` à l'intérieur de ce dossier
