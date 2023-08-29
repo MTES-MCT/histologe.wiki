@@ -29,7 +29,7 @@ Lors l'import en production, mettre à jour la variable d'environnement
 ## Étapes
 ### 1. Préparation
 - [ ] Se rendre sur le drive afin d'exporter le google sheet en CSV
-- [ ] Créer un répertoire `data/signalement/signalement_[code_territoire].csv` et déposer le fichier CSV à l'intérieur de ce dossier
+- [ ] Créer un répertoire `data/signalement/` et déposer le fichier `signalement_[code_territoire].csv` à l'intérieur de ce dossier
 
 ### 2. Exécution des commandes en local
 - [ ] Exécuter la commande ` ./scripts/upload-s3.sh signalement [code_territoire]` qui va permettre de pousser le fichier sur le bucket.
