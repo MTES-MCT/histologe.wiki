@@ -27,11 +27,13 @@ Il s'agit dans le projet de la variable d'environnement `S3_BUCKET` de `.env.loc
 Lors l'import en production, mettre à jour la variable d'environnement
 
 ## Étapes
-### 1. Préparation
+### 1. Préparation et vérifications
 - [ ] Se rendre sur le drive afin d'exporter le google sheet en CSV
-- [ ] Créer un répertoire `data/signalement/` et déposer le fichier `signalement_[code_territoire].csv` à l'intérieur de ce dossier
+- [ ] Le fichier doit être avec des séparateurs `,`
+- [ ] Le fichier ne doit pas contenir de sauts de ligne
 
-### 2. Exécution des commandes en local
+### 2. Envoi
+- [ ] Créer un répertoire `data/signalement/` et déposer le fichier `signalement_[code_territoire].csv` à l'intérieur de ce dossier
 - [ ] Exécuter la commande ` ./scripts/upload-s3.sh signalement [code_territoire]` qui va permettre de pousser le fichier sur le bucket.
 - [ ] Vérifier que le fichier a bien été poussé `aws s3 ls [BUCKET_URL]/csv/`
 
