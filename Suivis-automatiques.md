@@ -5,7 +5,6 @@ Certains suivis sont créés automatiquement suites à des actions dans le BO. I
 ## Suivis auto existants 
 - Signalement validé
 - Le signalement a été refusé avec le motif suivant {{motif refus}}
-- Modification du signalement par un partenaire
 - Ajout de documents au signalement : {{liste des documents}}
 - Ajout de photos au signalement : {{liste des photos}}
 - Signalement clôturé car non valide avec le motif suivant : {{motif refus}}
@@ -14,6 +13,16 @@ Certains suivis sont créés automatiquement suites à des actions dans le BO. I
 - Le signalement a été clôturé pour tous les partenaires avec le motif suivant {{motif clôture}}
 - Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}}
 
+## Suivis édition signalement 
+| Déclencheur | Auteur | Contenu | Partagé à l'usager 
+| :--- | :--- | :--- | :---: | 
+| Edition de l'adresse | Nom de l'agent + nom du partenaire | L'adresse du logement a été modifiée par {{nom partenaire}} | Non
+| Edition des coordonnées occupant | Nom de l'agent + nom du partenaire | Les coordonnées du foyer ont été modifiées par {{nom partenaire}} | Non
+| Edition des coordonnées tiers déclarant | Nom de l'agent + nom du partenaire | Les coordonnées du tiers déclarant ont été modifiées par {{nom partenaire}} | Non
+| Edition des coordonnées bailleur | Nom de l'agent + nom du partenaire | Les coordonnées du bailleur ont été modifiées par {{nom partenaire}} | Non
+| Edition des info logement | Nom de l'agent + nom du partenaire | Les informations sur le logement ont été modifiées par {{nom partenaire}} | Non
+| Edition de la situation du foyer | Nom de l'agent + nom du partenaire | La situation du foyer a été modifiée par {{nom partenaire}} | Non
+| Edition de la procédure et démarches | Nom de l'agent + nom du partenaire | Les procédures et démarches ont été modifiées par {{nom partenaire}} | Non
 
 ## Suivis visite
 
