@@ -14,10 +14,11 @@ Elle reprend la liste des signalements :
 Différents filtres sont disponibles en fonction des rôles. Un rôle supérieur aura accès aux filtres des rôles inférieurs.     
 
 ### Filtres affichés par défaut
-Pour les responsables de territoire et les super admin, 2 étiquettes cliquables sont disponibles en haut de page pour filtrer les résultats : 
+Pour tous les rôles, une étiquette cliquable est disponible en haut de page pour filtrer les résultats : 
 - Afficher mes affectations uniquement 
      -  Par défaut : Tous les signalements sont affichés
-     -  Si actif :  Seuls les signalements affectés au partenaire du user en cours sont affichés
+     -  Si actif :  Seuls les signalements dans lequel l'utilisateur en cours est intervenu sont affichés
+Pour les responsables de territoire et les super admin, 1 étiquette cliquable supplémentaire : 
 - Afficher les signalements importés
     - Par défaut : seuls les signalements déposés sur la plateforme sont affichés 
     - Si actif : on affiche également les signalements importés
