@@ -15,7 +15,7 @@ Différents filtres sont disponibles en fonction des rôles. Un rôle supérieur
 
 ### Filtres affichés par défaut
 Pour tous les rôles, une étiquette cliquable est disponible en haut de page pour filtrer les résultats : 
-- Afficher mes affectations uniquement 
+- Afficher mes dossiers uniquement 
      -  Par défaut : Tous les signalements sont affichés
      -  Si actif :  Seuls les signalements dans lequel l'utilisateur en cours est intervenu sont affichés
 
