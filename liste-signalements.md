@@ -18,6 +18,7 @@ Pour tous les rôles, une étiquette cliquable est disponible en haut de page po
 - Afficher mes affectations uniquement 
      -  Par défaut : Tous les signalements sont affichés
      -  Si actif :  Seuls les signalements dans lequel l'utilisateur en cours est intervenu sont affichés
+
 Pour les responsables de territoire et les super admin, 1 étiquette cliquable supplémentaire : 
 - Afficher les signalements importés
     - Par défaut : seuls les signalements déposés sur la plateforme sont affichés 
