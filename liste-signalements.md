@@ -32,7 +32,7 @@ Pour les responsables de territoire et les super admin, 1 étiquette cliquable s
 | Territoire | Liste des territoires n° dpt + nom | Croissant (numéro de dpt) | Super Admin
 | Recherche | champ recherche libre <br/> Placeholder : `Taper un nom, référence ou email` | recherche sur le nom de l'occupant ou du tiers déclarant / L'email de l'occupant ou du tiers / La référence du signalement | Tous
 | Statut | Filtre sur statut du signalement | Nouveau / En cours / Fermé / Refusé | Tous (Pour les agents et admin partenaire : on se base sur le statut des affectations)
-| Commune | Recherche avec suggestion par nom de commune ou CP <br/> Placeholder : `Commune ou code postal` <br/> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique | Tous
+| Commune / EPCI | Recherche avec suggestion par nom de commune, nom d'EPCI ou CP <br/> Placeholder : `Nom ou code postal` <br/> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique | Tous
 
 ### Filtres "plus d'options" 
 Plus de filtres sont disponibles en cliquant sur le bouton "plus d'options de recherche".    
@@ -62,7 +62,7 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 | Date du dernier suivi | Date du dernier suivi | Date picker, possible de sélectionner une plage de dates | Tous
 | Statut de l'affectation  | Filtre sur le statut des affectations partenaire | Accepté / En attente / Clôturé par au moins un partenaire / Clôturé par tous les partenaires / Refusé | Resp. territoire & SA
 | Criticité | Filtre sur le score de criticité | 2 compteurs permettant de définir un score minimum et un score max | Resp. territoire & SA
-| Déclarant |  Filtre sur le type de déclarant | Occupant / Tiers / Professionnel | Tous
+| Déclarant |  Filtre sur le type de déclarant | Occupant / Bailleur occupant / Tiers bailleur / Tiers particulier / Tiers professionnel / Service de secours | Tous
 | Nature du parc | Si le logement est un logement social ou non | Public / Privé / Non renseigné | Tous
 | Allocataire | Filtre si l'occupant est bénéficiaire de la CAF ou MSA | Non / CAF / MSA / Non renseigné | Tous
 | Enfants de - 6 ans | / | Oui / Non / Non renseigné | Tous
