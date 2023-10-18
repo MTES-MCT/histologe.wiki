@@ -74,9 +74,7 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 On affiche le nombre de signalements trouvés avec la recherche.    
 On affiche 25 signalements sur la page. Une pagination en bas de page permet d'accéder aux signalements suivants.     
 Un bouton "Exporter les résultats" permet d'exporter la liste des signalements filtrés en .CSV
-
-![image](https://user-images.githubusercontent.com/97226289/233975341-1610286e-2d05-432a-acad-bb087b1c19bb.png)
-
+ 
 ### Tri
 Les résultats peuvent être triés selon différents critères, à choisir dans une liste déroulante : 
 - Ordre décroissant : par défaut, les signalements sont affichés par référence en ordre décroissant
@@ -89,17 +87,23 @@ Les résultats peuvent être triés selon différents critères, à choisir dans
 ### Cartes
 Les résultats sont affichés sous forme de carte. Chaque carte contient différent types d'info et de boutons d'action, en fonction du rôle de l'utilisateur.
 
-| Info | Type | Position | Rôle 
-| :--- | :--- | :--- | :---:
-| Nom et prénom de l'occupant | Texte | En-tête | Tous
-| Référence du signalement | Texte | En-tête, après le nom | Tous
-| Date de dépôt du signalement | Texte | En-tête, sous le nom | Tous
-| Statut du signalement* | Badge | En-tête, aligné à droite | Tous
-| Procédure(s) suspectée(s) | Badges | Corps | Tous
-| Adresse postale du logement | Texte | Corps | Tous
-| Dernier suivi : nom du partenaire ou type de suivi et date | Texte | Corps | Tous
-| Nom du partenaire avec statut des affectations | Badges | Corps | Tous
-| Afficher le signalement | Bouton | Corps, aligné à droite | Tous
-| Supprimer le signalement | Bouton | Corps, aligné à droite | Resp. Territoire & SA
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/3544a7b4-ff62-4610-9330-6e54d3cfb3b9)
+Carte version Agent
 
-*Pour les agents et admin partenaire, le statut correspond à celui de l'affectation. Pour les responsables de territoire et super admin, il s'agit du statut du signalement.
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/817496ef-b0e3-418c-ad0a-20f4d203b3f1)
+Liste version Resp. territoire / SA
+
+| Info | Type | Rôle | Commentaire
+| :--- | :--- | :---: | :---
+| Référence du signalement | Texte | Tous | /
+| Nom et prénom de l'occupant | Texte | Tous | Le nom est en uppercase
+| Adresse postale du logement | Texte | Corps | Tous
+| Date de dépôt du signalement | Texte | Tous | Précédé de la mention `Dossier déposé le :`
+| Type de déclarant | Texte | Tous | Précédé de `Déclarant :`
+| Statut du signalement | Badge | Tous | Pour les agents et admin partenaire, le statut correspond à celui de l'affectation. Pour les RT / SA, il s'agit du statut du signalement.
+| Procédure(s) suspectée(s) | Badges | Tous | /
+| Partenaires affectés | Texte ou Badges | Tous | Pour les agents : texte. Pour les RT / SA : badges. La couleur du badge change en fonction du statut de l'affectation.
+| Dernier suivi : nom du partenaire ou type de suivi et date | Texte | Corps | Tous
+| Accéder au dossier | Bouton | Tous | Renvoie vers la page du signalement
+| Supprimer le signalement | Bouton | RT & SA | Déclenche la popup de confirmation
+
