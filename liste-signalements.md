@@ -88,15 +88,15 @@ Les résultats peuvent être triés selon différents critères, à choisir dans
 Les résultats sont affichés sous forme de carte. Chaque carte contient différent types d'info et de boutons d'action, en fonction du rôle de l'utilisateur.
 
 ![image](https://github.com/MTES-MCT/histologe/assets/97226289/3544a7b4-ff62-4610-9330-6e54d3cfb3b9)
-Carte version Agent
+*Carte version Agent*
 
 ![image](https://github.com/MTES-MCT/histologe/assets/97226289/817496ef-b0e3-418c-ad0a-20f4d203b3f1)
-Liste version Resp. territoire / SA
+*Carte version Resp. territoire et SA*
 
 | Info | Type | Rôle | Commentaire
 | :--- | :--- | :---: | :---
 | Référence du signalement | Texte | Tous | /
-| Nom et prénom de l'occupant | Texte | Tous | Le nom est en uppercase
+| Nom et prénom de l'occupant | Texte | Tous | Le nom de famille est en uppercase
 | Adresse postale du logement | Texte | Corps | Tous
 | Date de dépôt du signalement | Texte | Tous | Précédé de la mention `Dossier déposé le :`
 | Type de déclarant | Texte | Tous | Précédé de `Déclarant :`
