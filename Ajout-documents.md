@@ -46,6 +46,8 @@ Les types de documents :
 
 ## Ajout de documents par l'usager (FO)
 
+![Filtres listing signalement - Gestion de doc - FO](https://github.com/MTES-MCT/histologe/assets/97226289/fa70bbfd-09c8-4baf-8afc-52c3ee670f9a)
+
 ### Types de document
 Situation du foyer : 
 - Bail
@@ -69,6 +71,9 @@ Exemple : si l'usager ajoute une photo avec un désordre : la photo sera rattach
 -------
 
 ## Ajout de documents par les agents (BO)
+
+![Filtres listing signalement - Gestion de doc - BO](https://github.com/MTES-MCT/histologe/assets/97226289/a9a44f3a-734f-4b34-a320-6a2717d235fa)
+
 ### Types de document
 Les documents sont de différents types, organisés en catégories : 
 - Procédure
