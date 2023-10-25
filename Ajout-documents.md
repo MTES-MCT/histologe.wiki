@@ -232,6 +232,7 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
 Sur la fiche du signalement, une liste des photos est disponible dans la déclaration usager. Pour chaque photo, on affiche :
 - Une miniature
 - Un bouton "afficher" -> Affiche la photo en mode album photo
+- Un bouton "éditer" -> permet d'éditer le désordre associé
 
 #### Mode "Album"
 Quand on clique sur le bouton `Afficher`, la photo est affichée en plein écran, en mode album.    
@@ -246,3 +247,62 @@ On affiche à l'écran :
 - Un bouton "Fermer" sous forme de lien en haut à droite de la photo
 
 *Si la photo est ajoutée par l'usager on affiche `Photo ajoutée par l'usager`
+
+---- 
+## BO - Editer les documents et photos
+### Editer les documents partenaires
+**Condition**
+- Avoir ajouté le document OU avoir le rôle RT ou supérieur
+- Signalement en cours
+
+**Flow**
+1. Clic sur le bouton d'édition
+2. Affichage d'une modale avec 
+   - Titre : Editer le document
+   - Nom du fichier
+   - Menu déroulant `Type`
+   - Zone d'action avec boutons Annuler et Valider
+3. Sélection du type
+4. Clic sur Valider
+
+**Conséquences**
+- Retour sur la page signalement avec le success message `Le document a bien été modifié.`
+- Changements visibles dans la liste des documents partenaires
+
+### Editer les documents situation usager
+**Condition**
+- Avoir ajouté le document OU avoir le rôle RT ou supérieur
+- Signalement en cours
+
+**Flow**
+1. Clic sur le bouton d'édition
+2. Affichage d'une modale avec 
+   - Titre : Editer le document
+   - Nom du fichier
+   - Menu déroulant `Type`
+   - Zone d'action avec boutons Annuler et Valider
+3. Sélection du type
+4. Clic sur Valider
+
+**Conséquences**
+- Retour sur la page signalement avec le success message `Le document a bien été modifié.`
+- Changements visibles dans la liste des documents déclaration usager
+
+### Editer les photos situation usager
+**Condition**
+- Avoir ajouté la photo OU avoir le rôle RT ou supérieur
+- Signalement en cours
+
+**Flow**
+1. Clic sur le bouton d'édition
+2. Affichage d'une modale avec 
+   - Titre : Editer la photo
+   - Nom du fichier
+   - Menu déroulant `Désordre`
+   - Zone d'action avec boutons Annuler et Valider
+3. Sélection du désordre associé
+4. Clic sur Valider
+
+**Conséquences**
+- Retour sur la page signalement avec le success message `La photo a bien été modifiée.`
+- Changements visibles dans la liste des désordres et dans l'affichage album de la photo 
