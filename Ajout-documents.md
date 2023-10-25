@@ -3,7 +3,7 @@
 - [Principes](/MTES-MCT/histologe/wiki/Ajout-documents#Principes)
 - [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
     - [Depuis le formulaire](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
-    - Depuis la page de suivi : *à venir*
+    - [Depuis la page de suivi](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
 - [Ajout de document par les partenaires (BO](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-les-agents-bo)
     - [Ajouter des documents partenaires](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-partenaires)
     - [Ajouter des documents sur la situation usager](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-sur-la-situation-usager)
@@ -60,7 +60,7 @@ Plusieurs documents peuvent être rattachés à un signalement. Les documents pe
 
 ## Ajout de documents par l'usager (FO)
 
-![Filtres listing signalement - Gestion de doc - FO](https://github.com/MTES-MCT/histologe/assets/97226289/fa70bbfd-09c8-4baf-8afc-52c3ee670f9a)
+![Filtres listing signalement - Gestion de doc - FO (1)](https://github.com/MTES-MCT/histologe/assets/97226289/536db458-507c-4b95-be95-fbf4fcc2c327)
 
 ### Types de document
 Situation du foyer : 
@@ -80,7 +80,18 @@ Exemple : si l'usager ajoute un document via le champ "Ajouter le bail" : le typ
 Exemple : si l'usager ajoute une photo avec un désordre : la photo sera rattachée à ce désordre
 
 ### Ajouter un document depuis la page de suivi
-*Sera disponible ultérieurement, nécessite de refaire la page de suivi d'abord*
+*NB: à revoir avec l'évolution de la page de suivi*
+
+#### Flow
+1. Le user accède à la page de suivi
+2. Le user saisi un commentaire
+3. Le user clique pour ajouter un document ou une photo
+4. Le user valide son suivi
+
+#### Conséquences
+- Retour à la page de suivi avec success message
+- Les documents et photos sont enregistrées avec le type "Autre" et visible dans la partie déclaration usager du BO
+- Un nouveau suivi est créé 
 
 -------
 
