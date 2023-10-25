@@ -13,7 +13,7 @@ Certains suivis sont créés automatiquement suites à des actions dans le BO. I
 - Le signalement a été clôturé pour tous les partenaires avec le motif suivant {{motif clôture}}
 - Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}}
 
-## Suivis édition signalement 
+## Suivis signalement 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager 
 | :--- | :--- | :--- | :---: | 
 | Edition de l'adresse | Nom de l'agent + nom du partenaire | L'adresse du logement a été modifiée par {{nom partenaire}} | Non
@@ -23,6 +23,14 @@ Certains suivis sont créés automatiquement suites à des actions dans le BO. I
 | Edition des info logement | Nom de l'agent + nom du partenaire | Les informations sur le logement ont été modifiées par {{nom partenaire}} | Non
 | Edition de la situation du foyer | Nom de l'agent + nom du partenaire | La situation du foyer a été modifiée par {{nom partenaire}} | Non
 | Edition de la procédure et démarches | Nom de l'agent + nom du partenaire | Les procédures et démarches ont été modifiées par {{nom partenaire}} | Non
+| Un ou des documents partenaires ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents partenaires ont été ajoutés au signalement : {{liste des documents}}* | Non
+| Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Si case cochée
+| Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Si case cochée
+
+*Les documents sont affichés sous forme de liste non ordonnée. On affiche : le nom du document suivi de son type entre parenthèses.    
+Exemple : `nomdufichier52648.pdf (Arrêté municipal)` 
+
+**Les désordres sont affichés sous forme de liste non ordonnée.
 
 ## Suivis visite
 
@@ -35,3 +43,8 @@ Certains suivis sont créés automatiquement suites à des actions dans le BO. I
 | Conclusion visite renseignée | Nom de l'agent + du partenaire | Après visite du logement par {{nom partenaire opérateur}}, la situation observée du logement est : **{{conclusion visite}}**. <br/> **Commentaire** opérateur : {{commentaire}}. | Oui  
 | Conclusion visite non effectuée | Nom de l'agent + du aprtenaire | La visite du logement prévue le {{date}} n'a pas pu avoir lieu pour le motif suivant : {{commentaire}}. | Oui
 | Annulation de la visite | Nom de l'agent + du partenaire | **Annulation de visite** : la visite du logement prévue le {{date}} a été annulée pour le motif suivant : {{commentaire}}. | Oui 
+| Rapport de visite ajouté |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté un rapport pour visite du {{date}} :<br/> {{nom du fichier}} | Oui 
+| Photos de visite |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté des photos de la visite du {{date}} :<br/> {{liste des photos}}* | Oui   
+
+*Les photos sont affichées sous forme de liste non ordonnée. On affiche : le nom du document suivi de sa description. Si aucun description on affiche `Pas de description`    
+Exemple : `nomdufichier52648.jpg : description du fichier` 
