@@ -15,6 +15,18 @@ Formats acceptés :
 
 Poids max. : 10 Mo
 
+### Sommaire
+- [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
+    - [Depuis le formulaire](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
+    - Depuis la page de suivi : *à venir*
+- [Ajout de document par les partenaires (BO](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-les-agents-bo)
+    - [Ajouter des documents partenaires](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-partenaires)
+    - [Ajouter des documents sur la situation usager](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-sur-la-situation-usager)
+    - [Visite : ajouter un CR ou des photos](/MTES-MCT/histologe/wiki/Ajout-documents#visite--ajout-du-cr-et--ou-de-photos)
+    - [Ajouter des photos au signalement](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-photos-au-signalement)
+
+-----
+
 ## Ajout de documents par l'usager (FO)
 
 ### Types de document
@@ -99,7 +111,7 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
     - Un bouton éditer : permet de modifier le type de document (disponible pour l'auteur et le RT)
     - Un bouton supprimer : supprimer le document (disponible pour l'auteur et le RT)
 
-### Ajouter des documents usager
+### Ajouter des documents sur la situation usager
 #### Conditions
 - Avoir un compte actif sur la plateforme
 - Avoir le rôle agent ou supérieur
