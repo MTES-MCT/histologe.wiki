@@ -15,6 +15,23 @@ Formats acceptés :
 
 Poids max. : 10 Mo
 
+Les types de documents : 
+- Situation du foyer
+    - Bail
+    - DPE
+    - Etat des lieux
+    - Diagnostic plomb amiante
+- Procédure
+    - Mise en demeure
+    - Rapport de visite
+    - Arrêté municipal
+    - Arrêté préfectoral
+    - Saisine
+- Bailleur
+    - Devis pour travaux
+    - Réponse bailleur
+- Autre
+
 ### Sommaire
 - [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
     - [Depuis le formulaire](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
@@ -30,6 +47,7 @@ Poids max. : 10 Mo
 ## Ajout de documents par l'usager (FO)
 
 ### Types de document
+Situation du foyer : 
 - Bail
 - DPE
 - Etat des lieux
@@ -53,11 +71,6 @@ Exemple : si l'usager ajoute une photo avec un désordre : la photo sera rattach
 ## Ajout de documents par les agents (BO)
 ### Types de document
 Les documents sont de différents types, organisés en catégories : 
-- Situation du foyer
-    - Bail
-    - DPE
-    - Etat des lieux
-    - Diagnostic plomb amiante
 - Procédure
     - Mise en demeure
     - Rapport de visite
