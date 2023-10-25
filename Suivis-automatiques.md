@@ -24,8 +24,9 @@ Certains suivis sont créés automatiquement suites à des actions dans le BO. I
 | Edition de la situation du foyer | Nom de l'agent + nom du partenaire | La situation du foyer a été modifiée par {{nom partenaire}} | Non
 | Edition de la procédure et démarches | Nom de l'agent + nom du partenaire | Les procédures et démarches ont été modifiées par {{nom partenaire}} | Non
 | Un ou des documents partenaires ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents partenaires ont été ajoutés au signalement : {{liste des documents}}* | Non
-| Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Si case cochée
-| Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Si case cochée
+| Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Oui
+| Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Oui
+| Un ou plusieurs documents partenaires ont été supprimés | {{nom partenaire}} a supprimé les documents suivants : <br/>{{liste des documents}}* | Non
 
 *Les documents sont affichés sous forme de liste non ordonnée. On affiche : le nom du document suivi de son type entre parenthèses.    
 Exemple : `nomdufichier52648.pdf (Arrêté municipal)` 
