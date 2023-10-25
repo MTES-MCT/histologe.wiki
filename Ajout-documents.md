@@ -154,13 +154,35 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
     - Un bouton supprimer : supprimer le document (disponible pour l'auteur et le RT) -> uniquement sur ceux ajoutés depuis le BO
 
 ### Visite : ajout du CR et / ou de photos
-#### Flow
-#### Conséquences
+- [Cf. Confirmer une visite](https://github.com/MTES-MCT/histologe/wiki/Visite#confirmer-une-visite)
+- [Cf. Ajouter une visite dans le passé](https://github.com/MTES-MCT/histologe/wiki/Visite#d%C3%A9finir-une-date-de-visite-dans-le-pass%C3%A9)
+- [Cf. Ajouter un rapport de visite](https://github.com/MTES-MCT/histologe/wiki/Visite#ajouter-un-rapport-de-visite-a-posteriori)
 
 
 ### Ajouter des photos au signalement
 #### Flow
+1. Accès au signalement
+2. Accès à la partie "Déclaration usager"
+3. Clic sur le bouton "Ajouter des photos"
+4. Ouverture de la modale "Ajouter des photos" qui comprend : 
+    - Un titre
+    - Un message d'intro : `Ajouter une ou plusieurs photos au signalement. Pour chaque photo, veuillez sélectionner le désordre auquel elle est rattachée. Si vous ne trouvez pas le désordre, sélectionnez "Autre".`
+    - Un champ drag n drop
+    - Un bouton "Parcourir"
+    - Une zone d'action avec deux boutons : un "Annuler" et un "Valider"
+5. Clic sur upload (ou drag n drop des documents)
+6. Pour chaque photo, on affiche : 
+    - Le nom du fichier
+    - L'état du téléchargement
+    - Un menu déroulant "Désordre" parmi lequel l'agent doit sélectionner le désordre correspondant, parmi ceux sélectionnés dans le signalement
+7. Une fois les champs remplis, clic sur "Valider"
+
 #### Conséquences
+- Fermeture de la modale, actualisation de la page signalement
+- Affichage d'un success message en haut : `Les photos ont bien été ajoutées.`
+- Les photos sont ajoutées et visibles dans la partie "Déclaration usager"
+- Un suivi automatique est créé
+
 #### Liste des photos
 Sur la fiche du signalement, une liste des photos est disponible dans la déclaration usager. Pour chaque photo, on affiche :
 - Une miniature
