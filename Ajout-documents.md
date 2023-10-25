@@ -195,10 +195,9 @@ Quand on clique sur le bouton `Afficher`, la photo est affichée en plein écran
 
 On affiche à l'écran : 
 - La photo format portrait ou paysage (suivant son orientation d'origine)
-- La position de la photo dans l'album (ex. : 1/6)
+- Le titre de l'album et position de la photo dans l'album (ex. : `Photos de la situation : 1/6`)
 - Un bouton précédent et un bouton suivant respectivement à gauche et à droite de la photo
-- En légende : le désordre concerné
+- En légende : le désordre concerné puis `Photo ajoutée par {{nom}} - {{partenaire}}`*
 - Un bouton "Fermer" sous forme de lien en haut à droite de la photo
 
-
-
+*Si la photo est ajoutée par l'usager on affiche `Photo ajoutée par l'usager`
