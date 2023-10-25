@@ -128,6 +128,7 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
     - Un message warning: `Pour ajouter des documents concernant la procédure ou le bailleur, rendez-vous dans la partie "Documents partenaires".`
     - Un champ drag n drop
     - Un bouton "Parcourir"
+    - Un toggle `Cliquez ici pour partager ces documents à l'usager.`
     - Une zone d'action avec deux boutons : un "Annuler" et un "Valider"
 5. Clic sur upload (ou drag n drop des documents)
 6. Pour chaque document, on affiche : 
@@ -169,6 +170,7 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
     - Un message d'intro : `Ajouter une ou plusieurs photos au signalement. Pour chaque photo, veuillez sélectionner le désordre auquel elle est rattachée. Si vous ne trouvez pas le désordre, sélectionnez "Autre".`
     - Un champ drag n drop
     - Un bouton "Parcourir"
+    - Un toggle `Cliquez ici pour partager ces photos à l'usager.`
     - Une zone d'action avec deux boutons : un "Annuler" et un "Valider"
 5. Clic sur upload (ou drag n drop des documents)
 6. Pour chaque photo, on affiche : 
