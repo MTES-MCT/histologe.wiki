@@ -1,21 +1,15 @@
 # Gérer les documents d'un signalement
-Plusieurs documents peuvent être rattachés à un signalement. Les documents peuvent avoir 2 sources : 
+Plusieurs documents peuvent être rattachés à un signalement. Les documents peuvent avoir 2 sources :
 - L'usager qui les uploadent depuis le formulaire ou depuis la page de suivi
 - Les agents qui les uploadent depuis le BO
 
-Chaque document a : 
+**Chaque document a :**
+- Un nom (nom du fichier)
 - Un type
 - Une source : le type d'utilisateur qui l'a ajouté
 - Une date d'upload
 
-Formats acceptés : 
-- PDF, ODF
-- DOC, DOCX, ODT
-- Images (JPG, PNG)
-
-Poids max. : 10 Mo
-
-Les types de documents : 
+**Types de documents**
 - Situation du foyer
     - Bail
     - DPE
@@ -31,6 +25,24 @@ Les types de documents :
     - Devis pour travaux
     - Réponse bailleur
 - Autre
+
+**Chaque photo a**
+- Un nom (nom du fichier)
+- Un type
+- Une description (désordre pour les photos situation / description pour les photos visite)
+- Une source : le type d'utilisateur qui l'a ajouté
+- Une date d'upload
+
+**Types de photos**
+- Situation
+- Visite
+
+**Formats acceptés :** 
+- PDF, ODF
+- DOC, DOCX, ODT
+- Images (JPG, PNG)
+
+**Poids max. par fichier:** 10 Mo
 
 ### Sommaire
 - [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
