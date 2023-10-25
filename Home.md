@@ -26,7 +26,7 @@
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
 * [Liste des signalements](/MTES-MCT/histologe/wiki/liste-signalements)
 * [Editer un signalement](/MTES-MCT/histologe/wiki/Edition-signalement)
-* [Ajouter des documents](/MTES-MCT/histologe/wiki/Ajout-documents)
+* [Gestion des documents](/MTES-MCT/histologe/wiki/Ajout-documents)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
 * [Emails](/MTES-MCT/histologe/wiki/Emails)
 * [Suivis automatiques](/MTES-MCT/histologe/wiki/Suivis-automatiques)
