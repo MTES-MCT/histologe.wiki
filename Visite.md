@@ -167,7 +167,7 @@ Prérequis :
 - la visite est confirmée comme effectuée
 - doit être agent du partenaire responsable de la visite ou rôle supérieur
 
-### User ajout d'un CR : 
+### User flow ajout d'un CR : 
 1. Accéder à la page de signalement
 2. Cliquer sur le bouton "Ajouter le rapport de visite"
 3. Accéder à la modale "Ajout du rapport de visite" contenant
