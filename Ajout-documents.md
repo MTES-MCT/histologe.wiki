@@ -9,6 +9,8 @@
     - [Ajouter des documents sur la situation usager](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-sur-la-situation-usager)
     - [Visite : ajouter un CR ou des photos](/MTES-MCT/histologe/wiki/Ajout-documents#visite--ajout-du-cr-et--ou-de-photos)
     - [Ajouter des photos au signalement](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-photos-au-signalement)
+- [BO - Editer les documents et photos](/MTES-MCT/histologe/wiki/Ajout-documents#bo---editer-les-documents-et-photos)
+- [BO - Supprimer les documents et photos](/MTES-MCT/histologe/wiki/Ajout-documents#bo---supprimer-les-documents-et-photos)
 
 ## Principes
 Plusieurs documents peuvent être rattachés à un signalement. Les documents peuvent avoir 2 sources :
@@ -168,10 +170,10 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
 4. Ouverture de la modale "Ajouter des documents" qui comprend : 
     - Un titre
     - Un message d'intro : `Ajouter un ou plusieurs documents fournis par l'usager. Pour chaque document, veuillez renseigner son type.`
-    - Un message warning: `Pour ajouter des documents concernant la procédure ou le bailleur, rendez-vous dans la partie "Documents partenaires".`
+    - Un message info: `Pour ajouter des documents concernant la procédure ou le bailleur, rendez-vous dans la partie "Documents partenaires".`
     - Un champ drag n drop
     - Un bouton "Parcourir"
-    - Un toggle `Cliquez ici pour partager ces documents à l'usager.`
+    - Un message d'avertissement: `Ces documents seront partagés à l'usager. Une fois validés, ils ne pourront plus être supprimés.`
     - Une zone d'action avec deux boutons : un "Annuler" et un "Valider"
 5. Clic sur upload (ou drag n drop des documents)
 6. Pour chaque document, on affiche : 
@@ -195,7 +197,6 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
 - Des boutons d'actions : 
     - Un bouton afficher : ouvre le document dans un nouvel onglet
     - Un bouton éditer : permet de modifier le type de document (disponible pour l'auteur et le RT) -> uniquement sur ceux ajoutés depuis le BO
-    - Un bouton supprimer : supprimer le document (disponible pour l'auteur et le RT) -> uniquement sur ceux ajoutés depuis le BO
 
 ### Visite : ajout du CR et / ou de photos
 - [Cf. Confirmer une visite](https://github.com/MTES-MCT/histologe/wiki/Visite#confirmer-une-visite)
@@ -213,7 +214,7 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
     - Un message d'intro : `Ajouter une ou plusieurs photos au signalement. Pour chaque photo, veuillez sélectionner le désordre auquel elle est rattachée. Si vous ne trouvez pas le désordre, sélectionnez "Autre".`
     - Un champ drag n drop
     - Un bouton "Parcourir"
-    - Un toggle `Cliquez ici pour partager ces photos à l'usager.`
+    - Un message d'avertissement: `Ces photos seront partagées à l'usager. Une fois validées, elles ne pourront plus être supprimées.`
     - Une zone d'action avec deux boutons : un "Annuler" et un "Valider"
 5. Clic sur upload (ou drag n drop des documents)
 6. Pour chaque photo, on affiche : 
@@ -306,3 +307,23 @@ On affiche à l'écran :
 **Conséquences**
 - Retour sur la page signalement avec le success message `La photo a bien été modifiée.`
 - Changements visibles dans la liste des désordres et dans l'affichage album de la photo 
+
+---- 
+## BO - Supprimer les documents et photos
+### Supprimer les documents partenaires
+**Condition**
+- Avoir ajouté le document OU avoir le rôle RT ou supérieur
+- Signalement en cours
+
+**Flow**
+1. Clic sur le bouton de suppression 
+2. Affichage d'une modale de validation: 
+    - Titre : Supprimer le document
+    - Texte: "Vous êtes sur le point de supprimer le document {{nom}}. Une fois supprimé, le document ne sera plus visible dans le signalement. Voulez-vous vraiment supprimer ce document ?"
+    - Zone d'action: boutons "Supprimer le document" et "Annuler"
+4. Clic sur supprimer
+
+**Conséquences**
+- Retour sur la page signalement avec le success message `Le document a bien été supprimé.`
+- Changements visibles dans la liste des documents partenaires
+- Ajout d'un suivi automatique
