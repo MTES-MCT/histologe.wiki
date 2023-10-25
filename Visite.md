@@ -160,3 +160,56 @@ Conséquences :
     - Le partenaire peut créer une nouvelle visite
 
 ![image](https://user-images.githubusercontent.com/97226289/224675653-ce9fb515-cb86-4d66-ab17-71907db0018d.png)
+
+## Ajouter un rapport de visite a posteriori
+Il est possible d'ajouter un rapport de visite et / ou des photos une fois la visite passée. 
+Prérequis : 
+- la visite est confirmée comme effectuée
+- doit être agent du partenaire responsable de la visite ou rôle supérieur
+
+### User ajout d'un CR : 
+1. Accéder à la page de signalement
+2. Cliquer sur le bouton "Ajouter le rapport de visite"
+3. Accéder à la modale "Ajout du rapport de visite" contenant
+    - Un titre
+    - Un message warning: `Le rapport de visite sera partagé à l'usager`
+    - Une zone drag n drop
+    - Un bouton upload
+4. On ajoute le document
+5. On affiche : le nom du fichier et l'état du téléchargement
+5. Cliquer sur "Valider"
+
+#### Conséquences : 
+- Retour à la page signalement avec un success message "Le rapport de visite a bien été ajouté".
+- Le bouton "voir le rapport" est affiché sur la visite
+- Le document est catégorisé avec le type "Rapport de visite"
+- Un suivi automatique "rapport de visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
+
+### User flow ajout de photos : 
+1. Accéder à la page de signalement
+2. Cliquer sur le bouton "Ajouter les photos de la visite"
+3. Accéder à la modale "Ajout des photos de la visite" contenant
+    - Un titre
+    - Un message warning: `Les photos seront partagées à l'usager`
+    - Une zone drag n drop
+    - Un bouton upload
+4. On ajoute les photos
+5. Pour chaque photo, on affiche : 
+    - le nom du fichier
+    - l'état du téléchargement
+    - Un champ "Description" facultatif: l'agent peut préciser de quoi il s'agit.
+6. Cliquer sur "Valider"
+
+#### Conséquences : 
+- Retour à la page signalement avec un success message "Les photos de la visite ont bien été ajoutées".
+- Le bouton "voir les photos" est affiché sur la visite -> Affichage en mode album
+- Un suivi automatique "rapport de visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
+
+#### Affichage des photos de la visite
+Quand on clique sur le bouton `Voir les photos`, la première est affichée en plein écran, en mode album.    
+On affiche à l'écran :
+- La photo format portrait ou paysage (suivant son orientation d'origine)
+- Le titre de l'album et la position de la photo dans l'album -> `Photos de la visite du {{date}} : 1/6`
+- Un bouton précédent et un bouton suivant respectivement à gauche et à droite de la photo
+- En légende : la description de la photo si renseignée
+- Un bouton "Fermer" sous forme de lien en haut à droite de la photo
