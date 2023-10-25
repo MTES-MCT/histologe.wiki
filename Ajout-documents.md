@@ -1,4 +1,16 @@
-# Gérer les documents d'un signalement
+# Gestion des documents et photos d'un signalement
+## Sommaire
+- [Principes](/MTES-MCT/histologe/wiki/Ajout-documents#Principes)
+- [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
+    - [Depuis le formulaire](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
+    - Depuis la page de suivi : *à venir*
+- [Ajout de document par les partenaires (BO](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-les-agents-bo)
+    - [Ajouter des documents partenaires](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-partenaires)
+    - [Ajouter des documents sur la situation usager](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-sur-la-situation-usager)
+    - [Visite : ajouter un CR ou des photos](/MTES-MCT/histologe/wiki/Ajout-documents#visite--ajout-du-cr-et--ou-de-photos)
+    - [Ajouter des photos au signalement](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-photos-au-signalement)
+
+## Principes
 Plusieurs documents peuvent être rattachés à un signalement. Les documents peuvent avoir 2 sources :
 - L'usager qui les uploadent depuis le formulaire ou depuis la page de suivi
 - Les agents qui les uploadent depuis le BO
@@ -43,16 +55,6 @@ Plusieurs documents peuvent être rattachés à un signalement. Les documents pe
 - Images (JPG, PNG)
 
 **Poids max. par fichier:** 10 Mo
-
-### Sommaire
-- [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
-    - [Depuis le formulaire](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
-    - Depuis la page de suivi : *à venir*
-- [Ajout de document par les partenaires (BO](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-les-agents-bo)
-    - [Ajouter des documents partenaires](https://github.com/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-partenaires)
-    - [Ajouter des documents sur la situation usager](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-sur-la-situation-usager)
-    - [Visite : ajouter un CR ou des photos](/MTES-MCT/histologe/wiki/Ajout-documents#visite--ajout-du-cr-et--ou-de-photos)
-    - [Ajouter des photos au signalement](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-photos-au-signalement)
 
 -----
 
