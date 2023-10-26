@@ -211,6 +211,9 @@ Prérequis :
 
 #### Affichage des photos de la visite
 Quand on clique sur le bouton `Voir les photos`, la première est affichée en plein écran, en mode album.    
+
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/7a1594c1-9c84-49f8-a0e4-91bd5efd80e1)
+
 On affiche à l'écran :
 - La photo format portrait ou paysage (suivant son orientation d'origine)
 - Le titre de l'album et la position de la photo dans l'album -> `Photos de la visite du {{date}} : 1/6`
