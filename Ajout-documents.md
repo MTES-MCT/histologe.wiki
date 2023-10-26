@@ -121,6 +121,8 @@ Les documents sont de différents types, organisés en catégories :
 - Signalement statut en cours
 - Affectation acceptée (pour les agents et admin partenaire) 
 
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/7a7ba028-e45f-4ad0-8030-4da5095626ab)
+
 #### Flow
 1. Accès au signalement
 2. Accès à la partie "Documents partenaires"
@@ -146,6 +148,8 @@ Les documents sont de différents types, organisés en catégories :
 - Un suivi automatique est créé
 
 ### Liste des documents partenaires
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/40bc43d5-531d-43a8-80a7-c64ed94c91d6)
+
 Sur la fiche du signalement, une liste des documents partenaires est disponible en fin de page. Pour chaque document, elle comprend : 
 - La date d'ajout
 - Le nom du document (tronqué si trop long)
@@ -189,6 +193,8 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
 - Un suivi automatique est créé
 
 #### Liste des documents usager
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/0322f465-1b0a-480b-8f73-b2314b3fd667)
+
 Sur la fiche du signalement, une liste des documents partenaires est disponible en fin de page. Pour chaque document, elle comprend : 
 - La date d'ajout
 - Le nom du document (tronqué si trop long)
@@ -205,6 +211,8 @@ Sur la fiche du signalement, une liste des documents partenaires est disponible 
 
 
 ### Ajouter des photos au signalement
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/746e0433-0f2a-4b5b-8436-955248cd120a)
+
 #### Flow
 1. Accès au signalement
 2. Accès à la partie "Déclaration usager"
@@ -238,7 +246,7 @@ Sur la fiche du signalement, une liste des photos est disponible dans la déclar
 #### Mode "Album"
 Quand on clique sur le bouton `Afficher`, la photo est affichée en plein écran, en mode album.    
 
-![image](https://github.com/MTES-MCT/histologe/assets/97226289/cf6091ad-a615-4b97-bbac-9f64e2313f8b)
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/7e021fb9-b882-4a00-b00b-4d4255141f1f)
 
 On affiche à l'écran : 
 - La photo format portrait ou paysage (suivant son orientation d'origine)
@@ -255,6 +263,8 @@ On affiche à l'écran :
 **Condition**
 - Avoir ajouté le document OU avoir le rôle RT ou supérieur
 - Signalement en cours
+
+![image](https://github.com/MTES-MCT/histologe/assets/97226289/828cd304-7a5f-41a2-83c3-918cf6b40141)
 
 **Flow**
 1. Clic sur le bouton d'édition
