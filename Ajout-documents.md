@@ -128,7 +128,7 @@ Les documents sont de différents types, organisés en catégories :
 4. Ouverture de la modale "Ajouter des documents" qui comprend : 
     - Un titre
     - Un message d'intro : `Ajouter un ou plusieurs documents. Pour chaque document, veuillez renseigner son type.`
-    - Un message warning: `Pour ajouter des documents de type Bail, DPE, Diagnostic et Etat des lieux, rendez-vous dans la partie "Déclaration usager"
+    - Un message info: `Pour ajouter des documents de type Bail, DPE, Diagnostic et Etat des lieux, rendez-vous dans la partie "Déclaration usager"`
     - Un champ drag n drop
     - Un bouton "Parcourir"
     - Une zone d'action avec deux boutons : un "Annuler" et un "Valider"
