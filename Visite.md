@@ -203,7 +203,10 @@ Prérequis :
 
 #### Conséquences : 
 - Retour à la page signalement avec un success message "Les photos de la visite ont bien été ajoutées".
-- Le bouton "voir les photos" est affiché sur la visite -> Affichage en mode album
+- Une liste des photos est disponible dans la visite. Pour chaque photo, on affiche :
+    - Une miniature
+    - Un bouton "afficher" -> Affiche la photo en mode album photo
+    - Un bouton "éditer" -> permet d'éditer la description de la photo
 - Un suivi automatique "rapport de visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
 
 #### Affichage des photos de la visite
