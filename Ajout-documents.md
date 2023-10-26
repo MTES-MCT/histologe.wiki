@@ -280,6 +280,7 @@ On affiche à l'écran :
 2. Affichage d'une modale avec 
    - Titre : Editer le document
    - Nom du fichier
+   - Ajouté le {{date}} par {{partenaire}} - {{agent}}
    - Menu déroulant `Type`
    - Zone d'action avec boutons Annuler et Valider
 3. Sélection du type
@@ -299,6 +300,8 @@ On affiche à l'écran :
 2. Affichage d'une modale avec 
    - Titre : Editer la photo
    - Nom du fichier
+   - Ajouté le {{date}} par {{partenaire}} - {{agent}} (ou "usager")
+   - Miniature
    - Menu déroulant `Désordre`
    - Zone d'action avec boutons Annuler et Valider
 3. Sélection du désordre associé
