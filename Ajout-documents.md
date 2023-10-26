@@ -4,7 +4,7 @@
 - [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
     - [Depuis le formulaire](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
     - [Depuis la page de suivi](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-la-page-de-suivi)
-- [Ajout de document par les partenaires (BO](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-les-agents-bo)
+- [Ajout de document par les partenaires (BO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-les-agents-bo)
     - [Ajouter des documents partenaires](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-partenaires)
     - [Ajouter des documents sur la situation usager](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-sur-la-situation-usager)
     - [Visite : ajouter un CR ou des photos](/MTES-MCT/histologe/wiki/Ajout-documents#visite--ajout-du-cr-et--ou-de-photos)
