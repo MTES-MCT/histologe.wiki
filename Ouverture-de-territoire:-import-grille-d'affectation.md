@@ -129,5 +129,5 @@ Le support reçoit également un mail de confirmation
 ### Informer l'équipe en collant la release note sur le channel mattermost histologe---dev-et-ux
 
 ```
-### :world_map: Le territoire des Yvelines ( :european_castle: ) est ouvert ! :musc A nous l'île de france !  :eiffel_tower: 
+### :world_map: Le territoire des Yvelines ( :european_castle: ) est ouvert ! :muscle:
 ```
