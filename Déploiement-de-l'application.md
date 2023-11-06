@@ -102,6 +102,7 @@ Exemple: Template actuel
 ```
 🔧 6. Informer l'équipe en collant la release note sur le channel mattermost histologe---dev-et-ux
 
+🔧 7. Dans le backlog, créer un nouveau label avec le numéro de version, `v1.7.3`, l'attribuer aux tickets effectués et les passer en `Done`
 
 ### :abacus: Commandes
 
