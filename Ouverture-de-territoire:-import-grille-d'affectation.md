@@ -110,7 +110,7 @@ NB : En staging il y a des erreurs de type, car les mails ne peuvent pas être e
 Quand tout est OK, refaire les mêmes manipulations en prod :
 
 ```bash
-$ export BUCKET_URL=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+$ export BUCKET_URL=my-bucket-name-prod
 $ ./scripts/upload-s3.sh grid 07
 $ scalingo -a histologe run php bin/console app:import-grid-affectation 07
 ```
