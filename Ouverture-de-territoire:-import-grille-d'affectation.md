@@ -51,7 +51,6 @@ aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
 2. Définir variable d'environnement du bucket
 ```bash
 $ export BUCKET_URL=my-bucket-name
-$ export BUCKET_URL=dev.histologe.beta.gouv.fr
 ```
 Il s'agit dans le projet de la variable d'environnement `S3_BUCKET` de `.env.local`
 
