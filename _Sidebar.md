@@ -53,6 +53,7 @@
 * [Déploiement de Metabase](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-metabase)
 * [Sauvegardes-internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 * [Hébergement](/MTES-MCT/histologe/wiki/H%C3%A9bergement)
+* [Plateforme de démo](/MTES-MCT/histologe/wiki/Plateforme-de-d%C3%A9mo)
 
 ### 🗃️ Archive
 * [Formulaire 2022](/MTES-MCT/histologe/wiki/Formulaire-2022)
