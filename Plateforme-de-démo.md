@@ -12,7 +12,7 @@ https://histologe-demo.osc-fr1.scalingo.io/
 
 *Ils peuvent être crées à la demande*
  
-Les comptes suivent la nomenclature avec 3 comptes par territoire
+Les comptes suivent la nomenclature suivante avec 3 comptes par territoire
 
 `resp-territoire-[CODE_DEPARTEMENT]-[COMPTEUR]@histologe.fr`
 
