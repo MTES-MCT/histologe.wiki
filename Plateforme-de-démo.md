@@ -1,13 +1,17 @@
-## 🔥 Plateforme de démo
+## 🖥️ Plateforme de démo
 La plateforme de démo est identique à la production en terme de base de code.
 
 Elle possède donc toutes les dernières fonctionnalités déployés en production [(Voir la release note)](https://github.com/MTES-MCT/histologe/releases)
 
-### Lien
+### 🔗 Lien
 
 https://histologe-demo.osc-fr1.scalingo.io/
 
-### Comptes utilisateurs
+### 👨‍💻 Comptes utilisateurs 👩‍💻
+*Actuellement des comptes démo existent pour les départements 06, 13, 40, 58.*
+
+*Ils peuvent être crées à la demande*
+ 
 Les comptes suivent la nomenclature avec 3 comptes par territoire
 
 `resp-territoire-[CODE_DEPARTEMENT]-[COMPTEUR]@histologe.fr`
