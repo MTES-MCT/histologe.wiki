@@ -1,7 +1,7 @@
 ## 🖥️ Plateforme de démo
 La plateforme de démo est identique à la production en terme de base de code.
 
-Elle possède donc toutes les dernières fonctionnalités déployés en production [(Voir la release note)](https://github.com/MTES-MCT/histologe/releases)
+Elle possède donc toutes les dernières fonctionnalités déployés en production [(Voir les releases notes)](https://github.com/MTES-MCT/histologe/releases)
 
 ### 🔗 Lien
 
