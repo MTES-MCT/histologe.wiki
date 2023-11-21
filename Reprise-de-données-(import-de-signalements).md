@@ -28,13 +28,35 @@ Lors l'import en production, mettre à jour la variable d'environnement
 
 ## Étapes
 ### 1. Préparation et vérifications
+#### Dans tous les cas
 - [ ] Se rendre sur le drive afin d'exporter le google sheet en CSV
 - [ ] Le fichier doit être avec des séparateurs `,`
 - [ ] Le fichier ne doit pas contenir de sauts de ligne
 - [ ] Lors de l'import, il y a parfois des colonnes trop longues par rapport à la BDD, il faudra les modifier un à un lors de l'étape suivante
 
+#### Si il y a des images
+
+- [ ] Placer le fichier csv dans le dossier `/data/images`
+- [ ] Créer un dossier import_[code_territoire] avec tous les fichiers du drive dedans
+- [ ] Exécuter la commande `./scripts/upload-s3.sh slugify-signalement [code_territoire]`
+- [ ] Exécuter la commande `make console app="slugify-doc-signalement 67 0"`
+
+
+
 ### 2. Envoi
-- [ ] Créer un répertoire `data/signalement/` et déposer le fichier `signalement_[code_territoire].csv` à l'intérieur de ce dossier
+- [ ] Créer un répertoire `data/signalement/` 
+
+#### Si il y a des images
+Dans le dossier `/tmp`
+- [ ] Récupérer le fichier `signalement_slugged_[code_territoire].csv`
+- [ ] Le copier dans `/data/signalement`
+- [ ] Le renommer `signalement_[code_territoire].csv`
+- [ ] Exécuter la commande `./scripts/upload-s3.sh image [code_territoire]`
+
+#### Sinon
+- [ ] Déposer le fichier `signalement_[code_territoire].csv` à l'intérieur de ce dossier
+
+#### Dans tous les cas
 - [ ] Exécuter la commande ` ./scripts/upload-s3.sh signalement [code_territoire]` qui va permettre de pousser le fichier sur le bucket.
 - [ ] Vérifier que le fichier a bien été poussé `aws s3 ls [BUCKET_URL]/csv/`
 
@@ -51,7 +73,7 @@ Pour la pré-production et production
 $ scalingo -a [nom-application] run php bin/console app:import-signalement [code_territoire]
 ```
 
-## Reprise des images
+## Reprise des images dans fichier séparé
 
 ### Historique
 L'Isère est le premier territoire à fournir des images pour ses signalements historiques. Le territoire a fourni un lien drive afin de télécharger les documents (~10GB) et le fichier de mapping est sur le drive Histologe.
