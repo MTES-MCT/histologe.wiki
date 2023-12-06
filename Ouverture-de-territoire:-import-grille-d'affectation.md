@@ -101,7 +101,7 @@ $ scalingo -a histologe-staging run php bin/console app:import-grid-affectation 
                       
 ```
 
-> [WARNING]
+> [!WARNING]
 > Merci de saisir les identifiants des nouveaux partenaires ARS du territoire
 
 
@@ -140,3 +140,37 @@ Le support reçoit également un mail de confirmation
 ```
 
 ## Téléversement d'une nouvelle grille sur un territoire ouvert
+
+### Envoi de la nouvelle grille sur bucket S3
+Afin de ne pas écraser la grille d'ouverture, ajouter un suffxe d'index afin de versionner les grilles
+- grid-affectation-30 **(Grille d'ouverture)**
+- grid-affectation-30-1 **(Grille d'ajout de compte en version 1)**
+
+*Pour pousser la nouvelle grille d'affectation en version 1 :*
+```bash
+./scripts/upload-s3.sh grid 23-1
+````
+### Exécution de la commande d'import
+
+> [!IMPORTANT]  
+> L'option --file-version permet d'aller chercher la grille versionniée
+
+```
+# scalingo -a [nom_application] run php bin/console app:import-grid-affectation [code_territoire_2_chiffres] --file-version [Numéro de version du fichier]
+$ scalingo -a histologe-staging run php bin/console app:import-grid-affectation 07 --file-version 1
+```
+
+```bash
+                                                                                                                        
+ [OK] 257 partner(s) created, 258 user(s) created                                                                       
+                                                                                                                        
+
+                                                                                                                        
+ [OK] Creuse has been updated                                                                                           
+                                                                                                                        
+
+                                                                                                                        
+ [WARNING] [Esabora] Merci de saisir les identifiants des nouveaux partenaires ARS en cliquant sur le lien              
+           http://localhost:8080/bo/partenaires/?territory=24&type=ARS                                                  
+                                                                               
+```
