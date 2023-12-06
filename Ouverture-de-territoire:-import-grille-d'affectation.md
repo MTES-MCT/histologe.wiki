@@ -94,9 +94,17 @@ $ scalingo -a histologe-staging run php bin/console app:import-grid-affectation 
 
  [OK] 31 partner(s) created, 52 user(s) created, 0 user(s) updated                                 
                                                                                 
- [OK] Ardèche has been activated                                                
-                                                                                
+ [OK] Ardèche has been activated 
+                       
+ [WARNING] [Esabora] Merci de saisir les identifiants des nouveaux partenaires ARS en cliquant sur le lien              
+           http://localhost:8080/bo/partenaires/?territory=24&type=ARS                                                  
+                      
 ```
+
+> [WARNING]
+> Merci de saisir les identifiants des nouveaux partenaires ARS du territoire
+
+
 NB : En staging il y a des erreurs de type, car les mails ne peuvent pas être envoyés, c'est normal :
 ```bash
 {"message":"Request: \"POST https://api.sendinblue.com/v3/smtp/email\"","context":{},"level":200,"level_name":"INFO","channel":"http_client","datetime":"2023-05-11T08:51:19.209388+00:00","extra":{}}
@@ -130,3 +138,5 @@ Le support reçoit également un mail de confirmation
 ```
 ### :world_map: Le territoire des Yvelines ( :european_castle: ) est ouvert ! :muscle:
 ```
+
+## Téléversement d'une nouvelle grille sur un territoire ouvert
