@@ -142,9 +142,9 @@ Le support reçoit également un mail de confirmation
 ## Téléversement d'une nouvelle grille sur un territoire ouvert
 
 ### Envoi de la nouvelle grille sur bucket S3
-Afin de ne pas écraser la grille d'ouverture, ajouter un suffxe d'index afin de versionner les grilles
-- grid-affectation-30 **(Grille d'ouverture)**
-- grid-affectation-30-1 **(Grille d'ajout de compte en version 1)**
+Afin de ne pas écraser la grille d'ouverture, ajouter un suffixe d'index afin de versionner les grilles
+- grid-affectation-30 *(Grille d'ouverture)*
+- grid-affectation-30-1 *(Grille d'ajout de compte en version 1)*
 
 *Pour pousser la nouvelle grille d'affectation en version 1 :*
 ```bash
