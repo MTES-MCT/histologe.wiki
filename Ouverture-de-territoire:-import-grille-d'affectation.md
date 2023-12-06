@@ -153,7 +153,7 @@ Afin de ne pas écraser la grille d'ouverture, ajouter un suffxe d'index afin de
 ### Exécution de la commande d'import
 
 > [!IMPORTANT]  
-> L'option --file-version permet d'aller chercher la grille versionniée
+> L'option --file-version permet d'aller chercher la grille versionnée
 
 ```
 # scalingo -a [nom_application] run php bin/console app:import-grid-affectation [code_territoire_2_chiffres] --file-version [Numéro de version du fichier]
