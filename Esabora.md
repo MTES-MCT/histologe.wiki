@@ -10,7 +10,7 @@ Pour éviter le double emploi des solutions, un interfaçage avec Histologe a é
 📁 La [documentation sur l'utilisation des webservices Esabora](https://drive.google.com/drive/u/0/folders/1Z9RHBsxQneIgaSSe9MW85PGYG_X_QSnG) est consultable sur le drive.
 
 ### Partenaires concernés
-Esabora est utilisé par 3 partenaires : 
+Esabora est utilisé par : 
 * Le SCHS de Pau (64)
 * Le SCHS de Grasse (06)
 * Le SCHS de Lille (59) - en test
