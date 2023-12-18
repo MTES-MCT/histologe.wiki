@@ -14,6 +14,7 @@ Esabora est utilisé par 3 partenaires :
 * Le SCHS de Pau (64)
 * Le SCHS de Grasse (06)
 * Le SCHS de Lille (59) - en test
+* Le SCHS de Châlons en Champagne (51)
 * Le SCHS de Montpellier (34)
 * Le SCHS de Saint Nazaire (44)
 * Le SCHS de Lyon (69)
