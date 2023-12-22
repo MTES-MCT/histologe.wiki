@@ -1,9 +1,9 @@
 ## 💾 Synchronisation base de données (Review app)
 
 Voici les étapes à effectuer afin de que le script de synchronisation puisse s'exécuter
-### Générer un token API
+### 🔑 Générer un token API
 
-Générer un token d'api sur la page https://dashboard.scalingo.com/account/tokens 
+Générer un token d'api sur la page https://dashboard.scalingo.com/account/tokens conserver le afin de l'affecter à la valeur de la variable d'environnement `DUPLICATE_API_TOKEN`
 
 ### ➕ Ajouter les variables d’environnements à votre review-app
 
