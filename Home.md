@@ -52,7 +52,7 @@
 * [Déploiement de l'application](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-l'application)
 * [Hébergement](/MTES-MCT/histologe/wiki/H%C3%A9bergement)
 * [Plateforme de démo](/MTES-MCT/histologe/wiki/Plateforme-de-d%C3%A9mo)
-* [Synchronisation base de donnée](/MTES-MCT/histologe/wiki/Synchronisation-base-de-données)
+* [Synchronisation base de données](/MTES-MCT/histologe/wiki/Synchronisation-base-de-données)
 
 ### 🗃️ Archive
 * [Formulaire 2022](/MTES-MCT/histologe/wiki/Formulaire-2022)
