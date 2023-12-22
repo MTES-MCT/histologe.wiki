@@ -1,7 +1,6 @@
 ## 💾 Synchronisation base de données (Review app)
 
-Afin de synchroniser une base de donnée Histologe à une review app
-Voici les étapes à effectuer afin de que le script puisse s'exécuter
+Voici les étapes à effectuer afin de que le script de synchronisation puisse s'exécuter
 
 ### ➕ Ajouter les variables d’environnements à votre review-app
 
