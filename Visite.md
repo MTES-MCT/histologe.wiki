@@ -10,6 +10,9 @@ Principes :
 - Si un partenaire a un visite en cours (non terminée), il ne peut pas en créer une autre. La visite doit être confirmée ou annulée.
 - La visite passe par plusieurs étapes : saisie de la date, envoi de rappels, conclusion de la visite
 
+Ressources : 
+- [Contenu des emails](https://github.com/MTES-MCT/histologe/issues/688#issuecomment-1465884851)
+
 ![UX - fiche signalement - Parcours visite (1)](https://user-images.githubusercontent.com/97226289/224671596-9a3a984e-4b04-4263-9604-a8ffe15c7315.jpg)
 
 
