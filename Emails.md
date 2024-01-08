@@ -1,5 +1,5 @@
 ## Principes
-Les emails générés par la plateforme sont envoyés via [Sendinblue](https://my.sendinblue.com/).   
+Les emails générés par la plateforme sont envoyés via [Brevo](https://app.brevo.com/).   
 Différentes actions sur la plateforme (FO & BO) déclenchent l'envoi d'email automatiques.
 
 ## Emails d'administration
