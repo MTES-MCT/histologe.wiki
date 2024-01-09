@@ -61,9 +61,13 @@ $ git push origin main
 
 Le projet est automatiquement déployé lorsque **l'intégration continue est validée**.
 
+![image](https://github.com/MTES-MCT/histologe/assets/5757116/e3b66b9f-ba9f-478a-8a3b-e1002f8953d1)
+
 Le suivi du déploiement se fait sur la plateforme scalingo
 
 Cliquer sur _histologe_ puis l'onglet _Déploiement_
+
+![image](https://github.com/MTES-MCT/histologe/assets/5757116/cbcd74a2-5f42-4e15-8ba6-f4ee7951359e)
 
 ### 📚 Publication de la release note
 
@@ -100,9 +104,9 @@ Exemple: Template actuel
 
 **Full Changelog**: https://github.com/MTES-MCT/histologe/compare/1.7.2...1.7.3
 ```
-🔧 6. Informer l'équipe en collant la release note sur le channel mattermost histologe---dev-et-ux
+🔧 6. Informer l'équipe en collant la release note sur le channel mattermost [histologe---dev-et-ux](https://mattermost.incubateur.net/betagouv/pl/uthpjhq7zigd3c1arb1j1kzucc)
 
-🔧 7. Dans le backlog, créer un nouveau label avec le numéro de version, `v1.7.3`, l'attribuer aux tickets effectués et les fermer (ils passeront en `Done` automatiquement)
+🔧 7. Dans le backlog, créer un nouveau label avec le numéro de version, [`v1.7.3`](https://github.com/MTES-MCT/histologe/issues?q=is%3Aissue+is%3Aclosed+label%3Av1.7.3), l'attribuer aux tickets effectués et les fermer (ils passeront en `Done` automatiquement)
 
 ### :abacus: Commandes
 
