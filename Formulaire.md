@@ -31,7 +31,7 @@ Cela comprend également les signalements déposés par les agents.  Les chiffre
 - 1 français·e sur 4 considère que les démarches administratives sont compliquées. Le chiffre monte à 4 personnes sur 10 lorsqu'il s'agit de démarches liées au logement ([Baromètre 2022](https://www.modernisation.gouv.fr/publications/barometre-2022-de-la-complexite-administrative-et-de-la-confiance-en-ladministration) de la complexité administrative et de la confiance en l’administration)
 - 88% de la population préfère le langage simple ([Enquête Occurrence](https://www.avecdesmots.com/les-francais-comprennent-ils-les-textes-quils-lisent/) pour Avec des mots 2018)
 - 4 français·es sur 10 se retrouvent face à des textes qu'ils ne comprennent pas ou pas bien au quotidien (ibid.)
-- La moitié des agents publics (51%) jugent les publications officielles complexes à comprendre ([Enquête DTIP](https://www.modernisation.gouv.fr/files/2023-04/Simplifier%20les%20documents%20et%20le%20langage%20administratifs_1.pdf) 2020-2022 réalisée auprès de 700 agents)
+- La moitié des agents publics (51%) jugent les publications officielles complexes à comprendre ([Enquête DITP](https://www.modernisation.gouv.fr/files/2023-04/Simplifier%20les%20documents%20et%20le%20langage%20administratifs_1.pdf) 2020-2022 réalisée auprès de 700 agents)
 - Presque autant d'agents (49%) jugent que les publications qu'ils rédigent sont simples à comprendre : c'est un biais à prendre en compte (ibid.)
 
 ## Principes
