@@ -7,7 +7,7 @@ L'interfaçage permettra de :
 - Créer un dossier dans un SAS intermédiaire à partir d'un signalement déposé sur Histologe.
 - Interroger le statut des dossiers du SAS.
 - Mettre à jour le signalement sur Histologe en y ajoutant des suivis automatiques à partir des infos récupérées sur le SAS.
-- Demander la liste des dossiers associées à un dossier.
+- Demander la liste des visites associées à un dossier.
 - Demander la liste des arrêtés associées à un dossier.
 
 ```mermaid
