@@ -51,7 +51,7 @@ Environnement exploité par les équipes dans le cadre de l'interconnexion.
 > - **ARS supervision** sans activer la partie Esabora.
 > - **ARS instruction SISH** pour envoi des dossiers au SAS
 
-Pour envoyer un dossier à SI-SH depuis Histologe **il est nécessaire d’effectuer d'affecter le partenaire ARS au dossier.**
+Pour envoyer un dossier à SI-SH depuis Histologe **il est nécessaire d'affecter le partenaire ARS au dossier.**
 Le dossier va contenir trois groupes d'informations:
 -   Les informations sur l’adresse *(SISH_ADRESSE)*
 -   Les informations générales sur le signalement ainsi que les pièces jointes éventuelles *(SISH_DOSSIER)*
