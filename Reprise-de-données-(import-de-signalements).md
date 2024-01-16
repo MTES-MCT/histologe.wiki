@@ -73,6 +73,16 @@ Pour la pré-production et production
 $ scalingo -a [nom-application] run php bin/console app:import-signalement [code_territoire]
 ```
 
+### 4 Si il y a des images générations des miniatures et resize
+```bash
+make console app="create-signalement-photo-variants [code_territoire]"
+```
+
+Pour la pré-production et production
+```bash
+$ scalingo -a [nom-application] run php bin/console app:create-signalement-photo-variants [code_territoire]
+```
+
 ## Reprise des images dans fichier séparé
 
 ### Historique
