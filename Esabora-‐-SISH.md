@@ -153,10 +153,10 @@ Voici un tableau de correspondance de statut entre les deux systèmes.
 
 | Déclencheur | Statut SISH | Statut Histologe | Message de suivi généré sur Histologe                                     |
 |-------------|-------------|------------------|-----------------------------------------------------------------------|
-| Depuis l'application HISTOLOGE, un signalement (dossier) est affecté à un partenaire ARS depuis Histologe | A traiter | wait | ...remis en attente via Esabora |
-| Depuis l'application SISH, un agent ARS accepte un dossier | Importé - en cours | accepted | ...accepté via Esabora |
-| Depuis l'application SISH, un agent ARS clôture un dossier | Importé - terminé | closed | ...cloturé via Esabora |
-| Depuis l'application SISH, un agent ARS refuse un dossier en sélectionnant un motif | Rejeté | refused | ...refusé via Esabora pour le motif suivant : ... |
+| Depuis l'application HISTOLOGE, un signalement (dossier) est affecté à un partenaire ARS depuis Histologe | A traiter | wait | ...remis en attente via SI-SH |
+| Depuis l'application SISH, un agent ARS accepte un dossier | Importé - en cours | accepted | ...accepté via SI-SH |
+| Depuis l'application SISH, un agent ARS clôture un dossier | Importé - terminé | closed | ...cloturé via SI-SH |
+| Depuis l'application SISH, un agent ARS refuse un dossier en sélectionnant un motif | Rejeté | refused | ...refusé via SI-SH pour le motif suivant : ... |
 
 > [!IMPORTANT] 
 > La mise à jour des statuts doit donc être effectuée non pas sur Histologe mais sur Esabora.
@@ -164,7 +164,7 @@ Voici un tableau de correspondance de statut entre les deux systèmes.
 
 
 Liste des informations envoyés par `SISH_ETAT_DOSSIER_SAS`
-|  |
+| Données  |
 |-----------------------------|
 | Référence Histologe |
 | Etat du dossier dans le SAS (A traiter / Importé / Rejeté) |
