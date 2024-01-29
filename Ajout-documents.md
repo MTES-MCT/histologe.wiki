@@ -65,11 +65,14 @@ Plusieurs documents peuvent être rattachés à un signalement. Les documents pe
 ![Filtres listing signalement - Gestion de doc - FO (1)](https://github.com/MTES-MCT/histologe/assets/97226289/536db458-507c-4b95-be95-fbf4fcc2c327)
 
 ### Types de document
-Situation du foyer : 
-- Bail
-- DPE
-- Etat des lieux
-- Diagnostic plomb amiante
+- Situation du foyer : 
+    - Bail
+    - DPE
+    - Etat des lieux
+    - Diagnostic plomb amiante
+- Bailleur :
+    - Devis pour travaux
+    - Réponse bailleur
 - Autre
 
 ### Types de photos
@@ -82,13 +85,13 @@ Exemple : si l'usager ajoute un document via le champ "Ajouter le bail" : le typ
 Exemple : si l'usager ajoute une photo avec un désordre : la photo sera rattachée à ce désordre
 
 ### Ajouter un document depuis la page de suivi
-*NB: à revoir avec l'évolution de la page de suivi*
-
 #### Flow
 1. Le user accède à la page de suivi
 2. Le user saisi un commentaire
-3. Le user clique pour ajouter un document ou une photo
-4. Le user valide son suivi
+3. Le user clique sur le bouton d'ajout de document
+4. Le user qualifie ses doc dans la modale
+5. Le user enregistre la modale
+6. Le user envoie son message
 
 #### Conséquences
 - Retour à la page de suivi avec success message
