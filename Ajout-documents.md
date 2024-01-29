@@ -3,7 +3,8 @@
 - [Principes](/MTES-MCT/histologe/wiki/Ajout-documents#Principes)
 - [Ajout de documents par l'usager (FO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-lusager-fo)
     - [Depuis le formulaire](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-le-formulaire)
-    - [Depuis la page de suivi](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-la-page-de-suivi)
+    - [Depuis la page de suivi actuelle](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-depuis-la-page-de-suivi-actuelle)
+    - [Depuis la nouvelle page de suivi](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-un-document-ou-une-photo-depuis-la-nouvelle-page-de-suivi)
 - [Ajout de document par les partenaires (BO)](/MTES-MCT/histologe/wiki/Ajout-documents#ajout-de-documents-par-les-agents-bo)
     - [Ajouter des documents partenaires](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-partenaires)
     - [Ajouter des documents sur la situation usager](/MTES-MCT/histologe/wiki/Ajout-documents#ajouter-des-documents-sur-la-situation-usager)
@@ -84,20 +85,41 @@ Lorsque l'usager ajoute un document depuis le formulaire, son type est défini p
 Exemple : si l'usager ajoute un document via le champ "Ajouter le bail" : le type du document sera "Bail".     
 Exemple : si l'usager ajoute une photo avec un désordre : la photo sera rattachée à ce désordre
 
-### Ajouter un document depuis la page de suivi
+### Ajouter un document depuis la page de suivi actuelle
 #### Flow
 1. Le user accède à la page de suivi
-2. Le user saisi un commentaire
+2. Le user saisi un message
+3. Le user clique sur ajout document ou photo
+4. Le user sélectionne le fichier sur son appareil
+5. Le user envoie son message
+
+#### Conséquences
+- Retour à la page de suivi avec success message `Votre message a bien été envoyé.`
+- Les documents et photos sont enregistrées avec le type "Autre" et visibles dans la partie déclaration usager du BO
+- Un nouveau suivi est créé
+
+### Ajouter un document ou une photo depuis la nouvelle page de suivi
+#### Flow document
+1. Le user accède à la page de suivi
+2. Le user saisi un message
 3. Le user clique sur le bouton d'ajout de document
 4. Le user qualifie ses doc dans la modale
 5. Le user enregistre la modale
 6. Le user envoie son message
 
-#### Conséquences
-- Retour à la page de suivi avec success message
-- Les documents et photos sont enregistrées avec le type "Autre" et visible dans la partie déclaration usager du BO
-- Un nouveau suivi est créé 
+#### Flow photo
+1. Le user accède à la page de suivi
+2. Le user saisi un message
+3. Le user clique sur le bouton d'ajout de photo
+4. Le user sélectionne ses photos
+5. Le user enregistre la modale
+6. Le user envoie son message
 
+#### Conséquences
+- Retour à la page de suivi avec success message `Votre message a bien été envoyé.`
+- Les photos sont enregistrées avec le type "Autre" et visibles dans la partie déclaration usager du BO
+- Les documents sont enregistrés avec le type sélectionné et visibles dans la partie déclaration usager du BO
+- Un nouveau suivi est créé 
 -------
 
 ## Ajout de documents par les agents (BO)
