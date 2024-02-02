@@ -159,3 +159,6 @@ Dans ce cas :
 -   On indique que certains problèmes sont hors PDLHI donc peut-être pas pris en charge
 -   On ajoute un lien vers stop-punaises quand punaises sélectionnées
 -   Si ces problèmes sont sélectionnés avec d'autres problèmes : on leur indique qu'un ou plusieurs des problèmes sélectionnés relèvent peut-être de leur responsabilité et son hors PDLHI
+
+
+## Les champs obligatoires ou pas en fonction des profils
