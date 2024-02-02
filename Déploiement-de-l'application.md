@@ -124,6 +124,7 @@ L'activation du mode maintenance peut être nécessaire dans deux contextes :
   * https://scalingostatus.com/
   * https://public-cloud.status-ovhcloud.com/
   * https://www.githubstatus.com/
+  * https://status.brevo.com/ 
 
 * Peut également être activé pour préparer une mise à jour majeure de la plateforme. En mettant le site en mode maintenance, nous assurons la sécurité des opérations en limitant l'accès pendant la durée de l'intervention, minimisant ainsi tout impact sur l'expérience utilisateur.
 ![image](https://github.com/MTES-MCT/histologe/assets/5757116/2a9e1af1-c79e-4d49-8fd9-e6d21ca01a8b)
