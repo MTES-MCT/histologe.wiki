@@ -119,7 +119,7 @@ scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 ## Opération de maintenance
 
 L'activation du mode maintenance peut être nécessaire dans deux contextes : 
-* Lors de problèmes indépendants de notre volonté tels que des dysfonctionnements au niveau de nos fournisseurs tiers au niveau de l'infrastructure qui ont un impact majeur sur l'expérience utilisateur.
+* Lors de problèmes indépendants de notre volonté tels que des dysfonctionnements au niveau de l'infrastructure, gérés par des fournisseurs tiers, qui ont un impact majeur sur l'expérience utilisateur.
 
   * https://scalingostatus.com/
   * https://public-cloud.status-ovhcloud.com/
