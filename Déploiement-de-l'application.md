@@ -121,9 +121,9 @@ scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 L'activation du mode maintenance peut être nécessaire dans deux contextes : 
 * Lors de problèmes indépendants de notre volonté tels que des dysfonctionnements au niveau de nos fournisseurs tiers au niveau de l'infrastructure qui ont un impact majeur sur l'expérience utilisateur.
 
-* https://scalingostatus.com/
-* https://public-cloud.status-ovhcloud.com/
-* https://www.githubstatus.com/
+  * https://scalingostatus.com/
+  * https://public-cloud.status-ovhcloud.com/
+  * https://www.githubstatus.com/
 
 * Peut également être activé pour préparer une mise à jour majeure du système. En mettant le site en mode maintenance, nous assurons la sécurité des opérations en limitant l'accès pendant la durée de l'intervention, minimisant ainsi tout impact sur l'expérience utilisateur.
 ![image](https://github.com/MTES-MCT/histologe/assets/5757116/2a9e1af1-c79e-4d49-8fd9-e6d21ca01a8b)
