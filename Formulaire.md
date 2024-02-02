@@ -162,3 +162,4 @@ Dans ce cas :
 
 
 ## Les champs obligatoires ou pas en fonction des profils
+https://docs.google.com/spreadsheets/d/1hvhNHY5ZS-MtgbEBo8WCUrj4aKExJqMxGANP3Z1zDEg/edit?usp=sharing
