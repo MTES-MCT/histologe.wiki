@@ -115,3 +115,22 @@ Vérifier avec l'équipe technique s'il y a des commandes à jouer.
 ```
 scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 ```
+
+## Opération de maintenance
+
+L'activation du mode maintenance peut être nécessaire dans deux contextes : 
+* Lors de problèmes indépendants de notre volonté tels que des dysfonctionnements au niveau de nos fournisseurs tiers au niveau de l'infrastructure qui ont un impact majeur sur l'expérience utilisateur.
+
+* Peut également être activé pour préparer une mise à jour majeure du système. En mettant le site en mode maintenance, nous assurons la sécurité des opérations en limitant l'accès pendant la durée de l'intervention, minimisant ainsi tout impact sur l'expérience utilisateur.
+![image](https://github.com/MTES-MCT/histologe/assets/5757116/2a9e1af1-c79e-4d49-8fd9-e6d21ca01a8b)
+
+Pour les mises à jour majeure, il est nécessaire d'informer avant d'activer le mode maintenance en activant la bannière de maintenance avec un message approprié
+
+Voici les variables d’environnements permettant de gérer ces opérations
+
+| Variable                      | Description                                                                                                        |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `MAINTENANCE_BANNER_ENABLE`   | Activation de la bannière de maintenance. Mettez à `1` pour activer et à `0` pour désactiver.                    |
+| `MAINTENANCE_BANNER_MESSAGE`  | Message affiché dans la bannière de maintenance. Indiquez le message prévu lors de l'opération de maintenance.     |
+| `MAINTENANCE_ENABLE`          | Activation de la maintenance. Mettez à `1` pour activer et à `0` pour désactiver. (Accès limité à la plateforme, seul les super admin pourront déposer un formulaire et se connecter au BO)                                 |
+
