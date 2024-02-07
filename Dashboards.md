@@ -92,6 +92,10 @@ Sous titre : Bienvenue sur votre tableau de bord !
 - **Mes affectations**
     - Accès : Listing des signalements filtrés sur ceux affectés au partenaire en cours
     - Compteur : Aucun
+- **Suggestions de clôtures** : 
+    - Accès : listing des signalements filtré sur les signalements qui n'ont aucun commentaire usager suite à 3 relances automatiques + usagers ayant indiqué vouloir abandonner la procédure à la 3e relance automatique
+    - Compteur : mis à jour si reçoit un nouveau suivi usager ou si le signalement est clôturé
+    - Couleur compteur : bleu info
 
 ### Tableaux d'info
 
@@ -175,6 +179,10 @@ Par défaut, le filtre est sur "territoire" qui affiche les infos pour tous les 
 - **Clôtures partenaires** : 
     - Accès : listing des signalements filtré sur les signalements ayant été fermé par au moins 1 partenaire
     - Compteur : mis à jour à la visite de la page signalement
+    - Couleur compteur : bleu info
+- **Suggestions de clôtures** : 
+    - Accès : listing des signalements filtré sur les signalements qui n'ont aucun commentaire usager suite à 3 relances automatiques + usagers ayant indiqué vouloir abandonner la procédure à la 3e relance automatique
+    - Compteur : mis à jour si reçoit un nouveau suivi usager ou si le signalement est clôturé
     - Couleur compteur : bleu info
 
 ### Tableaux d'info
