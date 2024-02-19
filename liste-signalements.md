@@ -56,7 +56,7 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 | Etiquettes | la liste des étiquettes disponibles pour les signalements -> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique + sélection multiple | Tous
 | Date de dépôt | Date de dépôt du signalement | Date picker, possible de sélectionner une plage de dates | Tous
 | Procédure estimée | permet de filtrer sur la préqualification de procédure calculée depuis la criticité | Non décence/RSD / Non décence énergétique / Manquement à la salubrité / Insalubrité / Danger occupant | Tous
-| Partenaires affectés | la liste des partenaires actifs du territoire -> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique + sélection multiple | Tous
+| Partenaires affectés | la liste des partenaires actifs du territoire -> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique + sélection multiple. Ajouter une option "aucun" au début pour afficher les signalements sans affectation | Tous
 | Statut de la visite | Filtre en fonction du statut de la visite | Non planifiée / Planifiée / Conclusion à renseigner / Terminée | Tous
 | Type de dernier suivi | Filtre sur le type du dernier suivi | Partenaire / Usager / Automatique | Tous
 | Date du dernier suivi | Date du dernier suivi | Date picker, possible de sélectionner une plage de dates | Tous
