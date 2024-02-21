@@ -49,7 +49,7 @@ touch push.sh
 chmod +x push.sh
 ```
 
-2.Coller le script avec la liste des uuid des dossiers
+2. Coller le script avec la liste des uuid des dossiers
 
 ```
 #!/bin/bash
@@ -61,7 +61,7 @@ uuid_list=("aea5ac61"
 
 for uuid in "${uuid_list[@]}"
 do
-    scalingo -a [nom-application] run php bin/console app:push-esabora-dossier sish --uuid="$uuid"
+    scalingo -a [nom-application] run php bin/console app:push-esabora-dossier schs --uuid="$uuid"
 done
 ```
 
