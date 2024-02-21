@@ -31,25 +31,31 @@ Esabora est utilisé par :
 Champ | Type | Description
 :--- | --- | :---
 Référence_Histologe | string | Référence du dossier (identifiant unique). Clé de vérification. Obligatoire
-Usager_Nom | string | Nom de l'usager qui a déposé le signalement
-Usager_Prénom | string | Prénom de l'usager qui a déposé le signalement
+Usager_Nom | string | Nom de l'usager qui a déposé le signalement. Taille maximum : 50 caractères
+Usager_Prénom | string | Prénom de l'usager qui a déposé le signalement. Taille maximum : 25 caractères
+Usager_Numéro | string | Champ "N° de rue" de l’adresse de l’usager Doit contenir le N° et l'éventuel Bis, Ter… Exemple : "108BIS" Taille maximum : 10 caractères
 Usager_Mail | string | Adresse email de l'usager qui a déposé le signalement
 Usager_Téléphone | string | Adresse email de l'usager qui a déposé le signalement
+Usager_Nom_Rue | string | Champ "Nom de rue" de l’adresse de l’usager Taille maximum : 60 caractères
+Usager_Adresse2 | string | Champ "Complément d’adresse" de l’adresse de l’usager Taille maximum : 60 caractères
+Usager_CodePostal | string | Code postal du logement. 5 caractères max
+Usager_Ville | string | Ville du signalement. 60 caractères max
+Usager_Téléphone | string | Téléphone de l'usager qui a fait la demande Taille maximum : 20 caractères
 Adresse_Numéro | string | Numéro de rue du logement. Contient un nombre et éventuellement bis, ter, etc. 10 caractères max
 Adresse_Nom_Rue | string | Nom de la rue. 60 caractères max
-Adresse_Code_Postal | string | Code postal du logement. 5 caractères max
-Adresse_Ville | string | Ville du signalement. 30 caractères max
+Adresse_Code_Postal | string | Champ "Code postal" du signalement Taille maximum : 5 caractères
+Adresse_Ville | string | Champ "Ville" du signalement Taille maximum : 60 caractères
 Adresse_Etage | string | 3 caractères max
 Adresse_Porte | string | 3 caractères max
 Adresse_Latitude | string | 12 chiffres avant la virgule, 15 chiffres après max
 Adresse_Longitude | string | 12 chiffres avant la virgule, 15 chiffres après max
 Dossier_Ouverture | string | Date de dépôt du signalement. Format ``JJ/MM/AAAA``
-Dossier_Commentaire | string | Commentaire de suivi sur le signalement
+Dossier_Commentaire | string | Commentaire de suivi sur le signalement Taille maximum : 4000 caractères
 PJ_Documents | array | Tableau de la ou des pièces jointes
 documentName | string | nom du document
 documentSize | numeric | poids du document
 documentContent | Base64Encoded | Contenu du document encodé en base 64
-PJ_Observations | string | Champ commentaire associées aux pièces jointes
+PJ_Observations | string | Champ commentaire associées aux pièces jointes Taille maximum : 4000 caractères
 
 ## Interrogation sur le statut d'un dossier dans le sas Esabora
 1. Deux fois par jour : interrogation de l'API Esabora (transmission de la référence du signalement Histologe)
