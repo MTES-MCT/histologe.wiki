@@ -36,7 +36,7 @@ Après avoir identifié le ou les signalements, envoyer le ou les dossiers vers 
 
 ***
 
-### Des dossiers sont marqués comme synchronisés alors qu'ils ne sont pas visibleS sur esabora
+### Des dossiers sont marqués comme synchronisés alors qu'ils ne sont pas visibles sur esabora
 
 ![image](https://github.com/MTES-MCT/histologe/assets/5757116/879d9bb8-23d6-458e-88a8-725f5a0e8e4e)
 
