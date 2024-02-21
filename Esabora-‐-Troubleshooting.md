@@ -69,3 +69,12 @@ done
 ```
 sh push.sh
 ```
+
+***
+
+### Un dossier n'est pas envoyé suite à une contrainte non respecté
+![image](https://github.com/MTES-MCT/histologe/assets/5757116/19188bce-a988-40f4-b485-7d844aff8fff)
+
+
+1. Demander au partenaire d'éditer le signalement
+2. Créer un ticket en vous appuyant de la spécification SISH ou SCHS (exemple: https://github.com/MTES-MCT/histologe/pull/2276)
