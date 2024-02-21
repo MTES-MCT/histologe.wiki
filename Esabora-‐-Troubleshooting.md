@@ -72,7 +72,7 @@ sh push.sh
 
 ***
 
-### Un dossier n'est pas envoyé suite à une contrainte non respecté
+### Un dossier n'est pas envoyé suite à une contrainte non respectée
 ![image](https://github.com/MTES-MCT/histologe/assets/5757116/19188bce-a988-40f4-b485-7d844aff8fff)
 
 
