@@ -41,6 +41,7 @@
 * [Reprise de données (import signalements)](/MTES-MCT/histologe/wiki/Reprise-de-données-(import-de-signalements))
 * [Interfaçage Esabora SCHS](/MTES-MCT/histologe/wiki/Esabora)
 * [Interfaçage Esabora SISH](/MTES-MCT/histologe/wiki/Esabora-‐-SISH)
+* [Troubleshooting Esabora](/MTES-MCT/histologe/wiki/Esabora-%E2%80%90-Troubleshooting)
 * [Cartographie](/MTES-MCT/histologe/wiki/Cartographie)
 * [DPE](/MTES-MCT/histologe/wiki/DPE)
 * [ORTHI](/MTES-MCT/histologe/wiki/ORTHI)
