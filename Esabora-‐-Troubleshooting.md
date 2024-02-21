@@ -18,11 +18,9 @@ scalingo -a [nom-application] run php bin/console app:push-esabora-dossier sish 
 
 ***
 
-### Un ou des dossiers sont marqués comme synchronisé alors qu'ils ne sont pas visible sur esabora
+### Un dossier est marqué comme synchronisé alors qu'ils n'est pas visible sur esabora
 
 Message d'erreur typique : _Le dossier n'a pas été trouvé_
-
-![image](https://github.com/MTES-MCT/histologe/assets/5757116/879d9bb8-23d6-458e-88a8-725f5a0e8e4e)
 
 Après avoir identifié le ou les signalements, envoyer le ou les dossiers vers esabora
 
@@ -36,7 +34,15 @@ Après avoir identifié le ou les signalements, envoyer le ou les dossiers vers 
     scalingo -a [nom-application] run php bin/console app:push-esabora-dossier sish --uuid=aea5ac61
 ```
 
-Pour envoyer plusieurs dossiers **SISH**, 
+***
+
+### Des dossiers sont marqués comme synchronisés alors qu'ils ne sont pas visibleS sur esabora
+
+![image](https://github.com/MTES-MCT/histologe/assets/5757116/879d9bb8-23d6-458e-88a8-725f5a0e8e4e)
+
+
+Pour envoyer plusieurs dossiers **SISH** ou **SCHS**
+
 1. Créer un script bash avec les droits d’exécution 
 ```
 touch push.sh
