@@ -76,7 +76,7 @@ Conséquences :
 - Les info sont affichées sur la page signalement
 - Le bouton d'ajout de visite est affiché
 - Un suivi automatique "conclusion" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
-- Le rapport de visite est enregistré avec le type "rapport de visite"
+- Le rapport de visite est enregistré avec le type "rapport de visite" et apparaît également dans les documents partenaires
 
 ## Modifier une date de visite
 Prérequis : 
@@ -154,7 +154,7 @@ Conséquences :
 - Si visite effectuée : 
     - Retour à la page signalement avec un success message "Les informations de la visite ont bien été renseignées.".
     - Les info sont affichées sur la page signalement (commentaire du partenaire + tag analyse)
-    - Si un rapport a été ajouté en PJ : le bouton "voir le rapport" est affiché + le rapport de visite est enregistré avec le type "rapport de visite"
+    - Si un rapport a été ajouté en PJ : le bouton "voir le rapport" est affiché + le rapport de visite est enregistré avec le type "rapport de visite" et apparaît également dans les documents partenaires
     - Si pas de rapport ajouté, un bouton "Ajouter le rapport" est affiché
     - Le partenaire peut créer une nouvelle visite
     - Un suivi automatique "conclusion visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
@@ -186,7 +186,7 @@ Prérequis :
 #### Conséquences : 
 - Retour à la page signalement avec un success message "Le rapport de visite a bien été ajouté".
 - Le bouton "voir le rapport" est affiché sur la visite
-- Le document est catégorisé avec le type "Rapport de visite"
+- Le document est catégorisé avec le type "Rapport de visite" et apparaît également dans les documents partenaires
 - Un suivi automatique "rapport de visite" est créé et partagé à l'usager (visible page de suivi + envoi d'un email)
 
 ### User flow ajout de photos : 
