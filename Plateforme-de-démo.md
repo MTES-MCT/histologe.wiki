@@ -8,7 +8,7 @@ Elle possède donc toutes les dernières fonctionnalités déployés en producti
 https://histologe-demo.osc-fr1.scalingo.io/
 
 ### 👨‍💻 Comptes utilisateurs 👩‍💻
-*Actuellement des comptes démo existent pour les départements 06, 13, 40, 58.*
+*Actuellement des comptes démo existent pour les départements 03, 06, 13, 40, 58.*
 
 *Ils peuvent être crées à la demande*
  
