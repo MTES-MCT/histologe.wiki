@@ -79,6 +79,8 @@ S'il y a des erreurs, les remonter à l'équipe impact pour correction du csv. P
                                                                                 
 ```
 
+:warning: Tester la création d'un signalement en local
+
 ## Import de la grille d'affectation en preprod
 Depuis un terminal, exécuter la commande d'import en passant par la CLI Scalingo
 
@@ -113,6 +115,8 @@ NB : En staging il y a des erreurs de type, car les mails ne peuvent pas être e
 08:51:19 ERROR     [app] [TYPE_CRON] Unable to send an email: Key not found (code 401).
                                      
 ```
+
+:warning: Tester la création d'un signalement en pré-prod
 
 ## Si tout est OK, téléverser la grille en mettant à jour la variable d'environnement et exécuter la commande en production
 Quand tout est OK, refaire les mêmes manipulations en prod :
