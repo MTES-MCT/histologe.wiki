@@ -116,7 +116,7 @@ Vérifier avec l'équipe technique s'il y a des commandes à jouer.
 scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 ```
 
-## Opération de maintenance
+## 🔧 Opération de maintenance
 
 L'activation du mode maintenance peut être nécessaire dans deux contextes : 
 * Lors de problèmes indépendants de notre volonté tels que des dysfonctionnements au niveau de l'infrastructure, gérés par des fournisseurs tiers, qui ont un impact majeur sur l'expérience utilisateur.
@@ -139,7 +139,7 @@ Voici les variables d’environnements permettant de gérer ces opérations
 | `MAINTENANCE_BANNER_MESSAGE`  | Message affiché dans la bannière de maintenance. Indiquez le message prévu lors de l'opération de maintenance.     |
 | `MAINTENANCE_ENABLE`          | Activation de la maintenance. Mettez à `1` pour activer et à `0` pour désactiver. (Accès limité à la plateforme, seul les super admin pourront déposer un formulaire et se connecter au BO)                                 |
 
-## Architecture
+## 🕸️ Infrastructure
 L'infrastructure d'un environnement est déployée et gérée par Scalingo et s'articule comme suit :
 
 * Le [buildpack PHP](https://doc.scalingo.com/languages/php/start) orchestre un conteneur appelé `web` qui contient :
