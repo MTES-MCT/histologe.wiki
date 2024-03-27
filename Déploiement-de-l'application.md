@@ -139,3 +139,25 @@ Voici les variables d’environnements permettant de gérer ces opérations
 | `MAINTENANCE_BANNER_MESSAGE`  | Message affiché dans la bannière de maintenance. Indiquez le message prévu lors de l'opération de maintenance.     |
 | `MAINTENANCE_ENABLE`          | Activation de la maintenance. Mettez à `1` pour activer et à `0` pour désactiver. (Accès limité à la plateforme, seul les super admin pourront déposer un formulaire et se connecter au BO)                                 |
 
+## Contenu d'un environnement
+L'infrastructure d'un environnement est déployée et gérée par Scalingo et s'articule comme suit :
+
+* Le [buildpack PHP](https://doc.scalingo.com/languages/php/start) orchestre un conteneur appelé `web` qui contient :
+  * Le serveur PHP qui fait tourner l'application Symfony.
+  * Un Nginx placé devant le serveur PHP. On peut [modifier la configuration Nginx](https://doc.scalingo.com/languages/php/start#buildpack-custom-configuration).
+* Le serveur PHP communique avec la base de données [MySQL](https://www.mysql.com/).
+* Le serveur PHP communique avec la base de données [Redis](https://redis.io/), notamment pour le stockage des sessions utilisateurs et le cache
+* Le serveur PHP communique avec des services tiers :
+  * [API Adresse](https://adresse.data.gouv.fr/) : géocodage d'adresses.
+  * [Sentry](https://sentry.io/) : collecte et analyse des erreurs applicatives et les performances (apm)
+  * [Matomo](https://matomo.org/) : collecte et analyse de données de trafic utilisateur.
+  * [OVH Object Storage S3](https://www.ovhcloud.com/fr/public-cloud/object-storage) : stockage des fichiers
+  * [Esabora](https://esabora.com/): Gestion des dossiers partenaires
+  * [Koumoul Open data](https://opendata.koumoul.com/) : collecte les informations DPE
+  * [Openstreetmap](https://www.openstreetmap.org/): Cartographie
+  * [Brevo](https://landing.brevo.com/fr/): envoi de mail transactionnel
+ 
+
+Diagramme: 
+
+![image](https://github.com/MTES-MCT/histologe/assets/5757116/4feb23ba-1aa4-4d14-85f9-7862abc6456b)
