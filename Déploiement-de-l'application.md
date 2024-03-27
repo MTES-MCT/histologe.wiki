@@ -139,7 +139,7 @@ Voici les variables d’environnements permettant de gérer ces opérations
 | `MAINTENANCE_BANNER_MESSAGE`  | Message affiché dans la bannière de maintenance. Indiquez le message prévu lors de l'opération de maintenance.     |
 | `MAINTENANCE_ENABLE`          | Activation de la maintenance. Mettez à `1` pour activer et à `0` pour désactiver. (Accès limité à la plateforme, seul les super admin pourront déposer un formulaire et se connecter au BO)                                 |
 
-## Contenu d'un environnement
+## Architecture
 L'infrastructure d'un environnement est déployée et gérée par Scalingo et s'articule comme suit :
 
 * Le [buildpack PHP](https://doc.scalingo.com/languages/php/start) orchestre un conteneur appelé `web` qui contient :
