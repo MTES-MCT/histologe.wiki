@@ -58,6 +58,7 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 | Procédure estimée | permet de filtrer sur la préqualification de procédure calculée depuis la criticité | Non décence/RSD / Non décence énergétique / Manquement à la salubrité / Insalubrité / Danger occupant | Tous
 | Partenaires affectés | la liste des partenaires actifs du territoire -> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique + sélection multiple. Ajouter une option "aucun" au début pour afficher les signalements sans affectation | Tous
 | Statut de la visite | Filtre en fonction du statut de la visite | Non planifiée / Planifiée / Conclusion à renseigner / Terminée | Tous
+| Situation observée | permet de filtrer sur la procédure renseignée après la visite | Non décence/RSD / Non décence énergétique / Manquement à la salubrité / Insalubrité / Danger occupant | Tous
 | Type de dernier suivi | Filtre sur le type du dernier suivi | Partenaire / Usager / Automatique | Tous
 | Date du dernier suivi | Date du dernier suivi | Date picker, possible de sélectionner une plage de dates | Tous
 | Statut de l'affectation  | Filtre sur le statut des affectations partenaire | Accepté / En attente / Clôturé par au moins un partenaire / Clôturé par tous les partenaires / Refusé | Resp. territoire & SA
