@@ -32,7 +32,8 @@ Pour les responsables de territoire et les super admin, 1 étiquette cliquable s
 | Territoire | Liste des territoires n° dpt + nom | Croissant (numéro de dpt) | Super Admin
 | Recherche | champ recherche libre <br/> Placeholder : `Taper un nom, référence ou email` | recherche sur le nom de l'occupant ou du tiers déclarant / L'email de l'occupant ou du tiers / La référence du signalement | Tous
 | Statut | Filtre sur statut du signalement | Nouveau / En cours / Fermé / Refusé | Tous (Pour les agents et admin partenaire : on se base sur le statut des affectations)
-| Commune / EPCI | Recherche avec suggestion par nom de commune, nom d'EPCI ou CP <br/> Placeholder : `Nom ou code postal` <br/> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique | Tous
+| Commune ou code postal | Recherche avec suggestion par nom de commune, nom d'EPCI ou CP <br/> Placeholder : `Commune ou code postal` <br/> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique | Tous
+| EPCI | Recherche avec suggestion par nom d'EPCI <br/> Placeholder : `EPCI` <br/> Pour le SA, les options se mettent à jour lorsqu'on sélectionne un territoire | ordre alphabétique | Tous
 
 ### Filtres "plus d'options" 
 Plus de filtres sont disponibles en cliquant sur le bouton "plus d'options de recherche".    
