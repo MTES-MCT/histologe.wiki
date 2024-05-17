@@ -46,6 +46,8 @@ aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
 
 ### Effectuer la procédure en local dans un premier temps, puis en préprod en définissant le BUCKET de la preprod
 
+**Option :** Ne pas notifier certains types de partenaires : https://github.com/MTES-MCT/histologe/pull/1401
+
 1. Ouvrir un terminal depuis le projet Histologe
 
 2. Définir variable d'environnement du bucket
