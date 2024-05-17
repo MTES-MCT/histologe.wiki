@@ -64,7 +64,14 @@ $ ./scripts/upload-s3.sh grid 07
 
 ## Import de la grille d'affectation en local
 
+> [!NOTE]  
+> Options pour notifier aucun ou certains type de partenaires
+> `--ignore-notification-partners`
+> `--ignore-notification-all`
+
 **Option :** Ne pas notifier certains types de partenaires : https://github.com/MTES-MCT/histologe/pull/1401
+
+**Option :** Ne pas notifier tout types de partenaires : https://github.com/MTES-MCT/histologe/pull/2522
 
 ```bash
 $ make console app="import-grid-affectation 78"
