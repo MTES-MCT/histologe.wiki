@@ -106,9 +106,6 @@ $ scalingo -a histologe-staging run php bin/console app:import-grid-affectation 
                       
 ```
 
-> [!WARNING]
-> Merci de saisir les identifiants des nouveaux partenaires ARS du territoire
-
 
 NB : En staging il y a des erreurs de type, car les mails ne peuvent pas être envoyés, c'est normal :
 ```bash
@@ -130,6 +127,9 @@ $ ./scripts/upload-s3.sh grid 07
 $ scalingo -a histologe run php bin/console app:import-grid-affectation 07
 ```
 
+
+> [!WARNING]
+> Merci de saisir les identifiants des nouveaux partenaires ARS du territoire
 
 
 ## Ouverture du territoire confirmée
