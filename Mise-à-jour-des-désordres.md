@@ -4,7 +4,7 @@ La mise à jour des désordres sur la plateforme Histologe nécessite l'import d
 
 
 ## Téléchargement du csv
-* Télécharger le csv à jour depuis la google sheet `[0.Déploiement HISTOLOGE.xlsx](https://docs.google.com/spreadsheets/d/12uJcJAWNm9W5R_A6Eh5vwhtLy2ThBNz3CCdkws-ZeIs/edit#gid=1647854560)` au format CSV et le déposer sur le dossier de votre projet histologe `data/` en l'appelant: `desordres_tables.csv`
+* Télécharger le csv à jour depuis la google sheet `https://docs.google.com/spreadsheets/d/12uJcJAWNm9W5R_A6Eh5vwhtLy2ThBNz3CCdkws-ZeIs/edit#gid=1647854560` au format CSV et le déposer sur le dossier de votre projet histologe `data/` en l'appelant: `desordres_tables.csv`
 
 ### Nettoyage csv
 
