@@ -56,6 +56,7 @@
 * [Hébergement](/MTES-MCT/histologe/wiki/H%C3%A9bergement)
 * [Plateforme de démo](/MTES-MCT/histologe/wiki/Plateforme-de-d%C3%A9mo)
 * [Synchronisation base de données](/MTES-MCT/histologe/wiki/Synchronisation-base-de-données)
+* [Mise à jour des désordres](/MTES-MCT/histologe/wiki/Mise-a-jour-desordres)
 
 ### 🗃️ Archive
 * [Formulaire 2022](/MTES-MCT/histologe/wiki/Formulaire-2022)
