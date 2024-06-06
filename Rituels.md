@@ -1,30 +1,33 @@
-## Daily (à revoir)
-Tous les jours, à 9h15 [sur Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzkxMDg0NjEtMWVkYi00ZjNlLWFmNjUtZjYwOTlmNzU2ZTg3%40thread.v2/0?context=%7b%22Tid%22%3a%2214930bbc-fc31-4740-941f-878d28bf4d68%22%2c%22Oid%22%3a%22fbd8653b-f97b-4a10-8fc8-eb8f7556c422%22%7d)
+## Weekly
+Tous les lundi à 14h.
+
+Permet de faire le point sur les avancées d'Histologe, et les échange avec les organisations tierces.
+
+## Point dev / UX
+Tous les lundi à 14h30. 
+
+Echange entre les membres de l'équipe produit pour avancer sur des points techniques, faire le point sur le sprint en cours, les tests à faire, etc.
+
+## Daily tech
+Tous les jours, à 9h30 en visio
 
 Le daily permet de faire le point sur les tâches accomplies la veille et celles à faire pour la journée. C'est aussi un moment d'échange entre les membres de l'équipe pour identifier les éventuels points bloquants.
 
 ## Point priorisation
-Une fois tous les 15 jours, le lundi à 15h sur [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzkxMDg0NjEtMWVkYi00ZjNlLWFmNjUtZjYwOTlmNzU2ZTg3%40thread.v2/0?context=%7b%22Tid%22%3a%2214930bbc-fc31-4740-941f-878d28bf4d68%22%2c%22Oid%22%3a%22fbd8653b-f97b-4a10-8fc8-eb8f7556c422%22%7d)
+A chaque début de sprint (toutes les 2 ou 3 semaines, selon durée), le lundi à 15h15.
 
-Echange entre les 2 équipes : on passe en revue [les retours des territoires](https://docs.google.com/spreadsheets/d/1ndXI4ch_0LDAVAEXFweclBV6r9fCU6zmyvzmNsefmaM/edit#gid=0) pour les préciser et évaluer leur faisabilité.
-Cette réunion permet de préparer le sprint suivant.
+Echange entre les 2 équipes : on passe en revue les retours des territoires pour les préciser et évaluer leur faisabilité.
+Cette réunion permet de préparer le sprint.
 
-## Point sprint
-Une fois tous les 15 jours, le vendredi à 10h sur [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzkxMDg0NjEtMWVkYi00ZjNlLWFmNjUtZjYwOTlmNzU2ZTg3%40thread.v2/0?context=%7b%22Tid%22%3a%2214930bbc-fc31-4740-941f-878d28bf4d68%22%2c%22Oid%22%3a%22fbd8653b-f97b-4a10-8fc8-eb8f7556c422%22%7d).
+## Point priorisation tech
+A chaque début de sprint (toutes les 2 ou 3 semaines, selon durée), le mardi à 9h45.
 
-Point de l'équipe technique qui a lieu à la fin de chaque sprint. Permet de faire la revue du sprint passé, de programmer la mise en prod et de choisir les stories à faire dans le sprint suivant.
-
-## Point dev / UX
-Une fois par semaine, le lundi à 14h sur [Google meet](https://meet.google.com/cyf-hubm-gcd). 
-Echange entre les membres de l'équipe technique pour avancer sur des points techniques, faire le point sur le sprint en cours, les tests à faire, etc.
-
-## Point intra
-Une fois par semaine, le vendredi à 10h.
-Echange entre les intrapreneurs.
+Revue des disponibilités, revue des boards Sentry, découpages des taches si gros ticket, répartition des taches, nommer le support développeur du sprint
 
 ## Rétrospective d'équipe
-Une fois par mois, le lundi à 16h15 [sur Teams](https://www.google.com/url?q=https://teams.microsoft.com/l/meetup-join/19%253ameeting_NzkxMDg0NjEtMWVkYi00ZjNlLWFmNjUtZjYwOTlmNzU2ZTg3%2540thread.v2/0?context%3D%257b%2522Tid%2522%253a%252214930bbc-fc31-4740-941f-878d28bf4d68%2522%252c%2522Oid%2522%253a%2522fbd8653b-f97b-4a10-8fc8-eb8f7556c422%2522%257d&sa=D&source=calendar&usd=2&usg=AOvVaw0gnX8rai7rqC-GrpiQ8Ap2).
-Ce rituel réunit toute l'équipe Histologe ainsi que le coach. Il permet de faire le point sur le mois écoulé, d'identifier les axes d'amélioration sur le projet et les procédures et de s'assurer du bien-être de l'équipe !
+Deux jours de suite, une fois par mois, à Paris.
+
+Ce rituel réunit toute l'équipe Histologe ainsi que le coach. Il permet de passer du temps ensemble, de récapituler les étapes franchies, de faire le point sur les priorités OKR passées et à venir, une vue des statistiques, les éléments d'amélioration...
 
 ## Point Scopyleft
 Une fois par mois, date définie chaque mois.
