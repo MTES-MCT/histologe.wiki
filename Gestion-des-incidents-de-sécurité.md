@@ -3,6 +3,7 @@
 - Des sauvegardes sont faites quotidiennement par notre prestataire.
 - Des sauvegardes internes sont faites une fois par semaine. Voir [Sauvegardes internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 - Des exercices sont faits régulièrement pour remettre en l'état une sauvegarde passée de la base de données.
+- L'équipe technique s'engage à ce qu'il y ait toujours un des 4 développeurs disponible durant les jours ouvrés.
 
 ## Réaction
 ### Sauvegarde base de données
@@ -17,7 +18,7 @@ Afin d'éviter toute perte de données, si nécessaire, éditer les variables d'
 - `MAINTENANCE_BANNER_MESSAGE`
 
 ## Correction
-Selon nécessité :
+Selon besoin :
 - Réaliser un hotfix
 - Rétablir la dernière version acceptable de la base de données
 - Mettre à jour des composants
