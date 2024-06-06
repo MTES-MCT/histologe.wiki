@@ -52,7 +52,7 @@
 * [Dossier Facile](/MTES-MCT/histologe/wiki/Dossier-facile)
 * [Déploiement de l'application](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-l'application)
 * [Déploiement de Metabase](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-metabase)
-* [Sauvegardes-internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
+* [Sauvegardes internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 * [Hébergement](/MTES-MCT/histologe/wiki/H%C3%A9bergement)
 * [Plateforme de démo](/MTES-MCT/histologe/wiki/Plateforme-de-d%C3%A9mo)
 * [Synchronisation base de données](/MTES-MCT/histologe/wiki/Synchronisation-base-de-données)
