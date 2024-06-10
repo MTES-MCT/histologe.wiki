@@ -27,7 +27,7 @@ Le système de numérotation de version utilisé est des plus classiques : MAJOR
 
 > La _PATCH_ version est utilisée lorsqu'une modification est apportée à l'application pour corriger un bogue ou apporter une amélioration.
 
-:warning: Nous avons remarqué que les PR de review_app vers main étaient mergées automatiquement lorsqu'on suit la procédure suivante. Donc faire attention, et éventuellement fermer ces review apps avant de faire la mise à jour.
+##### :warning: Nous avons remarqué que les PR de review_app vers main étaient mergées automatiquement lorsqu'on suit la procédure suivante. Donc faire attention, et éventuellement fermer ces review apps avant de faire la mise à jour.
 
 La mise en production est faite par un membre de l'équipe depuis son poste en mergeant develop vers main.
 
