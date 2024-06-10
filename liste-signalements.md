@@ -84,8 +84,8 @@ Les résultats peuvent être triés selon différents critères, à choisir dans
 - Ordre croissant : par référence, en ordre croissant
 - Ordre alphabétique (A -> Z) : par ordre alphabétique sur le nom de l'occupant
 - Ordre alphabétique inversé (Z -> A) : sur le nom de l'occupant, en commençant par la fin de l'alphabet
-- Le plus récent : par date de dépôt, du plus récent au plus ancien
-- Le plus ancien : par date de dépôt, du plus ancien du plus récent
+- Suivi le plus récent : par date de dernier suivi, du plus récent au plus ancien
+- Suivi le plus ancien : par date de dernier suivi, du plus ancien du plus récent
 
 ### Cartes
 Les résultats sont affichés sous forme de carte. Chaque carte contient différent types d'info et de boutons d'action, en fonction du rôle de l'utilisateur.
