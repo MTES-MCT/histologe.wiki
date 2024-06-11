@@ -7,6 +7,18 @@ Ce document a pour objectif de résumer les actions à prendre en cas d'incident
 - Des exercices sont faits régulièrement pour remettre en l'état une sauvegarde passée de la base de données.
 - L'équipe technique s'engage à ce qu'il y ait toujours un des 4 développeurs disponible durant les jours ouvrés.
 
+## Détection
+Les problèmes de sécurités peuvent être détectés de plusieurs manières.
+
+### Détection technique
+- GitHub fait une veille automatique des versions de composants à mettre à jour
+- Sentry nous signale l'ensemble des erreurs d'exécution de code
+
+### Détection humaine
+- Nous pouvons le détecter de manière interne au service
+- Des usagers du service peuvent nous contacter en direct ou via le [formulaire de contact](https://histologe.beta.gouv.fr/contact)
+- Des tiers peuvent nous contacter ou contribuer via la [procédure de contribution](https://github.com/MTES-MCT/histologe/blob/main/CONTRIBUTING.md)
+
 ## Réaction
 ### Sauvegarde base de données
 Si l'environnement est accessible :
