@@ -1,4 +1,6 @@
 # Gestion technique
+Ce document a pour objectif de résumer les actions à prendre en cas d'incident de sécurité.
+
 ## Préparation
 - Des sauvegardes sont faites quotidiennement par notre prestataire.
 - Des sauvegardes internes sont faites une fois par semaine. Voir [Sauvegardes internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
