@@ -31,11 +31,18 @@ Afin d'éviter toute perte de données, si nécessaire, éditer les variables d'
 - `MAINTENANCE_BANNER_ENABLE`
 - `MAINTENANCE_BANNER_MESSAGE`
 
+## Analyse
+- Utiliser Sentry pour vérifier les éventuels erreurs d'exécution repérées
+- Croiser les dates de problèmes avec d'éventuels ajouts dans la base de données
+- A venir : vérifier les événements historisés de modification en base de données
+
 ## Correction
 Selon besoin :
 - Réaliser un hotfix
 - Rétablir la dernière version acceptable de la base de données
 - Mettre à jour des composants
+
+Puis faire une veille spécifique à la résolution de l'incident (reproduction, alertes, ...)
 
 # Communication externe
 Selon besoin :
@@ -45,3 +52,4 @@ Selon besoin :
 
 # Post-mortem
 Prendre le temps de faire un rapport d'incident en prenant le [modèle de Beta](https://doc.incubateur.net/communaute/gerer-sa-startup-detat-ou-de-territoires-au-quotidien/je-securise-mon-produit/gerer-une-fuite-de-donnees/modele-de-rapport-dincident).
+Stocker le rapport dans la partie /docs du repository Git.
