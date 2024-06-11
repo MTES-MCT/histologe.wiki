@@ -107,7 +107,7 @@ Exemple: Template actuel
 ```
 🔧 6. Informer l'équipe en collant la release note sur le channel mattermost [histologe---dev-et-ux](https://mattermost.incubateur.net/betagouv/pl/uthpjhq7zigd3c1arb1j1kzucc)
 
-🔧 7. Dans le backlog, créer un nouveau label avec le numéro de version, [`v1.7.3`](https://github.com/MTES-MCT/histologe/issues?q=is%3Aissue+is%3Aclosed+label%3Av1.7.3), l'attribuer aux tickets effectués et les fermer (ils passeront en `Done` automatiquement)
+🔧 7. Dans le backlog, créer un nouveau milestone (s'il n'existe pas déjà) avec le numéro de version, [`v1.7.3`](https://github.com/MTES-MCT/histologe/issues?q=is%3Aissue+is%3Aclosed+label%3Av1.7.3), l'attribuer aux tickets effectués et les fermer (ils passeront en `Done` automatiquement)
 
 ### :abacus: Commandes
 
