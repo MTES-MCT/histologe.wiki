@@ -11,7 +11,10 @@ Ce document a pour objectif de résumer les actions à prendre en cas d'incident
 Les problèmes de sécurités peuvent être détectés de plusieurs manières.
 
 ### Détection technique
-- GitHub fait une veille automatique des versions de composants à mettre à jour
+- Le tunnel d'intégration continue est exécuté chaque jour
+- Les vulnérabilités des dépendances Symfony sont vérifiées à chaque exécution du tunnel d'intégration continue
+- GitHub fait une veille automatique des vulnérabilités dans les versions de composants utilisés (JS, PHP)
+- Scalingo nous envoie des alertes déclenchées selon l'utilisation du processeur, de la RAM ou du nombre d'erreurs 5XX.
 - Sentry nous signale l'ensemble des erreurs d'exécution de code
 
 ### Détection humaine
@@ -32,7 +35,8 @@ Afin d'éviter toute perte de données, si nécessaire, éditer les variables d'
 - `MAINTENANCE_BANNER_MESSAGE`
 
 ## Analyse
-- Utiliser Sentry pour vérifier les éventuels erreurs d'exécution repérées
+- Utiliser Sentry pour suivre, analyser et corriger les performances de l'application
+- Utiliser Scalingo pour accéder aux logs applicatifs et de base de données
 - Croiser les dates de problèmes avec d'éventuels ajouts dans la base de données
 - A venir : vérifier les événements historisés de modification en base de données
 
