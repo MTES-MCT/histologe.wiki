@@ -5,7 +5,7 @@ Ce document a pour objectif de résumer les actions à prendre en cas d'incident
 - Des sauvegardes sont faites quotidiennement par notre prestataire.
 - Des sauvegardes internes sont faites une fois par semaine. Voir [Sauvegardes internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 - Des exercices sont faits régulièrement pour remettre en l'état une sauvegarde passée de la base de données.
-- L'équipe technique s'engage à ce qu'il y ait toujours un des 4 développeurs disponible durant les jours ouvrés.
+- L'équipe technique s'engage à ce qu'il y ait toujours 2 des 4 développeurs disponibles durant les jours ouvrés en cas d'incident.
 
 ## Détection
 Les problèmes de sécurités peuvent être détectés de plusieurs manières.
