@@ -54,6 +54,8 @@ Selon besoin :
 - Communication à l'ensemble des personnes qui possèdent un compte sur la plateforme
 - Communication à l'ensemble des utilisateurs du site (usagers compris)
 
+Listes à trouver ici : https://histologe-metabase.osc-fr1.scalingo.io/dashboard/82-dashboard-listes-mails
+
 # Post-mortem
 Prendre le temps de faire un rapport d'incident en prenant le [modèle de Beta](https://doc.incubateur.net/communaute/gerer-sa-startup-detat-ou-de-territoires-au-quotidien/je-securise-mon-produit/gerer-une-fuite-de-donnees/modele-de-rapport-dincident).
 Stocker le rapport dans la partie /docs du repository Git.
