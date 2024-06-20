@@ -57,12 +57,14 @@ Selon besoin :
 Puis faire une veille spécifique à la résolution de l'incident (reproduction, alertes, ...)
 
 # Communication externe
-Selon besoin :
+Selon besoin (indisponibilité ou fuite de données) :
 - Communication spécifique aux Responsables territoires
 - Communication à l'ensemble des personnes qui possèdent un compte sur la plateforme
 - Communication à l'ensemble des utilisateurs du site (usagers compris)
 
 Listes à trouver ici : https://histologe-metabase.osc-fr1.scalingo.io/dashboard/82-dashboard-listes-mails
+
+A venir : des templates de mail à utiliser en cas d'urgence.
 
 # Post-mortem
 Prendre le temps de faire un rapport d'incident en prenant le [modèle de Beta](https://doc.incubateur.net/communaute/gerer-sa-startup-detat-ou-de-territoires-au-quotidien/je-securise-mon-produit/gerer-une-fuite-de-donnees/modele-de-rapport-dincident).
