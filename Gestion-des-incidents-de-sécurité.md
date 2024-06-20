@@ -29,13 +29,18 @@ Si l'environnement est accessible :
 - en créer un autre en temps réel.
 
 ### Passer le mode maintenance
+Ce mode permet un fonctionnement du site en mode dégradé.
+Il permet notamment d'afficher une bannière spéciale et personnalisable.
+
 Afin d'éviter toute perte de données, si nécessaire, éditer les variables d'environnement suivantes :
 - `MAINTENANCE_ENABLE`
 - `MAINTENANCE_BANNER_ENABLE`
 - `MAINTENANCE_BANNER_MESSAGE`
 
 ### En cas d'indisponibilité totale
-Procédure de [service indisponible](https://github.com/MTES-MCT/histologe/wiki/Service-Indisponible)
+Nous avons une procédure de [service indisponible](https://github.com/MTES-MCT/histologe/wiki/Service-Indisponible)
+
+Cette procédure permet de définir une page statique qui donne accès aux informations minimales du site. La page statique peut donner des informations importantes, ou laisser des fichiers pdf à disposition si nécessaire.
 
 ## Analyse
 - Utiliser Sentry pour suivre, analyser et corriger les performances de l'application
