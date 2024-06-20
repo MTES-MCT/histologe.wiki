@@ -34,6 +34,9 @@ Afin d'éviter toute perte de données, si nécessaire, éditer les variables d'
 - `MAINTENANCE_BANNER_ENABLE`
 - `MAINTENANCE_BANNER_MESSAGE`
 
+### En cas d'indisponibilité totale
+Procédure de [service indisponible](https://github.com/MTES-MCT/histologe/wiki/Service-Indisponible)
+
 ## Analyse
 - Utiliser Sentry pour suivre, analyser et corriger les performances de l'application
 - Utiliser Scalingo pour accéder aux logs applicatifs et de base de données
