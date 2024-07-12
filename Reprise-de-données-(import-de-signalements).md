@@ -32,6 +32,7 @@ Lors l'import en production, mettre à jour la variable d'environnement
 - [ ] Se rendre sur le drive afin d'exporter le google sheet en CSV
 - [ ] Le fichier doit être avec des séparateurs `,`
 - [ ] Le fichier ne doit pas contenir de sauts de ligne
+- [ ] Vérifier le format des références, pour que ça ne créé pas de références bizarres en base (notamment pour l'année en cours)
 - [ ] Lors de l'import, il y a parfois des colonnes trop longues par rapport à la BDD, il faudra les modifier un à un lors de l'étape suivante
 
 #### Si il y a des images
