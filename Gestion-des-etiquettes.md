@@ -2,17 +2,17 @@
 
 ## Sommaire
 
- 1. [Introduction]() 
-	 - [Analyse]()
-	 - [Problèmes détectés]()
- 2. [Gérer les étiquettes du territoire]()
-	 - [Liste des étiquettes]() 
-	 - [Ajouter une étiquette]()
-	 - [Editer une étiquette]()
-	 - [Supprimer une étiquette]()
-3. [Gérer les étiquettes d'un signalement]()
-	- [Attribuer des étiquettes à un signalement]()
-	- [Retirer des étiquettes à un signalement]()
+ 1. [Introduction](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#introduction) 
+	 - [Analyse](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#analyse)
+	 - [Problèmes détectés](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#problèmes-détectés)
+ 2. [Gérer les étiquettes du territoire](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#gérer-les-étiquettes-du-territoire)
+	 - [Liste des étiquettes](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#liste-des-étiquettes) 
+	 - [Ajouter une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#ajouter-une-étiquette)
+	 - [Editer une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#editer-une-étiquette)
+	 - [Supprimer une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#supprimer-une-étiquette)
+3. [Gérer les étiquettes d'un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#gérer-les-étiquettes-dun-signalement)
+	- [Attribuer des étiquettes à un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#attribuer-des-étiquettes-à-un-signalement)
+	- [Retirer des étiquettes à un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#retirer-des-étiquettes-à-un-signalement)
 
 ## Introduction
 Les étiquettes sont très utilisées par les territoires (80% des territoires les utilisent, au 18 juillet 2024).
