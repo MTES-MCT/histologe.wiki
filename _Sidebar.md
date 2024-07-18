@@ -32,6 +32,7 @@
 * [Suivis automatiques](/MTES-MCT/histologe/wiki/Suivis-automatiques)
 * [Visite](/MTES-MCT/histologe/wiki/Visite)
 * [Partenaires](/MTES-MCT/histologe/wiki/Partenaires)
+* [Etiquettes](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes)
 * [Comptes archivés](/MTES-MCT/histologe/wiki/Comptes-archives)
 * [Statistiques](/MTES-MCT/histologe/wiki/Statistiques)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
