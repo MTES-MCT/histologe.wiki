@@ -66,8 +66,6 @@ L'en-tête de la page contient :
 	- Un filtre liste déroulante sur le territoire, dispo pour le SA uniquement
 	- Un bouton permettant de réinitialiser les résultats
 
-[INTEGRER IMAGE ICI]
-
 ### Tableau / info
 |Champ|Type de champ | Tri | Resp. Territoire | Super Admin
 |:--|:--|:--|:--:|:--:|
@@ -109,7 +107,7 @@ Si l'étiquette existe déjà pour le territoire (nom correspondant strictement,
 
 Sinon :
 - Retour sur la liste des étiquettes avec un message de succès `L'étiquette a bien été créée.`
-- L'étiquette est créée et est visible dans la liste
+- L'étiquette est créée et est visible dans la liste : on passe le nom saisi en uppercase
 - L'étiquette peut être attribuée aux signalements du territoire, 
 - L'étiquette est disponible dans les filtres de la liste signalements et de statistiques
 
@@ -136,7 +134,7 @@ Si l'étiquette existe déjà pour le territoire (nom correspondant strictement,
 
 Sinon :
 - Retour sur la liste des étiquettes avec un message de succès `L'étiquette a bien été modifiée.`
-- L'étiquette est modifiée et est visible dans la liste
+- L'étiquette est modifiée et est visible dans la liste : : on passe le nom saisi en uppercase
 - L'étiquette est mise à jour sur les signalements correspondants
 - L'étiquette est mise à jour dans les filtres de la liste signalements et de statistiques
 
