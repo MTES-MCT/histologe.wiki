@@ -78,7 +78,7 @@ L'en-tête de la page contient :
 #### Actions du tableau
 Sur chaque ligne, 3 actions sont disponibles : 
 - Editer l'étiquette : ouvre la modale d'édition
-- Accéder aux signalements : renvoie à la liste des signalements avec la vue filtrée sur l'étiquette en question. Pour le SA, il faut également le filtre territoire actif.
+- Accéder aux signalements : renvoie à la liste des signalements avec la vue filtrée sur l'étiquette en question. Pour le Super Admin, la vue est également filtrée sur le territoire concerné grâce au filtre territoire.
 - Supprimer l'étiquette : ouvre la modale de suppression
 
 ![image](https://github.com/user-attachments/assets/bfa5f60f-8771-4b5a-98b9-977d9bb283e0)
