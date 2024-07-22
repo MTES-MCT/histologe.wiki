@@ -80,8 +80,7 @@ Sur chaque ligne, 3 actions sont disponibles :
 - Accéder aux signalements : renvoie à la liste des signalements avec la vue filtrée sur l'étiquette en question. Pour le Super Admin, la vue est également filtrée sur le territoire concerné grâce au filtre territoire.
 - Supprimer l'étiquette : ouvre la modale de suppression
 
-![image](https://github.com/user-attachments/assets/bfa5f60f-8771-4b5a-98b9-977d9bb283e0)
-NB : la date n'est finalement pas affichée.
+![image](https://github.com/user-attachments/assets/cb728116-6b43-429d-852a-fdc2185e5e04)
 
 ## Ajouter une étiquette
 Le [prototype est dispo](https://xd.adobe.com/view/c7ed3944-7189-49c4-a6a3-f9b8ee6f7c28-92be/screen/e971e148-a67e-48f9-b242-281213489582/) en ligne.
