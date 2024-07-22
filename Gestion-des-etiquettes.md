@@ -71,7 +71,6 @@ L'en-tête de la page contient :
 |:--|:--|:--|:--:|:--:|
 | ID | ID de l'étiquette | Oui, par ordre de grandeur  | Oui | Oui
 | Territoire | Numéro de département et nom du territoire | Oui, par ordre de grandeur  | Non | Oui
-| Date de création | Date de création de l'étiquette | Oui, par ordre chronologique | Oui | Oui
 | Etiquette | Nom de l'étiquette, sous forme de label | Par défaut : ordre alphabétique | Oui | Oui
 | Nombre d'utilisations | Nbr. de fois où l'étiquette est utilisées dans les signalements (hors archivés) | Non  | Oui | Oui
 
@@ -82,6 +81,7 @@ Sur chaque ligne, 3 actions sont disponibles :
 - Supprimer l'étiquette : ouvre la modale de suppression
 
 ![image](https://github.com/user-attachments/assets/bfa5f60f-8771-4b5a-98b9-977d9bb283e0)
+NB : la date n'est finalement pas affichée.
 
 ## Ajouter une étiquette
 Le [prototype est dispo](https://xd.adobe.com/view/c7ed3944-7189-49c4-a6a3-f9b8ee6f7c28-92be/screen/e971e148-a67e-48f9-b242-281213489582/) en ligne.
