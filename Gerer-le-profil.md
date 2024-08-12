@@ -1,16 +1,17 @@
 # Gérer mon profil utilisateur
 [Le prototype](https://xd.adobe.com/view/16386013-8dac-45bf-ad9e-760d94c1612a-436b/screen/3cc7be23-f308-4e32-a66c-62124a3af09a) est disponible en ligne.
 
-- **Accès :** Depuis le BO, en cliquant sur le nom / prénom dans le menu
-- **Prérequis** : Avoir un compte actif sur la plateforme avec le rôle agent ou supérieur.
-
-![image](https://github.com/user-attachments/assets/ff75c042-0384-47fe-8341-5f51c97821d5)
-
 ## Sommaire
 - [Modifier mes infos](/MTES-MCT/histologe/wiki/Gerer-le-profil#modifier-mes-infos)
 - [Modifier mon adresse email](/MTES-MCT/histologe/wiki/Gerer-le-profil#modifier-mon-adresse-email)
 - [Modifier mon mot de passe](/MTES-MCT/histologe/wiki/Gerer-le-profil#modifier-mon-mot-de-passe)
 - [Consulter les CGU](/MTES-MCT/histologe/wiki/Gerer-le-profil#consulter-les-cgu)
+
+## Intro
+- **Accès :** Depuis le BO, en cliquant sur le nom / prénom dans le menu
+- **Prérequis** : Avoir un compte actif sur la plateforme avec le rôle agent ou supérieur.
+
+![image](https://github.com/user-attachments/assets/ff75c042-0384-47fe-8341-5f51c97821d5)
 
 ## Modifier mes infos
 
