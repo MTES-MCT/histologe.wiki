@@ -62,7 +62,7 @@
 	- Sur la page du partenaire
 
 #### Email
-Objet : `Confirmer votre adresse mail`
+Objet : `Histologe {{territoire}} - Confirmer votre adresse mail`
 
 Corps : `Bonjour,`
 
@@ -96,3 +96,16 @@ Corps : `Bonjour,`
 #### Conséquences
 - Retour à la page profil avec le message succès `Votre mot de passe a bien été modifié.`
 - Le nouveau mot de passe est enregistré
+- Un email de confirmation est envoyé
+
+#### Email
+Objet : `Histologe {{territoire}} - Mot de passe mis à jour !`
+
+Corps : `Bonjour,`
+
+`Votre mot de passe a bien été mis à jour sur Histologe. Vous pouvez dès à présent vous connecter en utilisant votre nouveau mot de passe.`
+
+Bouton : `Me connecter à Histologe`     
+`Si le bouton ne fonctionne pas, cliquez ici`
+
+`A bientôt sur Histologe !`
