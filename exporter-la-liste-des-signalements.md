@@ -57,38 +57,38 @@ Détails des colonnes contenues dans le fichier. La colonne `Détails` est utili
 | Etage | L'étage du logement | Non |
 | Escalier | Le numéro d'escalier du logement | Non |
 | Appartement | Le numéro d'appartement du logement | Non |
-| Complément | Le complément d'adresse | Non |
+| Complément | Le complément d'adresse du logement | Non |
 | Criticité au dépôt | Score de criticité calculé automatiquement au dépôt du signalement | Non |
 | Situations | les catégories de désordres présents dans le logement | Oui | Séparées par un / + Echapper le texte
 | Désordres | le détail des désordres présents dans le logement | Oui | Séparées par un / + Echapper le texte
 | Etiquettes | Les étiquettes ajoutées au signalement | Non
 | Photos | Le nom des fichiers photo ajoutés au signalement | Non
-| Documents | Le nom des fichiers ajoutés au signalement | Non
+| Documents | Le nom des documents ajoutés au signalement | Non
 | Propriétaire averti | Si le propriétaire a été averti ou non de la situation | Non
 | Nb. personnes | Le nombre de personnes occupant le logement  | Non | Pour les anciens signalements, il faut faire l'addition `nbAdultes + nbEnfantsM6 + nbEnfantsP6`
 | Enfants - 6 ans | Si oui ou non il y a des enfants de - de 6 ans dans le logement | Non | Pour ancien signalement : si on a un chiffre différent de 0 pour `nbEnfantsM6`, on affiche `Oui`
 | Allocataire | si l'occupant du logement est allocataire ou non | Oui |
-| Numéro allocataire | le numéro d'allocataire de l'occupant | Non
-| Nature du logement | la nature du logement (maison, appartement, autre) | Non
-| Superficie | la superficie du logement | Non | Chiffres
-| Nom bailleur | le nom du bailleur du logement  | Non |
-| Logement social | s'il s'agit d'un logement social ou non | Oui |
-| Préavis de départ | si le foyer a déposé un préavis de départ ou non | Non
-| Demande de relogement | si le foyer a fait une demande de relogement | Oui
+| Numéro allocataire | Le numéro d'allocataire de l'occupant | Non
+| Nature du logement | La nature du logement (maison, appartement, autre) | Non
+| Superficie | La superficie du logement en m² | Non | Chiffres
+| Nom bailleur | Le nom du bailleur du logement  | Non |
+| Logement social | S'il s'agit d'un logement social ou non | Oui |
+| Préavis de départ | Si le foyer a déposé un préavis de départ ou non | Non
+| Demande de relogement | Si le foyer a fait une demande de relogement | Non
 | Déclarant tiers | si le signalement a été déposé par un tiers ou non | Non
-| Nom tiers | nom du tiers déclarant | Non
-| Email tiers | adresse e-mail du tiers déclarant | Non |
-| Structure tiers | structure du tiers déclarant | Non
-| Lien avec occupant | lien du tiers déclarant avec l'occupant (voisin, proche, pro...) | Non | Intitulé colonne à changer. Intégrer notamment la mention `travailleur social` si la case est cochée
-| Statut de la visite | le statut de la visite (planifiée, terminée, à planifier...)  | Non
-| Date de visite | la date de visite du logement | Non | Intitulé colonne à changer. Format DD/MM/YYYY
-| Occupant présent visite | si l'occupant était présent pendant la visite ou non | Non
-| Conclusion de la visite | la conclusion de la visite (procédures constatées)  | Non
-| Commentaire de la visite | le commentaire laissé par l'opérateur, suite à la visite  | Non
-| Dernière MAJ le | date de la dernière mise à jour du signalement | Non | format DD/MM/YYYY
-| Clôturé le | date de clôture du signalement | Non | format DD/MM/YYYY
-| Motif de clôture | motif de clôture du signalement  | Non
-| Géolocalisation | Coordonnées GPS du logement | Non
+| Nom tiers | Le nom du tiers déclarant | Non
+| Email tiers | L'adresse e-mail du tiers déclarant | Non |
+| Structure tiers | La structure du tiers déclarant | Non
+| Lien avec occupant | Le lien du tiers déclarant avec l'occupant (voisin, proche, pro...) | Non | Intitulé colonne à changer. Intégrer notamment la mention `travailleur social` si la case est cochée
+| Statut de la visite | Le statut de la visite (planifiée, terminée, à planifier...)  | Non
+| Date de visite | La date de visite du logement | Non | Intitulé colonne à changer. Format DD/MM/YYYY
+| Occupant présent visite | Si l'occupant était présent pendant la visite ou non | Non
+| Conclusion de la visite | La conclusion de la visite (procédures constatées)  | Non
+| Commentaire de la visite | Le commentaire laissé par l'opérateur, suite à la visite  | Non
+| Dernière MAJ le | La date de la dernière mise à jour du signalement | Non | format DD/MM/YYYY
+| Clôturé le | La date de clôture du signalement | Non | format DD/MM/YYYY
+| Motif de clôture | Le motif de clôture du signalement  | Non
+| Géolocalisation | Les coordonnées GPS du logement | Non
 
 ### Email export
 Le user actif reçoit un email contenant son fichier en PJ.
