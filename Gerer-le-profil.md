@@ -4,7 +4,7 @@
 - **Accès :** Depuis le BO, en cliquant sur le nom / prénom dans le menu
 - **Prérequis** : Avoir un compte actif sur la plateforme avec le rôle agent ou supérieur.
 
-![image](https://github.com/user-attachments/assets/2b9673b6-1a5f-428a-ae0d-fc39b9e9ebc7)
+![image](https://github.com/user-attachments/assets/ff75c042-0384-47fe-8341-5f51c97821d5)
 
 ## Modifier mes infos
 
@@ -109,3 +109,12 @@ Bouton : `Me connecter à Histologe`
 `Si le bouton ne fonctionne pas, cliquez ici`
 
 `A bientôt sur Histologe !`
+
+## Consulter les CGU
+
+![image](https://github.com/user-attachments/assets/e262617c-2291-4310-9550-8919411172a7)
+
+### User flow
+1. Accéder à la page profil
+2. Cliquer sur `Consulter les CGU`
+3. Accéder à la modale
