@@ -20,6 +20,7 @@ Prérequis :
 - Le fichier est généré avec les colonnes sélectionnées. 
 **Les colonnes non sélectionnées n'apparaissent pas dans le fichier**.
 - Le fichier est envoyé par mail sur l'adresse mail du user actif. 
+
 **NB** : Le nom du fichier est construit sous la forme `export-histologe-DDMMYYY-HHMM`
 
 ### Détails de la page
