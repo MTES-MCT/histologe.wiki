@@ -100,6 +100,6 @@ Objet : `Histologe {{territoire}} - Votre export de la liste des signalements`
 Corps : 
 `Bonjour,`
 
-`Vous trouverez en pièce-jointe de ce mail l'export de la liste des signalements.`
+`Vous trouverez en pièce jointe de cet e-mail l'export de la liste des signalements.`
 
 `A bientôt sur Histologe !`
