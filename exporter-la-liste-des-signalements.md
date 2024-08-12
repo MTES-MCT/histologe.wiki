@@ -31,7 +31,7 @@ La page contient :
 - La liste des filtres actifs sous forme de tag non cliquable. Si aucun filtre actif, on affiche la mention `Aucun filtre actif.`
 - Des boutons radio riches pour choisir le format du fichier
 - Un message warning pour rappeler au user que les informations ne doivent pas être partagées en dehors des services compétents `Les informations contenues dans ce fichier ne doivent en aucun cas être partagées en dehors des services compétents à traiter le dossier.`
-- Les colonnes contenues par défaut dans le fichier sous forme de liste. Le texte peut être récupéré sur le prototype [en mode développement](https://xd.adobe.com/view/b150fb06-84a3-4aa6-a9f0-943c15282a10-e403/screen/cc98a63d-72ef-474e-a00e-98ef74cc4a6e/specs/).
+- Les colonnes contenues par défaut dans le fichier sous forme de liste. Le texte est celui ci-après dans le tableau ou disponible sur la maquette en mode [développement](https://xd.adobe.com/view/b150fb06-84a3-4aa6-a9f0-943c15282a10-e403/screen/cc98a63d-72ef-474e-a00e-98ef74cc4a6e/specs/).
 - Un tableau avec case à cocher contenant la liste des colonnes facultatives que le user peut ajouter à son fichier.
 Dans l'en-tête, une case à cocher permet de sélectionner toutes les lignes du tableau d'un coup.
 
