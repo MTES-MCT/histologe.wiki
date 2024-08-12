@@ -6,6 +6,12 @@
 
 ![image](https://github.com/user-attachments/assets/ff75c042-0384-47fe-8341-5f51c97821d5)
 
+## Sommaire
+- [Modifier mes infos](/MTES-MCT/histologe/wiki/Gerer-le-profil#modifier-mes-infos)
+- [Modifier mon adresse email](/MTES-MCT/histologe/wiki/Gerer-le-profil#modifier-mon-adresse-email)
+- [Modifier mon mot de passe](/MTES-MCT/histologe/wiki/Gerer-le-profil#modifier-mon-mot-de-passe)
+- [Consulter les CGU](/MTES-MCT/histologe/wiki/Gerer-le-profil#consulter-les-cgu)
+
 ## Modifier mes infos
 
 ![image](https://github.com/user-attachments/assets/0a3b40e0-ef15-4831-abce-c60e9e2c379c)
