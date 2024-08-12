@@ -125,3 +125,5 @@ Bouton : `Me connecter à Histologe`
 1. Accéder à la page profil
 2. Cliquer sur `Consulter les CGU`
 3. Accéder à la modale
+
+Il s'agit du contenu [de cette page](https://histologe.beta.gouv.fr/cgu-agents) affiché dans une modale
