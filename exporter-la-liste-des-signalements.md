@@ -94,6 +94,7 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 
 ### Email export
 Le user actif reçoit un email contenant son fichier en PJ.
+
 Objet : `Histologe {{territoire}} - Votre export de la liste des signalements`
 
 Corps : 
