@@ -36,7 +36,9 @@ La page contient :
 Dans l'en-tête, une case à cocher permet de sélectionner toutes les lignes du tableau d'un coup.
 
 ### Détails du fichier
-Détails des colonnes contenues dans le fichier. La colonne `Détails` est utilisée pour le tableau des colonnes facultatives de la page d'export et la liste des colonnes obligatoires.
+La colonne `Détails` est utilisée pour le tableau des colonnes facultatives de la page d'export et la liste des colonnes obligatoires.     
+Certaines colonnes sont à ajouter ou à modifier, c'est indiqué dans la colonne `Commentaire`.     
+Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 
 | Nom de la colonne | Détails | Obligatoire | Commentaire
 | :--- | :--- | :---: | :---
