@@ -77,7 +77,7 @@ Détails des colonnes contenues dans le fichier. La colonne `Détails` est utili
 | Demande de relogement | Si le foyer a fait une demande de relogement | Non
 | Déclarant tiers | si le signalement a été déposé par un tiers ou non | Non
 | Nom tiers | Le nom du tiers déclarant | Non
-| Email tiers | L'adresse e-mail du tiers déclarant | Non |
+| Email tiers | L'adresse e-mail du tiers déclarant | Non | Colonne à ajouter
 | Structure tiers | La structure du tiers déclarant | Non
 | Lien avec occupant | Le lien du tiers déclarant avec l'occupant (voisin, proche, pro...) | Non | Intitulé colonne à changer. Intégrer notamment la mention `travailleur social` si la case est cochée
 | Statut de la visite | Le statut de la visite (planifiée, terminée, à planifier...)  | Non
