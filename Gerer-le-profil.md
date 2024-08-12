@@ -69,7 +69,7 @@
 	- Sur la page du partenaire
 
 #### Email
-Objet : `Histologe {{territoire}} - Confirmer votre adresse mail`
+Objet : `Histologe {{territoire}} - Confirmez votre adresse mail`
 
 Corps : `Bonjour,`
 
