@@ -25,6 +25,7 @@
 ### 💼 Back-office
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
 * [Liste des signalements](/MTES-MCT/histologe/wiki/liste-signalements)
+* [Exporter la liste des signalements](/MTES-MCT/histologe/wiki/exporter-la-liste-des-signalements)
 * [Editer un signalement](/MTES-MCT/histologe/wiki/Edition-signalement)
 * [Gestion des documents](/MTES-MCT/histologe/wiki/Ajout-documents)
 * [Notifications](/MTES-MCT/histologe/wiki/Notifications)
