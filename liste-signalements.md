@@ -1,10 +1,10 @@
-# Liste des signalements
+# Liste des signalements & suppression
 
 ## Sommaire
-- Intro
-- Filtre
-- Liste
-- Supprimer un signalement 
+- [Intro](/MTES-MCT/histologe/wiki/liste-signalements#intro)
+- [Filtres](/MTES-MCT/histologe/wiki/liste-signalements#filtres)
+- [Liste des signalements](/MTES-MCT/histologe/wiki/liste-signalements#liste-des-signalements)
+- [Supprimer un signalement](/MTES-MCT/histologe/wiki/liste-signalements#supprimer-un-signalement) 
 
 ## Intro
 Prérequis : 
