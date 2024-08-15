@@ -1,4 +1,12 @@
 # Liste des signalements
+
+## Sommaire
+- Intro
+- Filtre
+- Liste
+- Supprimer un signalement 
+
+## Intro
 Prérequis : 
 - Avoir un compte actif sur la plateforme
 - Avoir le rôle agent ou supérieur
@@ -109,4 +117,40 @@ Les résultats sont affichés sous forme de carte. Chaque carte contient différ
 | Dernier suivi : nom du partenaire ou type de suivi et date | Texte | Corps | Tous
 | Accéder au dossier | Bouton | Tous | Renvoie vers la page du signalement
 | Supprimer le signalement | Bouton | RT & SA | Déclenche la popup de confirmation
+
+## Supprimer un signalement
+
+### Conditions
+- Avoir le rôle RT ou supérieur
+- Avoir un compte actif sur la plateforme
+- Le signalement doit avoir le statut `clôturé` ou `refusé`
+➡ Pour les autres signalements (nouveaux / en cours) le bouton "supprimer" est désactivé
+
+### User flow
+1. Accéder à la liste de signalement
+2. Clic sur le bouton "supprimer le signalement"
+3. Ouverture de la modale de suppression
+4. Clic sur "Oui, supprimer"
+
+#### Modale de suppression
+- Titre : `Supprimer le signalement {{reference}}`
+- Message warning : `Attention, la suppression d'un signalement est définitive. Assurez-vous de la nécessité de supprimer le signalement avant de le faire !`
+- Texte : `Vous êtes sur le point de supprimer le signalement {{reference}} de {{fullname occupant}}. Une fois le signalement supprimé :` 
+    - `Le signalement sera supprimé, **il ne sera plus accessible dans Histologe**.`
+    - `Vous ne pourrez plus assurer le suivi du dossier.`
+    - `Les partenaires ne pourront plus être affectés et les affectations en cours seront supprimées.`
+    - `L'usager ne pourra plus accéder au suivi de son signalement.`
+`Voulez-vous vraiment supprimer ce signalement ?`
+- Zone d'action avec 2 boutons : `Oui, supprimer` et `Non, annuler` 
+
+### Conséquences
+- Retour sur la liste des signalements avec le success message `Le signalement a bien été supprimé.`
+- Le signalement est archivé
+- Le signalement n'apparaît plus dans la liste des signalements
+- Les affectations en cours sont supprimées
+- Les notifications liées au signalement sont supprimées
+- La page de suivi est toujours accessible pour l'usager (-> mode lecture, sans action possible de l'usager)
+- Si motif de clôture ou de refus du signalement est `Doublon`, on affiche le formulaire pour récupérer son lien de suivi avec le titre `Vous avez déposé un autre signalement ?` et le texte `Pour recevoir le lien vers la page de suivi de votre signalement, remplissez les champs ci-dessous. Un e-mail avec le lien vers votre page de suivi vous sera alors envoyé.` avec les champs adresse email et adresse du logement 
+
+![Image](https://github.com/user-attachments/assets/12128737-6306-4455-ad88-8eda3a709b8f)
 
