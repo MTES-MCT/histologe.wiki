@@ -117,6 +117,10 @@ Vérifier avec l'équipe technique s'il y a des commandes à jouer.
 scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 ```
 
+### Variables d'environnement
+
+Vérifier avec l'équipe technique s'il y a des variables d'environnement à ajouter ou à supprimer sur scalingo
+
 ## 🔧 Opération de maintenance
 
 L'activation du mode maintenance peut être nécessaire dans deux contextes : 
