@@ -3,6 +3,7 @@
 ## Sommaire
 
  1. [Introduction](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#introduction) 
+	 - [Explication des paramètres possibles](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
  2. [Activer l'auto-affectation pour un territoire](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#activer-lauto-affectation-pour-un-territoire)
 	 - [Liste des règles d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
 	 - [Ajouter une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#ajouter-une-règle-dauto-affectation)
@@ -39,7 +40,7 @@ Dans cet exemple (exemple pas réel), si un signalement est créé dans l'Hérau
 --> si au moins un partenaire a été affecté, alors le signalement est validé et un suivi est créé.
 
 
-## Quelques détails sur les paramètres possibles : 
+## Explication des paramètres possibles : 
 - Type de partenaire : il est obligatoire de choisir un type de partenaire existant dans la liste. Il est possible de créer plusieurs règles pour un même type de partenaire, mais il faut vérifier qu'elles ne sont pas en conflit l'une avec l'autre, car ce n'est pas fait automatiquement
 -  Profil de déclarant : on peut choisir un des 6 profils (locataire, bailleur_occupant, bailleur, tiers_pro, tiers_particulier, service_secours) ou all (tous les profils), ou tiers ( = bailleur + tiers_pro + tiers_particulier + service_secours) ou occupant ( = locataire + bailleur_occupant)
 
