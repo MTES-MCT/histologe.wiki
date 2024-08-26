@@ -35,36 +35,37 @@ L'en-tête de la page contient :
 	- Un filtre liste déroulante sur le territoire, dispo pour le SA uniquement
 
 ### Tableau / info
-|Champ|Type de champ | Tri |
+|Champ|Type de champ | Valeurs possibles |
 |:--|:--|:--|
-| Territoire | Numéro de département et nom du territoire | Oui, par ordre de grandeur  | 
-| Statut | ACTIVE ou ARCHIVED | Oui, par ordre de grandeur  | 
-| Etiquette | Nom de l'étiquette, sous forme de label | Par défaut : ordre alphabétique | 
-| Nombre d'utilisations | Nbr. de fois où l'étiquette est utilisées dans les signalements (hors archivés) | Non  | 
+| Territoire | Numéro de département et nom du territoire | --  | 
+| Statut | Statut de la règle | ACTIVE ou ARCHIVED  | 
+| Type de partenaire | Type du partenaire concerné | toutes les valeurs possibles pour les type de partenaire | 
+| Profil déclarant | Profil déclarant concerné |  un des 6 profils existants ou `all` ou `tiers` ou `occupant`  | 
+| Parc |Le parc de logement concerné |  `all` ou `prive` ou `public` ou `non_renseigne`  | 
+| Allocataire | Le type de foyer concerné |  `all` ou `non` ou `oui` ou `caf` ou `msa`| 
+| Code insee inclus | La localisation des logements concernés |  `all` ou `partner_list` ou  une  liste de codes insee séparés par des virgules| 
+| Code insee exclus | La localisation des logements concernés |  rien ou  une  liste de codes insee séparés par des virgules| 
+| Id partenaires exclus | L'id des partenaires pour lesquels le signalement ne sera pas affectés |  rien ou  une  liste d'id séparés par des virgules| 
 
 #### Actions du tableau
-Sur chaque ligne, 3 actions sont disponibles : 
-- Editer l'étiquette : ouvre la modale d'édition
-- Accéder aux signalements : renvoie à la liste des signalements avec la vue filtrée sur l'étiquette en question. Pour le Super Admin, la vue est également filtrée sur le territoire concerné grâce au filtre territoire.
-- Supprimer l'étiquette : ouvre la modale de suppression
+Sur chaque ligne, 2 actions sont disponibles : 
+- Editer la règle : ouvre la page d'édition
+- Supprimer la règle : ouvre la modale de suppression
 
-![image](https://github.com/user-attachments/assets/cb728116-6b43-429d-852a-fdc2185e5e04)
+![image](https://github.com/user-attachments/assets/bf442530-517d-492d-b46b-511fb0e30ef8)
 
-## Ajouter une étiquette
-Le [prototype est dispo](https://xd.adobe.com/view/c7ed3944-7189-49c4-a6a3-f9b8ee6f7c28-92be/screen/e971e148-a67e-48f9-b242-281213489582/) en ligne.
+
+## Ajouter une règle d'auto-affectation
 
 ### User flow
- 1. Accéder à la liste des étiquettes
- 2. Cliquer sur le bouton `Ajouter une étiquette`
- 3. Accéder à la modale avec le formulaire de création
-	 - Titre de la modale : `Ajouter une étiquette`
-	 - Texte : `Une fois créée, les agents pourront ajouter l'étiquette aux signalements et l'utiliser pour filtrer la liste des signalements.`
-	 - Champ territoire avec liste déroulante : pour le SA uniquement
-	 - Champ de saisie `Etiquette`
+ 1. Accéder à la liste des règles d'auto-affectation
+ 2. Cliquer sur le bouton `Ajouter une règle d'auto-affectation`
+ 3. Accéder à la page avec le formulaire de création
  4. Remplir le formulaire
  5. Cliquer sur valider
 
-![image](https://github.com/user-attachments/assets/8707615e-a396-468a-9fb4-ef9ee05e8819)
+![image](https://github.com/user-attachments/assets/99548403-0f82-42bd-8815-6883c5e0d289)
+
 
 #### Conséquences
 Une vérification est faite sur le nom saisi. 
