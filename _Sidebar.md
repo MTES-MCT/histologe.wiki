@@ -35,7 +35,7 @@
 * [Partenaires](/MTES-MCT/histologe/wiki/Partenaires)
 * [Gestion du profil](/MTES-MCT/histologe/wiki/Gerer-le-profil)
 * [Etiquettes](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes)
-* [Auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l-autoaffectation)
+* [Auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation)
 * [Comptes archivés](/MTES-MCT/histologe/wiki/Comptes-archives)
 * [Statistiques](/MTES-MCT/histologe/wiki/Statistiques)
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
