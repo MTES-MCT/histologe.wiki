@@ -39,6 +39,11 @@ Dans cet exemple (exemple pas réel), si un signalement est créé dans l'Hérau
 --> si au moins un partenaire a été affecté, alors le signalement est validé et un suivi est créé.
 
 
+## Quelques détails sur les paramètres possibles : 
+- Type de partenaire : il est obligatoire de choisir un type de partenaire existant dans la liste. Il est possible de créer plusieurs règles pour un même type de partenaire, mais il faut vérifier qu'elles ne sont pas en conflit l'une avec l'autre, car ce n'est pas fait automatiquement
+-  Profil de déclarant : on peut choisir un des 6 profils (locataire, bailleur_occupant, bailleur, tiers_pro, tiers_particulier, service_secours) ou all (tous les profils), ou tiers ( = bailleur + tiers_pro + tiers_particulier + service_secours) ou occupant ( = locataire + bailleur_occupant)
+
+
 # Activer l'auto-affectation pour un territoire
 ## Liste des règles d'auto-affectation
 
@@ -90,14 +95,11 @@ Sur chaque ligne, 2 actions sont disponibles :
 
 ![image](https://github.com/user-attachments/assets/99548403-0f82-42bd-8815-6883c5e0d289)
 
-Quelques détails sur les paramètres possibles : 
-
-
 #### Conséquences
-Une vérification est faite sur le nom saisi. 
-Si l'étiquette existe déjà pour le territoire (nom correspondant strictement, peu importe la casse) : 
-- On reste sur la modale et on affiche un message d'erreur sous le champ `Ce nom d'étiquette est déjà utilisé. Veuillez saisir une autre nom.`
-- L'étiquette n'est pas créée
+Une vérification est faite sur toutes les valeurs saisies. 
+Si il y a un souci : 
+- On a des messages d'erreur
+- La règle n'est pas créée
 
 Sinon :
 - Retour sur la liste des étiquettes avec un message de succès `L'étiquette a bien été créée.`
