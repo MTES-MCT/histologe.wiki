@@ -5,15 +5,39 @@
  1. [Introduction](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#introduction) 
  2. [Activer l'auto-affectation pour un territoire](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#activer-lauto-affectation-pour-un-territoire)
 	 - [Liste des règles d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
-	 - [Ajouter une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#ajouter-une-étiquette)
-	 - [Editer une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#editer-une-étiquette)
-	 - [Supprimer une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#supprimer-une-étiquette)
+	 - [Ajouter une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#ajouter-une-règle-dauto-affectation)
+	 - [Editer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#editer-une-étiquette)
+	 - [Supprimer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#supprimer-une-étiquette)
 3. [Gérer les étiquettes d'un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#gérer-les-étiquettes-dun-signalement)
 	- [Attribuer des étiquettes à un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#attribuer-des-étiquettes-à-un-signalement)
 	- [Retirer des étiquettes à un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#retirer-des-étiquettes-à-un-signalement)
 
+
 ## Introduction
-L'auto-affectation est maintenant activable pour n'importe quel territoire de façon modulable. Fonctionnalité paramétrable et activable uniquement par les Super-Admin
+L'auto-affectation est maintenant activable pour n'importe quel territoire de façon modulable. 
+Fonctionnalité paramétrable et activable uniquement par les Super-Admin
+
+Pour chaque territoire, on peut avoir de 0 à x règles d'auto-affectation.
+Le principe de base de l'auto-affectation est d'affecter par type de partenaire.
+
+Quand un signalement est créé, on va parcourir les règles existantes et actives pour le territoire concerné. 
+Pour chaque règle, on va faire le tour des partenaires du territoire et vérifier si la règle est satisfaite à la fois par le partenaire ( type de partenaire, code insee du partenaire, id) et du signalement (code insee du signalement, profil déclarant du signalement, parc du logement du signalement, situation allocataire du signalement)...
+Si la règle est satisfaite, alors le partenaire est automatiquement affecté au signalement. (et s'il y a de l'interconnexion alors ce qui doit être fait est fait)
+Si au moins une règle est satisfaite, alors le signalement est validé et un suivi est créé.
+
+Exemples de règle : 
+
+![image](https://github.com/user-attachments/assets/cdc2a24e-a515-424b-99eb-4201282b6d5f)
+
+Dans cet exemple (exemple pas réel), si un signalement est créé dans l'Hérault : 
+- s'il est dans le parc public alors aucun partenaire n'est affecté
+- s'il est dans le parc privé, un partenaire de type Commune / SCHS ayant le même code insee que le signalement sera affecté s'il existe
+- toujours dans le parc privé, si le signalement a été fait par un allocataire CAF, alors un partenaire de type CAF / MSA sera affecté s'il existe
+- toujours dans le parc privé, si le signalement a un code insee 34033, 34048 ou 34145, alors un partenaire de type Conseil Départemental sera affecté s'il existe
+- toujours dans le parc privé, et si le signalement a été créé par le locataire, alors un EPCI ayant le code insee du signalement sera affecté s'il existe
+
+--> si au moins un partenaire a été affecté, alors le signalement est validé et un suivi est créé.
+
 
 # Activer l'auto-affectation pour un territoire
 ## Liste des règles d'auto-affectation
@@ -65,6 +89,8 @@ Sur chaque ligne, 2 actions sont disponibles :
  5. Cliquer sur valider
 
 ![image](https://github.com/user-attachments/assets/99548403-0f82-42bd-8815-6883c5e0d289)
+
+Quelques détails sur les paramètres possibles : 
 
 
 #### Conséquences
