@@ -2,11 +2,9 @@
 
 ## Sommaire
 
- 1. [Introduction](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#introduction) 
-	 - [Analyse](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#analyse)
-	 - [Problèmes détectés](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#problèmes-détectés)
- 2. [Gérer les étiquettes du territoire](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#gérer-les-étiquettes-du-territoire)
-	 - [Liste des étiquettes](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#liste-des-étiquettes) 
+ 1. [Introduction](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#introduction) 
+ 2. [Activer l'auto-affectation pour un territoire](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#activer-lauto-affectation-pour-un-territoire)
+	 - [Liste des règles d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
 	 - [Ajouter une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#ajouter-une-étiquette)
 	 - [Editer une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#editer-une-étiquette)
 	 - [Supprimer une étiquette](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#supprimer-une-étiquette)
@@ -31,22 +29,18 @@ La liste des règles d'auto-affectation est accessible depuis le BO (/bo/auto-af
 
 ### Header et filtre
 L'en-tête de la page contient : 
-- Un fil d'ariane
 - Le titre de page
-- Un texte d'introduction
-- Un bouton d'ajout de l'étiquette : ouvre la modale de création 
+- Un bouton d'ajout de règle : ouvre la page de création 
 - Des filtres : 
-	- Un champ de recherche sur le nom et l'ID de l'étiquette, dispo pour le RT et le SA
 	- Un filtre liste déroulante sur le territoire, dispo pour le SA uniquement
-	- Un bouton permettant de réinitialiser les résultats
 
 ### Tableau / info
-|Champ|Type de champ | Tri | Resp. Territoire | Super Admin
-|:--|:--|:--|:--:|:--:|
-| ID | ID de l'étiquette | Oui, par ordre de grandeur  | Oui | Oui
-| Territoire | Numéro de département et nom du territoire | Oui, par ordre de grandeur  | Non | Oui
-| Etiquette | Nom de l'étiquette, sous forme de label | Par défaut : ordre alphabétique | Oui | Oui
-| Nombre d'utilisations | Nbr. de fois où l'étiquette est utilisées dans les signalements (hors archivés) | Non  | Oui | Oui
+|Champ|Type de champ | Tri |
+|:--|:--|:--|
+| Territoire | Numéro de département et nom du territoire | Oui, par ordre de grandeur  | 
+| Statut | ACTIVE ou ARCHIVED | Oui, par ordre de grandeur  | 
+| Etiquette | Nom de l'étiquette, sous forme de label | Par défaut : ordre alphabétique | 
+| Nombre d'utilisations | Nbr. de fois où l'étiquette est utilisées dans les signalements (hors archivés) | Non  | 
 
 #### Actions du tableau
 Sur chaque ligne, 3 actions sont disponibles : 
