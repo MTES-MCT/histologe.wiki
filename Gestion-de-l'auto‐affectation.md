@@ -7,11 +7,9 @@
  2. [Activer l'auto-affectation pour un territoire](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#activer-lauto-affectation-pour-un-territoire)
 	 - [Liste des règles d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
 	 - [Ajouter une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#ajouter-une-règle-dauto-affectation)
-	 - [Editer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#editer-une-étiquette)
-	 - [Supprimer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#supprimer-une-étiquette)
-3. [Gérer les étiquettes d'un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#gérer-les-étiquettes-dun-signalement)
-	- [Attribuer des étiquettes à un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#attribuer-des-étiquettes-à-un-signalement)
-	- [Retirer des étiquettes à un signalement](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes#retirer-des-étiquettes-à-un-signalement)
+	 - [Editer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#editer-une-règle-dauto-affectation)
+	 - [Supprimer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#supprimer-une-règle-dauto-affectation)
+3. [Savoir si un partenaire est concerné par une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#savoir-si-un-partenaire-est-concerné-par-une-règle-dauto-affectation)
 
 
 ## Introduction
@@ -153,3 +151,19 @@ Sinon :
 ----
 
 # Savoir si un partenaire est concerné par une règle d'auto-affectation
+
+### Prérequis
+- Avoir un compte actif sur la plateforme
+- Avoir le rôle Super Admin
+
+### Accès 
+Sur une page partenaire, on peut savoir si un partenaire est concerné par une ou plusieurs règles d'auto-affection : 
+![image](https://github.com/user-attachments/assets/f50c1f19-4a73-4c73-a3c1-c18ced009780)
+
+S'il y en a plusieurs, on a la liste, ce qui permet de savoir si on a des contradictions entre les règles : 
+![image](https://github.com/user-attachments/assets/8c0712ce-5339-4c06-9ad9-b1b1ea877b6a)
+
+A noter qu'une règle archivée n'apparait pas dans cette page !
+
+Si aucune règle d'auto-affectation ne concerne ce partenaire, alors rien n'apparait dans la pagee partenaire : 
+![image](https://github.com/user-attachments/assets/66386426-0ac5-416c-89ef-01ea2994a75b)
