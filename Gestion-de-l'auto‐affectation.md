@@ -3,7 +3,7 @@
 ## Sommaire
 
  1. [Introduction](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#introduction) 
-	 - [Explication des paramètres possibles](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
+	 - [Explication des paramètres possibles](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#explication-des-paramètres-possibles-) 
  2. [Activer l'auto-affectation pour un territoire](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#activer-lauto-affectation-pour-un-territoire)
 	 - [Liste des règles d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
 	 - [Ajouter une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#ajouter-une-règle-dauto-affectation)
@@ -40,14 +40,20 @@ Dans cet exemple (exemple pas réel), si un signalement est créé dans l'Hérau
 --> si au moins un partenaire a été affecté, alors le signalement est validé et un suivi est créé.
 
 
-## Explication des paramètres possibles : 
-- Type de partenaire : il est obligatoire de choisir un type de partenaire existant dans la liste. Il est possible de créer plusieurs règles pour un même type de partenaire, mais il faut vérifier qu'elles ne sont pas en conflit l'une avec l'autre, car ce n'est pas fait automatiquement
--  Profil de déclarant : on peut choisir un des 6 profils (locataire, bailleur_occupant, bailleur, tiers_pro, tiers_particulier, service_secours) ou all (tous les profils), ou tiers ( = bailleur + tiers_pro + tiers_particulier + service_secours) ou occupant ( = locataire + bailleur_occupant)
-
+### Explication des paramètres possibles : 
+Ces premiers champs sont présentés sous forme de liste avec les valeurs possibles : 
+- **Type de partenaire** : il est obligatoire de choisir un type de partenaire existant dans la liste. Il est possible de créer plusieurs règles pour un même type de partenaire, mais il faut vérifier qu'elles ne sont pas en conflit l'une avec l'autre, car ce n'est pas fait automatiquement
+-  **Profil de déclarant** : on peut choisir un des 6 profils (`locataire`, `bailleur_occupant`, `bailleur`, `tiers_pro`, `tiers_particulier`, `service_secours`) ou `all` (tous les profils), ou `tiers` ( = bailleur + tiers_pro + tiers_particulier + service_secours) ou `occupant` ( = locataire + bailleur_occupant)
+- **Parc de logements concerné** : on peut choisir `all` (tous les logements), `prive` (logements du parc privé), `public` (logements du parc public), `non_renseigne` (logements dont le parc n'est pas renseigné)
+- **Allocataire** : on peut choisir `all` (tous les foyers), `oui` (tous les foyers allocataires), `non` (tous les foyers non-allocataires), `caf` (tous les foyers allocataires de la caf), `msa` (tous les foyers allocataires de la msa)
+Les 3 derniers champs sont des champs libres, mais voici ce qu'il faut y inscrire : 
+- **Code insee à inclure** : ce champ permet de matcher le code insee du signalement avec une éventuelle restriction sur les codes insee. Si on met `all`, alors tous les signalements pourront être concernés (sous réserve que les autres paramètres soient ok), si on met `partner_list` alors on restreint pour n'affecter le partenaire que si le signalement a un code insee que le partenaire a aussi, enfin on peut restreindre sur quelques codes insee qu'on renseigne séparés par des virgules
+- **Code insee à exclure** : ce champ est facultatif. Il permet une grande modularité car on peut y rentrer une liste de codes insee séparés par des virgules, et les signalements situés sur les communes de ces codes insee **ne seront pas concernés** par cette règle d'auto-affectation.
+- **IDs partenaire à exclure** : ce champ est facultatif. Il permet une grande modularité car on peut y rentrer une liste d'id de partenaire séparés par des virgules, et les partenaires concernés **ne seront pas affectés automatiquement**.
 
 # Activer l'auto-affectation pour un territoire
-## Liste des règles d'auto-affectation
 
+## Liste des règles d'auto-affectation
 
 ### Prérequis
 - Avoir un compte actif sur la plateforme
