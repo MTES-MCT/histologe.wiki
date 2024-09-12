@@ -121,6 +121,10 @@ scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 
 Vérifier avec l'équipe technique s'il y a des variables d'environnement à ajouter ou à supprimer sur scalingo
 
+### Suivi de la MEP
+Faire un tour sur la plateforme pour vérifier les nouvelles fonctionnalités
+Vérifier s'il y a des erreurs sur Sentry dans les heures qui suivent
+
 ## 🔧 Opération de maintenance
 
 L'activation du mode maintenance peut être nécessaire dans deux contextes : 
