@@ -82,11 +82,12 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Email tiers | L'adresse e-mail du tiers déclarant | Non | Colonne à ajouter
 | Structure tiers | La structure du tiers déclarant | Non
 | Lien avec occupant | Le lien du tiers déclarant avec l'occupant (voisin, proche, pro...) | Non | Intitulé colonne à changer. Intégrer notamment la mention `travailleur social` si la case est cochée
-| Statut de la visite | Le statut de la visite (planifiée, terminée, à planifier...)  | Non
-| Date de visite | La date de visite du logement | Non | Intitulé colonne à changer. Format DD/MM/YYYY
+| Nombre de visites | Le nombre de visites renseignées pour le signalement | Non | Colonne à créer
+| Statut de la dernière visite | Le statut de la visite (planifiée, terminée, à planifier...)  | Non
+| Date de la dernière visite | La date de visite du logement | Non | Intitulé colonne à changer. Format DD/MM/YYYY
 | Occupant présent visite | Si l'occupant était présent pendant la visite ou non | Non
-| Conclusion de la visite | La conclusion de la visite (procédures constatées)  | Non
-| Commentaire de la visite | Le commentaire laissé par l'opérateur, suite à la visite  | Non
+| Ccl. de la dernière visite | La conclusion de la visite (procédures constatées) | Non
+| Comm. de la dernière visite | Le commentaire laissé par l'opérateur, suite à la visite  | Non
 | Dernière MAJ le | La date de la dernière mise à jour du signalement | Non | format DD/MM/YYYY
 | Clôturé le | La date de clôture du signalement | Non | format DD/MM/YYYY
 | Motif de clôture | Le motif de clôture du signalement  | Non
