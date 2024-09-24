@@ -86,7 +86,7 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Nom de la colonne | Détails | Obligatoire | Commentaire |
 | :---- | :--- | :---: | :---
 | ID | l'identifiant du compte | Oui | 
-| Territoire | Num + nom dpt | Oui (SA) | Pas affiché pour le RT
+| Territoire | Num + nom dpt | Oui (SA) | Pas affiché pour le RT, ni dans la page export
 | Email | l'adresse email du compte | Oui | 
 | Nom | le nom de l'agent | Oui |
 | Prénom | le prénom de l'agent | Oui |
