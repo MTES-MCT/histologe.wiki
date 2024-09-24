@@ -23,7 +23,8 @@ La liste des utilisateurs est accessible depuis le BO (/bo/utilisateurs) via le 
 | Territoire | Dropdown liste des territoires classés par numéro de département -> sélection unique | Tous les territoires | Non | Oui
 | Partenaire | Dropdown liste des partenaires classés par ordre alphabétique -> sélection multiple | Tous les partenaires | Oui | Oui
 | Statut du compte | Dropdown sur le statut des comptes : Tous / Activé / Non activé | Tous | Oui | Oui
-
+| Rôle | Dropdown sur le rôle des comptes : Tous / Agent / Admin. partenaire / Resp. territoire / Super Admin | Tous | Oui, sans l'option SA | Oui, avec l'option SA
+ 
 Un lien `Réinitialiser les résultats` est dispo à la suite des champs de recherche.
 
 ![image](https://github.com/user-attachments/assets/cfe6f636-1639-45be-ab53-2d5bf15e49b3)
@@ -35,8 +36,9 @@ Un lien `Réinitialiser les résultats` est dispo à la suite des champs de rech
 - 25 lignes puis pagination
 
 Nombre de résultats affichés au dessus du tableau : _{nombre} utilisateurs_
+
 | Champ | Type de champ | Tri | Resp. territoire | SA 
-| :---- | :--- | :--- | :---: | :---: | :---:
+| :---- | :--- | :--- | :---: | :---: 
 | Territoire | numéro + nom du territoire | Par ordre alphabétique | Non | Oui
 | Utilisateur| Nom et prénom du user | Par ordre alphabétique | Oui | Oui
 | Email | adresse email user | Par ordre alphabétique | Oui | Oui
