@@ -33,6 +33,7 @@
 * [Suivis automatiques](/MTES-MCT/histologe/wiki/Suivis-automatiques)
 * [Visite](/MTES-MCT/histologe/wiki/Visite)
 * [Partenaires](/MTES-MCT/histologe/wiki/Partenaires)
+* [Utilisateurs](/MTES-MCT/histologe/wiki/Liste-des-utilisateurs)
 * [Gestion du profil](/MTES-MCT/histologe/wiki/Gerer-le-profil)
 * [Etiquettes](/MTES-MCT/histologe/wiki/Gestion-des-etiquettes)
 * [Auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation)
