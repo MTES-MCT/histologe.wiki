@@ -116,10 +116,13 @@ Vérifier avec l'équipe technique s'il y a des commandes à jouer.
 ```
 scalingo -a histologe run php bin/console app:nom-commande-a-jouer
 ```
+:warning: penser à le faire aussi sur la démo si nécessaire (la staging normalement ça a du être fait en amont des tests)
 
 ### Variables d'environnement
 
 Vérifier avec l'équipe technique s'il y a des variables d'environnement à ajouter ou à supprimer sur scalingo
+
+:warning: penser à le faire aussi sur la démo (la staging normalement ça a du être fait en amont des tests)
 
 ### Suivi de la MEP
 Faire un tour sur la plateforme pour vérifier les nouvelles fonctionnalités
