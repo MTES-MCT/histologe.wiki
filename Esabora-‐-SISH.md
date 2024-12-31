@@ -219,7 +219,7 @@ Liste des informations envoyés par `SISH_ARRETES_DOSSIER_SAS`
 
 
 ## Rattachement des dossiers
-Il est possible de rattacher un dossier Histologe avec un dossier ARS deja crée
+A partir du logiciel SI-SH, il est possible pour un agent ARS de rattacher un dossier Histologe avec un dossier ARS deja crée.
 
 ## Documentation
 
