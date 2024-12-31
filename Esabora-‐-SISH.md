@@ -217,6 +217,10 @@ Liste des informations envoyés par `SISH_ARRETES_DOSSIER_SAS`
 | Date de l'arrêté de mainlevée |  
 | N° de l'arrêté de mainlevée dans SISH | 
 
+
+## Rattachement des dossiers
+Il est possible de rattacher un dossier Histologe avec un dossier ARS deja crée
+
 ## Documentation
 
 La documentation sur les contrats d'interfaces de chaque web-service se trouve sur le drive : 
