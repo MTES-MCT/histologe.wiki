@@ -10,14 +10,9 @@ Les informations de mise à jour sont disponibles sur [ce lien](https://github.c
 
 Elles sont copiées ci-dessous en cas de perte du lien.
 
-## Copie du 03/08/2023
+## Résumé du 21/01/2025
 
 To upgrade to the latest version of Metabase, you only need to redeploy it, this will retrieve the latest version avaible on [the Metabase buildpack](https://github.com/metabase/metabase-buildpack).
 
-### Updating After Deploying Using Scalingo's Command Line Tool
-
-```
-$ cd metabase-scalingo
-$ git pull origin master
-$ git push scalingo master
-```
+Lancer la commande : 
+`scalingo --app histologe-metabase deploy https://github.com/Scalingo/metabase-scalingo/archive/refs/heads/master.tar.gz `
