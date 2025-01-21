@@ -15,4 +15,5 @@ Elles sont copiées ci-dessous en cas de perte du lien.
 To upgrade to the latest version of Metabase, you only need to redeploy it, this will retrieve the latest version avaible on [the Metabase buildpack](https://github.com/metabase/metabase-buildpack).
 
 Lancer la commande : 
+
 `scalingo --app histologe-metabase deploy https://github.com/Scalingo/metabase-scalingo/archive/refs/heads/master.tar.gz `
