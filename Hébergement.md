@@ -42,7 +42,7 @@ S'il y'a un besoin de fournir une liste exhaustive de plage d'adresses IP, voici
 
 * 217.75.160.0/20 (217.75.160.0-217.75.175.255)
 
-## 📚 Documentation
+### 📚 Documentation
 https://doc.scalingo.com/platform/internals/network
 
 https://docs.outscale.com/en/userguide/OUTSCALE-Public-IPs.html
