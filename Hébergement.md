@@ -48,6 +48,6 @@ https://doc.scalingo.com/platform/internals/network
 https://docs.outscale.com/en/userguide/OUTSCALE-Public-IPs.html
 
 ## 📧 Emails
-Les plages IP de Brevo : améliorer la délivrabilité des emails B2B
+Les plages IP de Brevo pour améliorer la délivrabilité des emails B2B en cas de problème
 
 https://help.brevo.com/hc/fr/articles/208848409--Plages-IP-de-Brevo-am%C3%A9liorer-la-d%C3%A9livrabilit%C3%A9-des-emails-B2B
