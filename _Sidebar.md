@@ -60,6 +60,7 @@
 * [Sauvegardes internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 * [Gestion des incidents de sécurité](https://github.com/MTES-MCT/histologe/wiki/Gestion-des-incidents-de-s%C3%A9curit%C3%A9)
 * [Hébergement](/MTES-MCT/histologe/wiki/H%C3%A9bergement)
+* [Déploiement sites faciles](/MTES-MCT/histologe/wiki/Sites-faciles)
 * [Plateforme de démo](/MTES-MCT/histologe/wiki/Plateforme-de-d%C3%A9mo)
 * [Synchronisation base de données](/MTES-MCT/histologe/wiki/Synchronisation-base-de-données)
 * [Mise à jour des désordres](/MTES-MCT/histologe/wiki/Mise-à-jour-des-désordres)
