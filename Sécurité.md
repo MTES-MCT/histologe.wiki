@@ -3,11 +3,23 @@
 # Organiser une veille régulière des vulnérabilité et des campagnes de compromission
 
 ## Ressources : 
+### Générales
 * CERT-FR (centre gouvernemental français de veille, d’alertes et de  réponses aux attaques informatiques)  [https://www.cert.ssi.gouv.fr/](https://www.cert.ssi.gouv.fr/)
 * ANSSI (Agence nationale de la sécurité des systèmes d'information) [https://cyber.gouv.fr/en-cas-dincident](https://cyber.gouv.fr/en-cas-dincident)
 * CERT-EU (CERT des institutions et agences de l’Union européenne) [https://cert.europa.eu/publications](https://cert.europa.eu/publications/security-advisories/2025)
 * CISA (agence américaine de cyber défense) [https://www.cisa.gov/news-events/cybersecurity-advisories](https://www.cisa.gov/news-events/cybersecurity-advisories) [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
-* Symfony [https://symfony.com/blog/category/security-advisories](https://symfony.com/blog/category/security-advisories)
+* NVD [https://nvd.nist.gov/](https://nvd.nist.gov/)
+* CVE Details [https://www.cvedetails.com/](https://www.cvedetails.com/)
+* Github [https://github.com/advisories](https://github.com/advisories)
+* Owasp Dependency Check [https://owasp.org/www-project-dependency-check/](https://owasp.org/www-project-dependency-check/)
+### Par techno
+* Symfony [https://symfony.com/blog/category/security-advisories](https://symfony.com/blog/category/security-advisories) et [https://github.com/fabpot/local-php-security-checker](https://github.com/fabpot/local-php-security-checker)
+* Doctrine [https://github.com/doctrine/orm/security/advisories](https://github.com/doctrine/orm/security/advisories)
+* VueJS [https://github.com/vuejs/vue/security/advisories](https://github.com/vuejs/vue/security/advisories)
+* NPM [https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm](https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm) Et exécuter `npm audit` [https://docs.npmjs.com/cli/v9/commands/npm-audit](https://docs.npmjs.com/cli/v9/commands/npm-audit)
+* Twig [https://github.com/twigphp/Twig/security/advisories](https://github.com/twigphp/Twig/security/advisories)
+* Typescript [https://github.com/microsoft/TypeScript/security/advisories](https://github.com/microsoft/TypeScript/security/advisories)
+* Snyk [https://security.snyk.io/](https://security.snyk.io/)
 
 
 ## Procédure : 
