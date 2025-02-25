@@ -58,6 +58,7 @@
 * [Déploiement de l'application](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-l'application)
 * [Déploiement de Metabase](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-metabase)
 * [Sauvegardes internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
+* [Sécurité](https://github.com/MTES-MCT/histologe/wiki/S%C3%A9curit%C3%A9)
 * [Gestion des incidents de sécurité](https://github.com/MTES-MCT/histologe/wiki/Gestion-des-incidents-de-s%C3%A9curit%C3%A9)
 * [Hébergement](/MTES-MCT/histologe/wiki/H%C3%A9bergement)
 * [Déploiement sites faciles](/MTES-MCT/histologe/wiki/Sites-faciles)
