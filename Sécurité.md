@@ -23,4 +23,4 @@
 
 
 ## Procédure : 
-La personne en support prend en charge la veille sur ces sites de vulnérabilités au moins 2 fois pendant son sprint de support. Elle met à jour cette page pour augmenter les ressourcecs utiles.
+La personne en support prend en charge la veille sur ces sites de vulnérabilités au moins 2 fois pendant son sprint de support. Elle met à jour cette page pour augmenter les ressources utiles.
