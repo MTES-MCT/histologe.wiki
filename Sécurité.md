@@ -2,6 +2,8 @@
 
 # Organiser une veille régulière des vulnérabilité et des campagnes de compromission
 
+https://github.com/MTES-MCT/histologe/blob/main/docs/SECURITY.md#abonnement-%C3%A0-des-flux-dinformations-sur-la-s%C3%A9curit%C3%A9
+
 ## Ressources : 
 ### Générales
 * CERT-FR (centre gouvernemental français de veille, d’alertes et de  réponses aux attaques informatiques)  [https://www.cert.ssi.gouv.fr/](https://www.cert.ssi.gouv.fr/)
