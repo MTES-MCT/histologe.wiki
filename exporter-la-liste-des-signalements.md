@@ -91,6 +91,7 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Dernière MAJ le | La date de la dernière mise à jour du signalement | Non | format DD/MM/YYYY
 | Clôturé le | La date de clôture du signalement | Non | format DD/MM/YYYY
 | Motif de clôture | Le motif de clôture du signalement  | Non
+| Comm. de clôture | Le commentaire laissé à la clôture du signalement  | Non | Echapper le texte
 | Géolocalisation | Les coordonnées GPS du logement | Non
 
 ### Email export
