@@ -82,4 +82,5 @@ Le responsable de territoire accède au signalement et clique sur **clôturer po
 <br>Le responsable de territoire peut rouvrir le signalement pour tous les partenaires
 
 ## 6. Schéma du parcours d'un signalement et de ses affectations :
-![image](https://github.com/user-attachments/assets/b8baccd1-3c54-48d4-ab31-d025a4b83430)
+![image](https://github.com/user-attachments/assets/a6b58294-ac58-4968-8539-1ea46500e9f5)
+
