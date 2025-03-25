@@ -81,5 +81,5 @@ Le responsable de territoire accède au signalement et clique sur **clôturer po
 <br>Le statut du signalement change en _fermé_
 <br>Le responsable de territoire peut rouvrir le signalement pour tous les partenaires
 
-## 6. Schéma des statuts des signalements et des affectations :
+## 6. Schéma du parcours d'un signalement et de ses affectations :
 ![image](https://github.com/user-attachments/assets/b8baccd1-3c54-48d4-ab31-d025a4b83430)
