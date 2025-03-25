@@ -67,7 +67,7 @@ Pour ajouter un document à un suivi, il faut que le document soit préalablemen
     7. Logement vendu
     8. Autre
 1. Le signalement est clôturé pour le partenaire.
-1. L'affectation passe à _fermée_ pour ce partenaire.
+1. L'affectation passe à _fermé_ pour ce partenaire.
 1. Il est possible de rouvrir le signalement.
 
 ### Rouvrir un signalement
