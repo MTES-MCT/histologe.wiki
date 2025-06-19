@@ -26,3 +26,13 @@ https://github.com/MTES-MCT/histologe/blob/main/docs/SECURITY.md#abonnement-%C3%
 
 ## Procédure : 
 La personne en support prend en charge la veille sur ces sites de vulnérabilités au moins 2 fois pendant son sprint de support. Elle met à jour cette page pour augmenter les ressources utiles.
+
+## Evenements
+
+### Exercice 26 mai 2025
+Une partie de l'équipe a tué un environnement de preprod (ajout d'utilisateur malveillant, perte de base de données, modifications de configuration).
+Une autre partie de l'équipe a pris le temps de réparer et remettre en route.
+* Date de début : 2025-05-26 16:09
+* Date de fin : 2025-05-26 17:39
+* Durée totale : 90 minutes
+Post-mortem : https://docs.google.com/document/d/1CMpDo7ro4z8ODn2Z2_iPzypa9L2khCPzngAgtLKUtVo/edit?tab=t.0
