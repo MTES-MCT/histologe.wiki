@@ -6,7 +6,7 @@
 
 Créer un compte responsable territoire directement depuis le BO afin de rendre les tests plus concrets et donner de l'autonomie aux utilisateurs d'API.
 
-## Création utilisateur API 
+## 🛠️ Création utilisateur API 
 
 🛠️ Exemple d’utilisation
 
