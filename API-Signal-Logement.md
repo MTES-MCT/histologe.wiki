@@ -9,7 +9,8 @@ Créer un compte responsable territoire directement depuis le BO afin de rendre 
 ## Création utilisateur API 
 
 🛠️ Exemple d’utilisation
-Avant de lancer la commande, identifie l’identifiant (id) du partenaire auquel l’utilisateur API sera rattaché.
+
+Avant de lancer la commande, identifier l’identifiant (id) du partenaire auquel l’utilisateur API sera rattaché.
 ```
 scalingo -a histologe-demo run php bin/console app:create-api-partner-users \
   --api_email=api-974-epci02@signal-logement.fr \
