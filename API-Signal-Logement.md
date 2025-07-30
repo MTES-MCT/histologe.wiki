@@ -8,7 +8,7 @@ Créer un compte responsable territoire directement depuis le BO afin de rendre 
 
 ## 🛠️ Création utilisateur API 
 
-🛠️ Exemple d’utilisation
+### 🛠️ Exemple d’utilisation
 
 Avant de lancer la commande, identifier l’identifiant (id) du partenaire auquel l’utilisateur API sera rattaché.
 ```
@@ -17,7 +17,7 @@ scalingo -a histologe-demo run php bin/console app:create-api-partner-users \
   --partner_id=4131
 ```
 
-🛠️ Exemple avec création d’un partenaire et d’un utilisateur BO (environnement de test uniquement)
+### 🛠️ Exemple avec création d’un partenaire et d’un utilisateur BO (environnement de test uniquement)
 ```
 php bin/console app:create-api-partner-users \
   --api_email=api-test@signal-logement.fr \
@@ -34,7 +34,7 @@ Option | Obligatoire | Description
 `--partner_name` | ❌ Optionnel | Nom du nouveau partenaire à créer sur le territoire donné par `--zip`.
 `--bo_email` | ❌ Optionnel | Email agent du compte back-office rattaché au partenaire. Utilisé pour les tests en environnement non production.
 
-🧪 Comportement
+### 🧪 Comportement
 
 * Si `--partner_id` est fourni, la commande crée uniquement un utilisateur API rattaché au partenaire.
 * Si `--zip`, `--partner_name` et `--bo_email` sont fournis dans un environnement autre que la production, la commande : 
