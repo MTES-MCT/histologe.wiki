@@ -28,6 +28,11 @@ php bin/console app:create-api-partner-users \
   --bo_email=bo-test@signal-logement.fr
 ```
 
+```
+ [OK] API account was created for api-test@signal-logement.fr with password xxxxxxxxxxxxxxxxx
+```
+
+
 Option | Obligatoire | Description
 -- | -- | --
 `--api_email` | ✅ Oui | Email du compte API à créer. Il servira pour s’authentifier aux routes protégées de l’API. Doit être une adresse valide et unique.
@@ -36,6 +41,19 @@ Option | Obligatoire | Description
 `--partner_name` | ❌ Optionnel | Nom du nouveau partenaire à créer sur le territoire donné par `--zip`.
 `--bo_email` | ❌ Optionnel | Email agent du compte back-office rattaché au partenaire. Utilisé pour les tests en environnement non production.
 
+### ⚠️ Sécurité
+
+Générer un lien sécurisé sur https://vaultwarden.incubateur.net afin de partager le mot de passe  
+
+1. Aller sur https://vaultwarden.incubateur.net/#/sends
+2. Cliquer sur **Nouveau Send** en donnant un nom lisible pour identifier le partage.
+3. Cocher **Texte** pour puis coller **le mot de passe** généré depuis la console.
+4. Cocher la case **Lors de l'accès à ce Send, masquer le texte par défaut**
+5. Définisser les options suivantes :  
+   * **Date de suppression**
+   * **Date d’expiration**
+   * **Nombre maximum d’accès**
+
 ### 🧪 Comportement
 
 * Si `--partner_id` est fourni, la commande crée uniquement un utilisateur API rattaché au partenaire.
@@ -43,5 +61,3 @@ Option | Obligatoire | Description
   * Crée un nouveau partenaire.
   * Crée un utilisateur BO associé au partenaire.
   * Crée un utilisateur API pour ce même partenaire.
-
-
