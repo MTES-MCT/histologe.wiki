@@ -50,9 +50,9 @@ Générer un lien sécurisé sur https://vaultwarden.incubateur.net afin de part
 3. Cocher **Texte** pour puis coller **le mot de passe** généré depuis la console.
 4. Cocher la case **Lors de l'accès à ce Send, masquer le texte par défaut**
 5. Définisser les options suivantes :  
-   * **Date de suppression**
-   * **Date d’expiration**
-   * **Nombre maximum d’accès**
+   * **Date de suppression** _(valeur : 1 semaine après la date de création)_
+   * **Date d’expiration (optionnel)** _(ex: 48h, privilégier un partage entre lundi et jeudi)_
+   * **Nombre maximum d’accès (optionnel)** _(ex : 1, si 1 ne mettre personne en copie)_
 
 ### 🧪 Comportement
 
