@@ -6,6 +6,8 @@
 
 Créer un compte responsable territoire directement depuis le BO afin de rendre les tests plus concrets et donner de l'autonomie aux utilisateurs d'API.
 
+Les mots de passe devront être partagé par le service https://vaultwarden.incubateur.net/ porté la dinum
+
 ## 🛠️ Création utilisateur API 
 
 ### 🛠️ Exemple d’utilisation
@@ -41,3 +43,5 @@ Option | Obligatoire | Description
   * Crée un nouveau partenaire.
   * Crée un utilisateur BO associé au partenaire.
   * Crée un utilisateur API pour ce même partenaire.
+
+
