@@ -139,6 +139,13 @@ $ scalingo -a histologe run php bin/console app:import-grid-affectation 07
 > Merci de saisir les identifiants des nouveaux partenaires ARS du territoire
 
 
+
+
+> [!WARNING]
+> Désactiver la grille de visite par défaut sur le territoire
+
+
+
 ## Ouverture du territoire confirmée
 Une fois l'opération terminé, tous les utilisateurs du territoire reçoivent un e-mail d'invitation d'activation de compte.
 
