@@ -16,7 +16,7 @@ Les messages continueront à s’accumuler dans la file sans être traités.
 
 Une fois le déploiement terminé, redémarrez le worker pour reprendre le traitement normal des messages : 
 
-1. Aller sur l'application de prod
+1. Aller sur l'application de prod sur le tableau de bord scalingo
 2. Se rendre sur l'onglet _Ressources_
 3. Sur le container worker, stopper ou démarrer le container 
 <img width="351" height="162" alt="image" src="https://github.com/user-attachments/assets/3aa947a9-65a0-4b82-94c7-ef56fbf7a123" />
