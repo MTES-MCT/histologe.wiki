@@ -2,7 +2,21 @@
 Scalingo est utilisé pour gérer les déploiements Histologe
 
 ### 💡Prérequis
+#### 📝 Droits
 Pour pouvoir faire un déploiement, vous devez au préalable être rajouté dans l'organisation github et scalingo par un membre de l'équipe.
+
+#### 🚨 Gestion du worker pendant le déploiement 🚨
+_Exemple d'erreur au déploiement d'une tache asynchrone_
+
+<img width="711" height="269" alt="image" src="https://github.com/user-attachments/assets/e28d6742-748c-4fca-8dd4-3a2a06abfa4a" />
+
+Afin d’éviter toute erreur de traitement du worker pendant le déploiement, il est nécessaire de stopper temporairement le worker.
+
+Les messages continueront à s’accumuler dans la file sans être traités.
+
+Une fois le déploiement terminé, redémarrez le worker pour reprendre le traitement normal des messages.
+
+
 
 ### ⚙️ Staging
 Le projet est automatiquement déployé lorsqu'une pull request est mergée sur la branche **develop** et **l'intégration continue est validée**.
