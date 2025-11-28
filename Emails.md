@@ -72,8 +72,7 @@ Si **une adresse mail générique est renseignée** pour le partenaire, on appli
 
 Si **aucune adresse mail générique n'est renseignée** pour le partenaire, on applique la règle : _il faut obligatoirement qu'au moins 1 compte utilisateur du partenaire accepte de recevoir les emails_
 
-Les notifications envoyés à l'email générique sont le suivantes : 
-Récap des notif existante sur le mail générique : 
+**Les notifications envoyés à l'email générique sont le suivantes : **
 - Nouvelle affectation sur le partenaire (sauf si l'affectation est crée par un agent de ce même partenaire)
 - Cloture pour tous d'un signalement sur lequel le partenaire a une affectation (sauf si la cloture du signalement est effectué par un agent de ce mêm partenaire)
 - Création d'un suivi sur le signalement sur lequel le partenaire est affecté (affectation en attente ou accepté) (sauf si le suivi est fait par un agent de ce même partenaire)
