@@ -12,9 +12,10 @@ Une commande permet de faire un import d'une liste de signalement rempli saisie 
 
 ##### Profil déclarant
 En attendant d'autres colonnes qui permettraient d'être plus précis, voici la décision actuelle (PR https://github.com/MTES-MCT/histologe/pull/5067) :
-Si la colonne "Déclarant est l occupant?" est à "O", alors le profil déclarant est LOCATAIRE.
-Si la colonne "lien entre declarant et occupant" est "pro", alors le profil déclarant est TIERS_PRO.
-Sinon, le profil déclarant est TIERS PARTICULIER.
+
+* Si la colonne "Déclarant est l occupant?" est à "O", alors le profil déclarant est LOCATAIRE.
+* Si la colonne "lien entre declarant et occupant" est "pro", alors le profil déclarant est TIERS_PRO.
+* Sinon, le profil déclarant est TIERS PARTICULIER.
 
 ### Pré-requis
 
