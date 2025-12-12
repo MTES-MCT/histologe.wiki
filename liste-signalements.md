@@ -152,3 +152,23 @@ Les résultats sont affichés sous forme de carte. Chaque carte contient différ
 
 ![Image](https://github.com/user-attachments/assets/12128737-6306-4455-ad88-8eda3a709b8f)
 
+
+## Sauvegarder des recherches
+
+Retour récurrent : pouvoir sauvegarder des filtres sur la liste de signalements
+Les RT font souvent la même requête et ils aimeraient pouvoir la sauvegarder pour se simplifier le travail
+
+Fonctionnalité dispo pour tous les rôles.
+On peut sauvegarder jusqu'à 5 recherches.
+
+Un bouton "Sauvegarder ma recherche" est disponible à côté du bouton "Réinitialiser"
+<img width="1550" height="772" alt="image" src="https://github.com/user-attachments/assets/7fec4d60-4713-484a-8e3f-244116002ee3" />
+
+Quand on clique dessus, une modale s'ouvre avec les filtres sélectionnés récapitulés, et l'utilisateur peut donner un nom à sa recherche : 
+<img width="1550" height="772" alt="image" src="https://github.com/user-attachments/assets/618457b1-dbcc-44ae-a0cc-189a5877ec4c" />
+
+Une liste déroulante permet de sélectionner une des recherches sauvegardées : 
+<img width="1550" height="772" alt="image" src="https://github.com/user-attachments/assets/92d5e491-0cd3-4375-8e02-71077153afb6" />
+
+Un bouton de paramétrage permet de renommer ou de supprimer une recherche : 
+<img width="1550" height="772" alt="image" src="https://github.com/user-attachments/assets/142dae0c-1de0-4af9-914b-6a6edaa66945" />
