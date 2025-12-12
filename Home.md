@@ -22,6 +22,9 @@
 * [Calcul seuil non décence](/MTES-MCT/histologe/wiki/Non-Decence---Calcul)
 * [Gérer les signalements NDE](/MTES-MCT/histologe/wiki/Gestion-NDE/)
 
+### 💼 Front-office
+* [Page de suivi Usager](/MTES-MCT/histologe/wiki/Suivi-usager)
+
 ### 💼 Back-office
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
 * [Liste des signalements](/MTES-MCT/histologe/wiki/liste-signalements)
