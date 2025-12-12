@@ -1,24 +1,5 @@
 # Tableau de bord V2
 
-## Contexte
-Suite aux entretiens utilisateurs et différents retours, plusieurs **irritants** sont apparus concernant le dashboard : 
-- Il est peu utilisé
-- Il n'est pas clair
-- Il n'est pas pertinent
-
-Plusieurs **objectifs** ont été définis pour faire du tableau de bord un véritable outil de suivi : 
-- Augmenter l'utilisation du tableau de bord
-- Accéder simplement aux dossiers où une action est attendue
-- Mettre en avant l'avancement de dossiers
-
-Ainsi, le tableau de bord a été entièrement repensé pour répondre aux besoins des utilisateurs (agents et RT) en répondant aux principes suivants : 
-- Une présentation adaptée au rôle de l’utilisateur (RT ou agent)
-- Une séparation par onglet pour plus de clarté
-- Un accès direct aux dossiers
-- Les dossiers demandant de l’attention sont mis en avant
-- Une meilleure utilisation du système de relance auto
-- Prépare le terrain pour l’intégration des actions sur les dossiers
-
 ### Ressources
 - [Prototype RT](https://xd.adobe.com/view/a0e0e405-170d-4206-a702-ef1bd1dfa1c9-f5b3/specs/)
 - [Picto DSFR en svg](https://drive.google.com/drive/u/0/folders/18q2rOlLm-HhRxJBbiCwdA4SYAqZahIck) 
