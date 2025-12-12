@@ -46,8 +46,8 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Description | le message laissé par l'usager au dépôt du signalement, décrivant la situation | Oui | Echapper le texte
 | Type déclarant | le type de déclarant (occupant, tiers, propriétaire occupant, services de secours...) |  Oui | Valeurs possibles : occupant / tiers / propriétaire occupant / tiers particulier / tiers pro / services de secours
 | Nom occupant | le nom de l'occupant du logement |  Oui | 
-| Prénom occupant | le prénom de l'occupant du logement |  Oui | Intitulé colonne à changer
-| Tél. occupant | le numéro de téléphone de l'occupant |  Oui | Intitulé colonne à changer | Format +33606060606
+| Prénom occupant | le prénom de l'occupant du logement |  Oui | 
+| Tél. occupant | le numéro de téléphone de l'occupant |  Oui | Format +33606060606
 | Téléphone sec. | Numéro de téléphone secondaire de l'occupant du logement |  Non | Format +33606060606
 | Email occupant | l'adresse email de l'occupant | Oui | Intitulé colonne à changer
 | Adresse | l'adresse postale du logement | Oui | 
