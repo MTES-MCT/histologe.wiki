@@ -8,7 +8,7 @@
 
 **Principes généraux** : 
 - Le tableau de bord est séparé en onglets, variant en fonction du rôle et des droits de l'utilisateur actif
-- Sur chaque onglet, un compteur indique le nombre de dossiers trouvés
+- Sur chaque onglet, un compteur indique le nombre de dossiers trouvés (il y a un cache de 5 minutes sur ces compteurs)
 - Au sein des onglets, les contenus sont séparés en section 
    - une section correspond à une liste de dossiers répondant à une règle
    - on affiche 5 dossiers par section puis un lien renvoyant vers la liste des signalements filtrée selon les conditions de la section
@@ -240,6 +240,7 @@ Regroupe les messages usagers spontanés, c'est-à-dire les messages usagers qui
 #####  `RT` - `SA`  
 Pas dispo pour les agents. 
 Quand l’usager envoie un dernier message après la clôture du dossier (pour rappel l'usager a 30 jours après la clôture pour envoyer un message).
+:warning: Ces messages remontent tant qu'il existe une notification non-lue pour l'utilisateur connecté sur ce suivi. Si la notification est lue, ou si elle n'existe plus, le message n'apparait pas. (note : les notifications sont supprimées au bout de 30 jours)
 - Picto DSFR >  Leisure > community
 - Tri : 
     - `Message le plus ancien` (de la plus ancienne à la plus récente) = tri par défaut
@@ -307,3 +308,22 @@ Pour le rôle agent :
 | :---- | :---- | :---- | :---- | :----
 | Sous forme de label : nombre de jours (si > 365 = couleur rouge / si entre 181 et 365 jours = couleur orange / si entre 91 et 180 jours = couleur jaune / si entre 60 et 90 jours = couleur verte) | Ref du dossier + nom prénom + adresse du logement | Type d'action + sa date DD/MM/YYYY | Nom prénom de l'utilisateur + nom du partenaire | Bouton icône renvoyant vers le dossier
 
+
+## Onglet Activité récente
+
+<img src="https://github.com/user-attachments/assets/778761ff-f905-4efa-957c-afab025edb78" />
+
+###  Liste Activité récente
+#### `Agent` - `Admin partenaire` - `RT` - `SA`
+- Liste les 10 derniers dossiers sur laquelle une activité a été effectuée par un autre utilisateur que l'utilisateur en cours.
+- Titre de l'onglet `Activité récente`
+- Texte intro `Retrouvez les dossiers sur lesquels une action a été récemment effectuée.`
+- Classée du plus récent au plus ancien
+- Picto DSFR > Documents > Conclusion
+- En dessous de la liste, on met un lien renvoyant vers la liste des signalements filtrée selon les conditions de la section
+- Pas de compteur sur l'en-tête de l'onglet 
+
+**Colonnes** 
+| Action faite le | Référence | Type d'action | Action faite par | Bouton
+| :---- | :---- | :---- | :---- | :---- 
+|  Date DD/MM/YYYY et heure HH:MM | Référence, nom prénom et adresse du dossier + Statut du signalement avec pastille | type d'action | Nom prénom de l'utilisateur + nom du partenaire | Bouton icône renvoyant vers le dossier
