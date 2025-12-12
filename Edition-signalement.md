@@ -43,17 +43,35 @@ Prérequis :
 - Création d'un [suivi automatique](/MTES-MCT/histologe/wiki/Suivis-automatiques#suivis-%C3%A9dition-signalement)
 
 ### Coordonnées du tiers déclarant
-#### Flow
+
+#### SI il y a déjà un tiers déclarant
+
+##### Flow
 1. Accéder au signalement
 2. Dans le bloc "coordonnées tiers", cliquer sur le bouton "Modifier"
 3. Accéder à la modale
 4. Renseigner les informations
 5. Cliquer sur "Valider"
 
-#### Conséquences
+##### Conséquences
 - Retour sur la page signalement avec success message `Les coordonnées du tiers déclarant ont bien été modifiées`
 - Affichage des nouvelles info dans le bloc
 - Création d'un [suivi automatique](/MTES-MCT/histologe/wiki/Suivis-automatiques#suivis-%C3%A9dition-signalement)
+
+#### SI il n'y a aucun tiers déclarant
+
+##### Flow
+1. Accéder au signalement
+2. Dans le bloc "Coordonnées du tiers déclarant", cliquer sur le bouton "Inviter un tiers sur le dossier"
+3. Accéder à la modale
+4. Renseigner les informations (Nom, Prénom, E-mail, Téléphone facultatif)
+5. Cliquer sur "Valider"
+
+##### Conséquences
+- Retour sur la page signalement avec success message `Le tiers aidant a bien été invité.`
+- Affichage des nouvelles info dans le bloc
+- Création d'un [suivi automatique](/MTES-MCT/histologe/wiki/Suivis-automatiques#suivis-%C3%A9dition-signalement)
+- Le tiers aidant reçoit une invitation par mail. Il doit valider les CGU avant d'accéder au signalement.
 
 ### Coordonnées du bailleur
 #### Flow
