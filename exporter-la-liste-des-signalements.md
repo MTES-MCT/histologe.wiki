@@ -49,7 +49,7 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Prénom occupant | le prénom de l'occupant du logement |  Oui | 
 | Tél. occupant | le numéro de téléphone de l'occupant |  Oui | Format +33606060606
 | Téléphone sec. | Numéro de téléphone secondaire de l'occupant du logement |  Non | Format +33606060606
-| Email occupant | l'adresse email de l'occupant | Oui | Intitulé colonne à changer
+| Email occupant | l'adresse email de l'occupant | Oui | 
 | Adresse | l'adresse postale du logement | Oui | 
 | Code postal | le code postal du logement | Oui |
 | Commune | la commune du logement | Oui |
