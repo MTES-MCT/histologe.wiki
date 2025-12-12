@@ -6,7 +6,15 @@ Merci de prendre en compte le dernier sur les derniers signalements importés: 1
 https://github.com/MTES-MCT/histologe/issues/761
 
 ### Description
-Une commande permet de faire un import d'une liste de signalement rempli saisie dans une feuille excel. Ces derniers seront tagués comme étant importés. 
+Une commande permet de faire un import d'une liste de signalement rempli saisie dans une feuille excel. Ces derniers seront tagués comme étant importés.
+
+#### Données automatisées
+
+##### Profil déclarant
+En attendant d'autres colonnes qui permettraient d'être plus précis, voici la décision actuelle (PR https://github.com/MTES-MCT/histologe/pull/5067) :
+Si la colonne "Déclarant est l occupant?" est à "O", alors le profil déclarant est LOCATAIRE.
+Si la colonne "lien entre declarant et occupant" est "pro", alors le profil déclarant est TIERS_PRO.
+Sinon, le profil déclarant est TIERS PARTICULIER.
 
 ### Pré-requis
 
