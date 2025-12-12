@@ -21,8 +21,7 @@
 
 
 ## Onglet Accueil
-
-![Image](https://github.com/user-attachments/assets/cd543aa3-3fee-4fda-81f5-e4b38d774f0f)
+<img width="931" height="943" alt="image" src="https://github.com/user-attachments/assets/729ce6df-5c1e-49ea-bddc-095d9bcd7402" />
 
 ###  Liste Vos dernières actions 
 #### `Agent` - `RT` - `SA`
@@ -39,10 +38,18 @@
 ### Widgets administrer mon territoire
 #### `RT` - `SA`
 NB : pour le SA modifier le titre en `Administrer les territoires`
+- Injonctions bailleur (parc privé) : 
+    - Titre :  Injonctions bailleur (parc privé)
+    - Label : X injonctions (x = le nombre de signalements en injonction bailleur) couleur bleu info
+    - Lien vers la liste des signalements en cours d'injonctions
 - Comptes bientôt archivés : [Carte](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/carte) horizontale avec picto DSFR > System > warning
     - Titre :  Comptes bientôt archivés
     - Label : X comptes (x = le nombre de compte qui va être bientôt archivés) couleur orange warning
     - Lien vers la liste des comptes inactifs
+- Agents avec un problème d'e-mail : 
+    - Titre :  Agents avec un problème d'e-mail
+    - Label : X agent (x = le nombre d'agent qui ont des soucis à recevoir les e-mails) couleur orange warning
+    - Lien vers la liste des utilisateurs avec le filtre "problème d'adresse e-mail" actif
 - Partenaires non notifiables : [Carte](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/carte) horizontale avec picto DSFR > System > notification
     - Titre :  Partenaires non notifiables
     - Label : X Partenaires (x = le nombre de partenaires qui ne reçoit pas d'email) couleur bleu info
@@ -109,7 +116,7 @@ Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire FO.
 | :---- | :---- | :---- | :---- | :---- |
 | Label avec le type de profil du déclarant, couleur **yellow-tournesol-950**  | Ref du dossier + nom prénom + adresse du logement | Date de dépôt DD/MM/YYYY | Label bleu info indiqué `Public` si parc social, `Privé` si non et `Non renseigné` si ne sait pas |Bouton icône renvoyant vers le dossier
 
-### Dossiers déposés depuis le formulaire usager
+### Dossiers déposés depuis le formulaire pro
 #####  `RT` - `SA`
 Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire pro (BO).
 - Picto DSFR > Documents > document
