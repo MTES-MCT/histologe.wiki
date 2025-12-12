@@ -1,0 +1,81 @@
+## Contexte
+
+Afin d'accélérer les résolutions de désordres, et éviter les procédures standard, nous lançons une expérience qui consiste à mettre le bailleur et le locataire en résolution amiable, en aidant le locataire avec un courrier et un e-mail officiels à destination du bailleur.
+
+L'expérience est lancée uniquement sur certains territoires.
+
+## Fonctionnement
+
+### Formulaire
+
+Au cours du formulaire, on propose aux locataires de passer par la démarche accélérée pour résoudre ses soucis.
+
+#### Eligibilité
+
+- Le territoire a accepté de lancer l'expérimentation
+- Le déclarant est le locataire
+- Le logement est sur le parc privé
+- Le bailleur a déjà été prévenu
+- Il n'y a aucun désordre dangereux pour la santé ou la sécurité de l'occupant
+
+#### Changement de parcours
+
+Après la saisie des informations du bailleur, on propose à l'usager de passer par la démarche accélérée.
+Si il accepte, il doit saisir au moins une adresse e-mail ou une adresse postale.
+
+A la fin du formulaire, après validation, on lui confirme qu'il est éligible ou non.
+
+#### Conséquences si le signalement est éligible
+
+Le signalement a un nouveau statut : INJONCTION_BAILLEUR.
+
+Une référence temporaire est créée, elle ne sert que pour la durée de l'injonction.
+
+Les agents ne sont pas prévenus. Mais les RT ont accès au signalement avec une page spécifique.
+
+Si on dispose de l'e-mail du bailleur : un mail est envoyé au bailleur avec les informations concernant le signalement + un courrier officiel en pièce jointe.
+
+Si on dispose de l'adresse postale du bailleur : le courrier officiel lui est envoyé par voie postale.
+
+Le locataire reçoit l'accès à sa fiche suivi, sans lien de suivi direct.
+
+### Espace bailleur
+
+#### Connexion
+
+Le bailleur doit saisir la référence du dossier ainsi qu'un code de 16 caractères alpha-numériques (groupes de 4, séparés par des tirets).
+
+Les informations saisies ne sont pas sensibles à la casse.
+
+#### Informations affichées au bailleur
+
+- Civilité, prénom, nom de l'occupant
+- Désordres déclarés
+- Documents liés au dossier
+- Coordonnées du bailleur
+- Informations en fonction de sa réponse (voir ci-dessous)
+
+#### Actions possibles
+
+- Quelle réponse apportez-vous au locataire ?
+  - Oui, je m'engage à réaliser les travaux nécessaires
+  - Oui, je m'engage à réaliser les travaux nécessaires et j'ai besoin d'un accompagnement
+  - Non, je conteste les désordres déclarés et ne m'engage pas à réaliser de travaux
+
+Si pas de nouvelles au bout de 3 semaines : on passe en statut NEED_VALIDATION (procédure classique)
+
+Si réponse Non : on passe en statut NEED_VALIDATION
+
+Si Oui : le signalement reste dans ce statut. On demande des nouvelles à l'usager de manière régulière.
+
+Si Oui avec aide : le signalement reste dans ce statut. Des partenaires aux compétences spécifiques (AIDE_BAILLEUR) sont affectés automatiquement au dossier.
+
+Si Oui ou Oui avec aide : un contrat d'engagement est rédigé au nom du bailleur pour lui rappeler son engagement.
+
+Quoiqu'il arrive : le bailleur et le locataire peuvent arrêter la procédure à tout moment.
+
+### BO
+
+Une nouvelle page permet aux RT d'accéder à l'ensemble des dossiers en cours de démarche accélérée.
+
+Un widget affiche le nombre de dossiers qui sont au statut INJONCTION_BAILLEUR, peu importe l'avancée.
