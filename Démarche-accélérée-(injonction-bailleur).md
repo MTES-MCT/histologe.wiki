@@ -68,7 +68,7 @@ Si réponse Non : on passe en statut NEED_VALIDATION
 
 Si Oui : le signalement reste dans ce statut. On demande des nouvelles à l'usager de manière régulière.
 
-Si Oui avec aide : le signalement reste dans ce statut. Des partenaires aux compétences spécifiques (AIDE_BAILLEUR) sont affectés automatiquement au dossier.
+Si Oui avec aide : le signalement reste dans ce statut. Des partenaires aux compétences spécifiques (AIDE_BAILLEURS) sont affectés automatiquement au dossier.
 
 Si Oui ou Oui avec aide : un contrat d'engagement est rédigé au nom du bailleur pour lui rappeler son engagement.
 
@@ -76,6 +76,16 @@ Quoiqu'il arrive : le bailleur et le locataire peuvent arrêter la procédure à
 
 ### BO
 
-Une nouvelle page permet aux RT d'accéder à l'ensemble des dossiers en cours de démarche accélérée.
-
+#### Dashboard
 Un widget affiche le nombre de dossiers qui sont au statut INJONCTION_BAILLEUR, peu importe l'avancée.
+
+#### Listing
+Une nouvelle page permet d'accéder à l'ensemble des dossiers en cours de démarche accélérée. Accès limité aux RT et aux partenaires ayant la compétence AIDE_BAILLEURS.
+
+#### Fiche signalement
+Seuls les partenaires ayant la compétence AIDE_BAILLEURS peuvent être affectés.
+
+Ces partenaires et les RT peuvent :
+- changer les affectations
+- ajouter un suivi
+- ajouter, supprimer des fichiers
