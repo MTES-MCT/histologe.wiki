@@ -171,4 +171,4 @@ Une liste déroulante permet de sélectionner une des recherches sauvegardées :
 <img width="1550" height="772" alt="image" src="https://github.com/user-attachments/assets/92d5e491-0cd3-4375-8e02-71077153afb6" />
 
 Un bouton de paramétrage permet de renommer ou de supprimer une recherche : 
-<img width="1550" height="772" alt="image" src="https://github.com/user-attachments/assets/142dae0c-1de0-4af9-914b-6a6edaa66945" />
+![image](https://github.com/user-attachments/assets/142dae0c-1de0-4af9-914b-6a6edaa66945)
