@@ -17,7 +17,7 @@ Le filtre Zones permet d'afficher sur la carte les zones définies par les RT da
 
 
 ## Affichage des dossiers
-- Icône cliquable, différente en fonction du statut du dossier
+- Icône cliquable, différente en fonction du statut du dossier (cf. [#4371](https://github.com/MTES-MCT/histologe/issues/4371))
 - Au clic, on affiche une carte résumé du dossier contenant : 
    - La référence cliquable (renvoie vers le dossier)
    - Le statut du dossier
