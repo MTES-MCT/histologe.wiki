@@ -13,7 +13,7 @@ Regroupement des dossiers à une adresse proche en fonction du niveau de zoom de
 Sont disponibles les mêmes filtres que ceux de la liste des signalements (/bo/signalements/)
 Le filtre Zones permet d'afficher sur la carte les zones définies par les RT dans les Zones du territoire (/bo/gerer-territoire/zone/)
 
-<img width="1999" height="787" alt="image" src="https://github.com/user-attachments/assets/9e7f6a80-a51f-42c9-ac08-abdec97c077f" />
+<img alt="image" src="https://github.com/user-attachments/assets/9e7f6a80-a51f-42c9-ac08-abdec97c077f" />
 
 
 ## Affichage des dossiers
