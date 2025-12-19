@@ -25,7 +25,6 @@
 ### 💼 Front-office
 * [Page de suivi Usager](/MTES-MCT/histologe/wiki/Suivi-usager)
 * [Démarche accélérée / Injonction bailleur](/MTES-MCT/histologe/wiki/Démarche-accélérée-(injonction-bailleur))
-* [Formulaire usager](/MTES-MCT/histologe/wiki/Formulaire-usager)
 
 ### 💼 Back-office
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
