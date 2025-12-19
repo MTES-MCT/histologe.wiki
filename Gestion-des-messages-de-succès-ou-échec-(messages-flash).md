@@ -101,31 +101,89 @@ return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
 ⚠️ Si le contenu html rechargé contient des éléments donnant lieu a des interaction javascript il faut bien penser a ce que leur interraction soit géré via la délégation d'événements afin que les interactions continuent a fonctionner aprés la mise a jour sans rechargement de la page. Voir un cas concret dans l'exemple suivant.
 
 ## Message suite à la suppression d'un élément dans une liste filtrée et paginée : 
-Exemple : Suppression d'une étiquette
+Exemple : Suppression d'une document type
 
-Comme toujours la modale doit être englobé dans un `<div data-ajax-form>` afin qu'elle soit soumise en ajax
+Comme toujours la modale d'action doit être englobé dans un `<div data-ajax-form>` et contenir une formulaire afin qu'elle soit soumise en ajax
 
 Ensuite on effectue un travail préparatoire pour séparer en template distincts les parties de la page contenant les données qui vont changer suite à notre action.
-Ici il s'agit de `back/tags/_title-list-results.html.twig` et `back/tags/_table-list-results.html.twig` on les englobe dans un id css que l'on pourra ciblé.
+Ici il s'agit de `back/admin-territory-files/_title-list-results.html.twig` et `back/admin-territory-files/_table-list-results.html.twig` on les englobe dans un id css que l'on pourra ciblé.
 ```twig
 <section class="fr-col-12 fr-py-5v" id="title-list-results">
-    {% include 'back/tags/_title-list-results.html.twig' %}
+   {% include 'back/admin-territory-files/_title-list-results.html.twig' %}
 </section>
 ```
 ```twig
 <section class="fr-col-12 fr-pt-0 fr-px-5v" id="table-list-results">
-    {% include 'back/tags/_table-list-results.html.twig' %}
+    {% include 'back/admin-territory-files/_table-list-results.html.twig' %}
 </section>
 ```
 Dans le formulaire soumis par la modale on ajoute un champ `search_params` qui contient la liste des paramètre de l'url (recherche, pagination) qui permettront au controller de renvoyer la version du html actualisé avec la prise en compte de ses paramètre initiaux.
 On s'assure aussi que le formulaire contient l'attribut `data-submit-type="formData"` (dans le cas inverse la soumission se fait sous la forme d'un payload json et le paramètre `search_params` sera ignoré.
 ```twig
-<form method="POST" action="{{ path('back_tags_delete') }}" id="form-delete-tag-{{ tag.id }}" data-submit-type="formData">
-    <input type="hidden" name="tag_id" value="{{ tag.id }}">
-    <input type="hidden" name="_token" value="{{ csrf_token('tag_delete') }}">
+<form id="fr-modal-document-delete-form" method="post" action="#" data-submit-type="formData">
     <input type="hidden" name="search_params" value="{{ app.request.query.all|url_encode }}">
 </form>
 ```
+Afin que, suite à la mise à jour du html les boutons d'actions intéragissant avec javascript continuent de fonctionner on s'assure que les événements les concernant utilise la délégation d'événement. 
+```javascript
+document.addEventListener('click', (e) => {
+  if (e.target.closest('.open-modal-document-delete')) {
+    const button = e.target.closest('.open-modal-document-delete');
+    
+    document.getElementById('fr-modal-document-delete-document-title').textContent = button.dataset.title;
+    document.getElementById('fr-modal-document-delete-document-territoire').textContent = button.dataset.territoire;
+    document.getElementById('fr-modal-document-delete-document-title-reminder').textContent = button.dataset.title;
+    document.getElementById('fr-modal-document-delete-form').action = button.dataset.url;
+  }
+});
+```
+[Diff de changements apportés](https://github.com/MTES-MCT/histologe/pull/4931/changes/7775b23a06326d2f6a26cea9c18877edbd18cb06#diff-50e9ca49c8ace45c5c96bc1bf9085204dcacd487b37d6b2eceab2a930753d9ee)
+
+Dans le controller nous créons une fonction `handleSearch` qui sera utilisé par l'index et les controler d'action devant retourné le html filtré. 
+```php
+private function handleSearch(Request $request, bool $fromSearchParams = false): array
+{
+    /** @var User $user */
+    $user = $this->getUser();
+    $searchTerritoryFiles = new SearchTerritoryFiles($user);
+    $form = $this->createForm(SearchTerritoryFilesType::class, $searchTerritoryFiles);
+    FormHelper::handleFormSubmitFromRequestOrSearchParams($form, $request, $fromSearchParams);
+    if ($form->isSubmitted() && !$form->isValid()) {
+        $searchTerritoryFiles = new SearchTerritoryFiles($user);
+    }
+
+    $territories = null;
+    if (!$this->isGranted('ROLE_ADMIN')) {
+        $territories = $user->getPartnersTerritories();
+    }
+    /** @var Paginator $paginatedFiles */
+    $paginatedFiles = $this->fileRepository->findFilteredPaginated($searchTerritoryFiles, $territories, $this->maxListPagination);
+
+    return [$form, $searchTerritoryFiles, $paginatedFiles];
+}
+```
+⚠️ La ligne spécifique pour gérer le paramètre `search_params` est `FormHelper::handleFormSubmitFromRequestOrSearchParams($form, $request, $fromSearchParams);` tout le reste n'est que le traitement classique en provenance du controller index.
+
+Enfin dans le controller de l'action on utilise cette fonction `handleSearch` avec le second paramètre a `true` pour renvoyer les bonne données. On renvoi aussi de manière classique les clé indiquant de rester sur la page, le message de succés et la fermeture de la modale
+```php
+$flashMessages[] = ['type' => 'success', 'title' => 'Document supprimé', 'message' => 'Le document a bien été supprimé.'];
+[, $searchTerritoryFiles, $paginatedFiles] = $this->handleSearch($request, true);
+$tableListResult = $this->renderView('back/admin-territory-files/_table-list-results.html.twig', [
+    'searchTerritoryFiles' => $searchTerritoryFiles,
+    'files' => $paginatedFiles,
+    'pages' => (int) ceil($paginatedFiles->count() / $this->maxListPagination),
+]);
+$titleListResult = $this->renderView('back/admin-territory-files/_title-list-results.html.twig', [
+    'files' => $paginatedFiles,
+]);
+$htmlTargetContents = [
+    ['target' => '#table-list-results', 'content' => $tableListResult],
+    ['target' => '#title-list-results', 'content' => $titleListResult],
+];
+return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages, 'closeModal' => true, 'htmlTargetContents' => $htmlTargetContents]);
+```
+
+
 
 
 
