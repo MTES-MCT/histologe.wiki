@@ -24,7 +24,7 @@ Depuis le Back-Office, accéder au menu :
 
 * Le mot de passe est affiché une seule fois.
 * Il n’est ni stocké ni récupérable ultérieurement.
-* Doit impérativement être conserver afin de le transmettre via vaultwarden.
+* Doit impérativement être conservé afin de le transmettre via vaultwarden.
 
 👉 En cas de perte du mot de passe, aucune réinitialisation n’est possible :
 la seule solution consiste à supprimer l’utilisateur API et en créer un nouveau.
