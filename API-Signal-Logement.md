@@ -57,3 +57,26 @@ Générer un lien sécurisé sur https://vaultwarden.incubateur.net afin de part
    * **Date de suppression** _(valeur : 1 semaine après la date de création)_
    * **Date d’expiration (optionnel)** _(ex: 48h, privilégier un partage entre lundi et jeudi)_
    * **Nombre maximum d’accès (optionnel)** _(ex : 1, si 1 ne mettre personne en copie)_
+
+
+## Communication (Exemple mail)
+
+> Un compte API a été créé sur la plateforme de production, avec les permissions partenaires suivantes :
+>
+> * PARTENAIRE 1
+> * PARTENAIRE 2
+> * ect..
+>
+> L’identifiant de connexion est : [adresse-email]
+>
+> Le mot de passe est disponible via un lien sécurisé à usage unique.
+> [Lien VaultWarden]
+
+> Accès et documentation :
+> * Documentation API : https://bo.signal-logement.beta.gouv.fr/api/doc
+> * Point d’entrée API : https://bo.signal-logement.beta.gouv.fr/api
+
+> Nous restons à votre disposition si besoin
+
+> Cordialement,
+> Signal Logement
