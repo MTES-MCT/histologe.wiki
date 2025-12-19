@@ -183,7 +183,26 @@ $htmlTargetContents = [
 return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages, 'closeModal' => true, 'htmlTargetContents' => $htmlTargetContents]);
 ```
 
-
+## Cas spécifiques : 
+Si suite au retour d'une action on doit lancer des actions javascript spécifique (autre que l'affichage des message flash, la fermeture de la modale et qui ne sont pas géré suite à une interaction ou l'on utiliserait la délégation d'événements), la solution préconisé est la suivante : 
+- Ajouter au tableau JSON de retour une clé `functions` contenant une liste de tableau au format ['name' => 'nomDeLaFonction']
+```php
+$functions = [['name' => 'applyFilter']];
+return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages, 'htmlTargetContents' => $htmlTargetContents, 'functions' => $functions]);
+```php
+- Adapter dans `component_json_response_handler.js` la liste des cas autorisés
+```javascript
+if(response.functions){
+  response.functions.forEach((fn) => {
+    switch(fn.name){
+      case 'applyFilter':
+        applyFilter();
+        break;
+    }
+  });
+}
+```
+Ce genre d'usage devrai resté très limité.
 
 
 
