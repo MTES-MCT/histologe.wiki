@@ -12,4 +12,6 @@ $this->addFlash('success', ['title' => 'Étiquette ajoutée', 'message' => 'L\'�
 Le template d'affichage de ces message est le fichier `flash-messages.html.twig`
 
 # Messages sans rechargement de page
-
+Pour les retours d'actions sans rechargement de page il existe un système javascript permettant d'afficher les message de succès ou d'échec.
+Pour cela le controller appelé doit retourner un tableau JSON indiquant le comportement à effectuer.
+Tous les éléments du tableau JSON sont facultatifs, ci-dessous une documentation par l'exemple, du cas le plus simple au plus complexe.
