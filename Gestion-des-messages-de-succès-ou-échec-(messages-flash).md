@@ -44,7 +44,7 @@ Premièrement on s'assure que la modale soit englobé dans un `<div data-ajax-fo
     {% include '_partials/_modal_send_lien_suivi.html.twig' %}
 </div>
 ```
-Ensuite on modifie la réponse du controller pour retourner le tableau JSON. Ici on retourne le message de succès, l'indication de ne pas recharger la page et l'indication de refermer la modale. 
+Ensuite on modifie la réponse du controller pour retourner le tableau JSON. Ici on retourne l'indication de ne pas recharger la page, le message de succès, et l'indication de refermer la modale. 
 ```php
 $flashMessages[] = ['type' => 'success', 'title' => 'Lien de suivi envoyé', 'message' => 'Le lien de suivi a été envoyé par e-mail.'];
 return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages, 'closeModal' => true]);
@@ -58,7 +58,14 @@ return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
 ## Message suite à la soumission d'une modale (avec impact sur les données affichées de la page) : 
 Exemple : Soumission de la modale "Modifier les coordonnées du foyer" de la fiche signalement
 
-Premièrement on effectue un travail préparatoire pour séparer en template distincts les parties de la page contenant les données qui vont changer suite à notre action.
+Comme toujours la modale doit être englobé dans un `<div data-ajax-form>` afin qu'elle soit soumise en ajax
+```twig
+<div data-ajax-form>
+    {% include 'back/signalement/view/edit-modals/edit-coordonnees-foyer.html.twig' %}
+</div>
+```
+
+Ensuite on effectue un travail préparatoire pour séparer en template distincts les parties de la page contenant les données qui vont changer suite à notre action.
 Ici il s'agit de `back/signalement/view/header/_title.html.twig` et `back/signalement/view/information/information-foyer.html.twig` on les englobe dans un id css que l'on pourra ciblé.
 ```twig
 <div id="signalement-title-container">
@@ -69,6 +76,27 @@ Ici il s'agit de `back/signalement/view/header/_title.html.twig` et `back/signal
 <div id="signalement-information-foyer-container">
     {% include 'back/signalement/view/information/information-foyer.html.twig' %}
 </div>
+```
+
+Enfin on modifie la réponse du controller pour retourner le tableau JSON. Ici on retourne l'indication de ne pas recharger la page, le message de succès, l'indication de refermer la modale et le nouveau contenu html des template préalablement séparés est ciblés.
+```php
+$flashMessages[] = ['type' => 'success', 'title' => 'Modifications enregistrées', 'message' => 'Les coordonnées du foyer ont bien été modifiées.'];
+$htmlTargetContents = [
+    [
+        'target' => '#signalement-title-container',
+        'content' => $this->renderView('back/signalement/view/header/_title.html.twig', ['signalement' => $signalement]),
+    ],
+    [
+        'target' => '#signalement-information-foyer-container',
+        'content' => $this->renderView('back/signalement/view/information/information-foyer.html.twig', ['signalement' => $signalement]),
+    ],
+];
+return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages, 'closeModal' => true, 'htmlTargetContents' => $htmlTargetContents]);
+```
+En cas d'erreur il suffit de retourner le message d'erreur avec l'indication de ne pas recharger la page.
+```php
+$flashMessages[] = ['type' => 'alert', 'title' => 'Erreur', 'message' => 'Le jeton CSRF est invalide. Veuillez actualiser la page et réessayer.'];
+return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
 ```
 
 
