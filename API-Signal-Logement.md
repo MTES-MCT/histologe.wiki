@@ -1,6 +1,14 @@
 # API Signal Logement
 📎 Documentation : https://bo.signal-logement.beta.gouv.fr/api/doc 
 
+### Pré-requis
+
+* Être connecté au Back-Office avec un compte disposant du rôle Super Administrateur.
+* Avoir identifié en amont :
+   * les partenaires ou groupes de partenaires à associer.
+   * Une entreprise privée intervenant pour le compte d’un partenaire utilisateur de la plateforme doit fournir un accord de confidentialité signé entre elle-même et son client, utilisateur de la plateforme.
+* Un modèle d'accord de confidentialité se trouve sur le drive HISTOLOGE → 4.Plateforme → 6.Doc → accord_de_confidentialite_api_signal_logement.docx
+
 ## 🧑‍🔬 Recommandation en environnement demo
 
 Créer un compte responsable territoire directement depuis le BO afin de rendre les tests plus concrets et donner de l'autonomie aux utilisateurs d'API.
@@ -11,7 +19,7 @@ Les mots de passe devront être partagé par le service https://vaultwarden.incu
 
 ### Créer un utilisateur 
 Depuis le Back-Office, accéder au menu :
-1. Accueil → Outils SA → Liste des utilisateurs API
+1. Accueil → Outils SA → Permissions utilisateurs API
 
 2. Cliquer sur « Ajouter un utilisateur API ».
 
