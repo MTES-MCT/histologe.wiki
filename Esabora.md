@@ -72,4 +72,7 @@ PJ_Observations | string | Champ commentaire associées aux pièces jointes Tail
 4. Si mise à jour, création d'un suivi dans le signalement sur Histologe
 5. Si l'état du dossier est terminé (T) sur Esabora ▶️ Clôture du signalement pour ce partenaire (SCHS)
 
+## Reprise des dossiers en échec
+Les dossiers en échec font l’objet d’une tentative de resynchronisation automatique chaque soir.
+Lorsque l’erreur persiste et qu’elle est liée à un problème réseau, le support doit se rapprocher du partenaire afin d’identifier et corriger la cause.
 
