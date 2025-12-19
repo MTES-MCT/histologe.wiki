@@ -35,7 +35,7 @@ $flashMessages[] = ['type' => 'success', 'title' => 'Export envoyé', 'message' 
 return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
 ```
 
-## Message suite à la soumission d'une modale : 
+## Message suite à la soumission d'une modale (sans impact sur les données affichées de la page) : 
 Exemple : Action "Envoyer le lien de suivi" du menu action de la fiche signalement. 
 
 Premièrement on s'assure que la modale soit englobé dans un `<div data-ajax-form>` afin qu'elle soit soumise en ajax
@@ -53,6 +53,22 @@ En cas d'erreur on retournerait la même chose mais avec un message de `type` `a
 ```php
 $flashMessages[] = ['type' => 'alert', 'title' => 'Erreur', 'message' => 'Le lien de suivi n\'a pas pu être envoyé par e-mail.'];
 return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
+```
+
+## Message suite à la soumission d'une modale (avec impact sur les données affichées de la page) : 
+Exemple : Soumission de la modale "Modifier les coordonnées du foyer" de la fiche signalement
+
+Premièrement on effectue un travail préparatoire pour séparer en template distincts les parties de la page contenant les données qui vont changer suite à notre action.
+Ici il s'agit de `back/signalement/view/header/_title.html.twig` et `back/signalement/view/information/information-foyer.html.twig` on les englobe dans un id css que l'on pourra ciblé.
+```twig
+<div id="signalement-title-container">
+    {% include 'back/signalement/view/header/_title.html.twig' %}
+</div>
+```
+```twig
+<div id="signalement-information-foyer-container">
+    {% include 'back/signalement/view/information/information-foyer.html.twig' %}
+</div>
 ```
 
 
