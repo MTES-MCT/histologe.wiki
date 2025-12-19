@@ -1,36 +1,36 @@
 [Esabora](https://esabora.com/qui-sommes-nous/)  est l'éditeur du logiciel PourMesDossiers, une solution de gestion de de dossiers. La solution PourMesDossiers SI-SH est utilisée par les ARS des territoires pour gérer des dossiers de signalement.
 
-Pour éviter le double emploi des solutions, un interfaçage avec Histologe a été effectué par Esabora, basé sur des webservices (WS).
+Pour éviter le double emploi des solutions, un interfaçage avec Signal Logement a été effectué par Esabora, basé sur des webservices (WS).
 
 L'interfaçage permettra de :
 
-- Créer un dossier dans un SAS intermédiaire à partir d'un signalement déposé sur Histologe.
+- Créer un dossier dans un SAS intermédiaire à partir d'un signalement déposé sur Signal Logement.
 - Interroger le statut des dossiers du SAS.
-- Mettre à jour le signalement sur Histologe en y ajoutant des suivis automatiques à partir des infos récupérées sur le SAS.
+- Mettre à jour le signalement sur Signal Logement en y ajoutant des suivis automatiques à partir des infos récupérées sur le SAS.
 - Demander la liste des visites associées à un dossier.
 - Demander la liste des arrêtés associées à un dossier.
 
 ```mermaid
 sequenceDiagram
-Histologe->> SAS-I Esabora SI-SH: Envoi du dossier
+Signal Logement->> SAS-I Esabora SI-SH: Envoi du dossier
 SAS-I Esabora SI-SH->>SAS Esabora SI-SH: Dossier accepté
 SAS-I Esabora SI-SH->>SAS Esabora SI-SH: Dossier refusé
-Histologe-->>SAS Esabora SI-SH: Demande de statut du dossier
+Signal Logement-->>SAS Esabora SI-SH: Demande de statut du dossier
 Note right of SAS Esabora SI-SH: CRON exécuté 1x/jour
-SAS Esabora SI-SH->>Histologe: Envoi de statut dossier
-Histologe->>Histologe: Mise à jour statut dossier pour ARS
-Histologe->>Histologe: Ajout suivi automatique
+SAS Esabora SI-SH->>Signal Logement: Envoi de statut dossier
+Signal Logement->>Signal Logement: Mise à jour statut dossier pour ARS
+Signal Logement->>Signal Logement: Ajout suivi automatique
 Note left of SAS Esabora SI-SH: A traiter<br>Importé(en cours)<br>Importé(terminé)<br>Rejeté
-Note left of Histologe: En attente<br>Accepté<br>Cloturé<br>Rejeté
-Histologe-->>SAS Esabora SI-SH: Demande la liste des visites
+Note left of Signal Logement: En attente<br>Accepté<br>Cloturé<br>Rejeté
+Signal Logement-->>SAS Esabora SI-SH: Demande la liste des visites
 Note right of SAS Esabora SI-SH: CRON exécuté 1x/jour
-SAS Esabora SI-SH->>Histologe: Envoi de la liste des visites effectuées
-Histologe->>Histologe: Ajout suivi automatique
-Histologe->>Histologe: Création de visite
-Histologe-->>SAS Esabora SI-SH: Demande la liste des arrêtés
+SAS Esabora SI-SH->>Signal Logement: Envoi de la liste des visites effectuées
+Signal Logement->>Signal Logement: Ajout suivi automatique
+Signal Logement->>Signal Logement: Création de visite
+Signal Logement-->>SAS Esabora SI-SH: Demande la liste des arrêtés
 Note right of SAS Esabora SI-SH: CRON exécuté 1x/jour
-SAS Esabora SI-SH-->>Histologe: Envoi de la liste des arrêtés 
-Histologe->>Histologe: Ajout suivi automatique
+SAS Esabora SI-SH-->>Signal Logement: Envoi de la liste des arrêtés 
+Signal Logement->>Signal Logement: Ajout suivi automatique
 ```
 
 ## Authentification
@@ -40,7 +40,7 @@ L'appel aux web-services doit s'effectuer via une authentification par token. L'
 ## Environnements
 Environnement exploité par les équipes dans le cadre de l'interconnexion.
 
-| SI Histologe | SI ARS SI-SH             |
+| SI Signal Logement | SI ARS SI-SH             |
 |--------------|--------------------|
 | histologe-prod | SI-SH prod |
 | histologe-staging  (Histologe-INT )| SI-SH préprod |
@@ -52,7 +52,7 @@ Environnement exploité par les équipes dans le cadre de l'interconnexion.
 > - **ARS supervision** sans activer la partie Esabora.
 > - **ARS instruction SISH** pour envoi des dossiers au SAS
 
-Pour envoyer un dossier à SI-SH depuis Histologe **il est nécessaire d'affecter le partenaire ARS au dossier.**
+Pour envoyer un dossier à SI-SH depuis Signal Logement **il est nécessaire d'affecter le partenaire ARS au dossier.**
 Le dossier va contenir trois groupes d'informations:
 -   Les informations sur l’adresse *(SISH_ADRESSE)*
 -   Les informations générales sur le signalement ainsi que les pièces jointes éventuelles *(SISH_DOSSIER)*
@@ -78,7 +78,7 @@ La liste des données envoyé à SISH_DOSSIER
 |----------------------- | -------------- | --------------------------- |
 |  | Sas_Adresse  | Récupérer via SISH_ADRESSE|         
 |  | Sas_LogicielProvenance   | Toujours mettre H|
-| UUID du signalement    | Reference_Dossier | Référence technique Histologe |
+| UUID du signalement    | Reference_Dossier | Référence technique Signal Logement |
 |          | Sas_DateAffectation      | Date à laquelle ARS a été affecté    |
 | Etage du logement | Localisation_Etage       |   |
 | Escalier du logement | Localisation_Escalier    | |
@@ -135,7 +135,7 @@ Ces information sont à envoyer pour tous les types de personnes
 
 ##  Synchronisation des dossiers
 
-Chaque nuit Histologe interroge le web service Esabora afin de récupérer des informations de statut de dossiers, la liste des visites et arrêtés.
+Chaque nuit Signal Logement interroge le web service Esabora afin de récupérer des informations de statut de dossiers, la liste des visites et arrêtés.
 L'objectif de cette opération vise à assurer  la synchronisation des données entre les deux systèmes.
 
 ### Synchronisation des statuts 
@@ -146,27 +146,26 @@ Le web service `SISH_ETAT_DOSSIER_SAS` permet d’obtenir l'état associé d'un 
      * en cours
      * terminé   
 
-La synchronisation des statuts fonctionne dans un sens spécifique (Esabora vers Histologe uniquement). 
-Elle déclenche une mise à jour de statut du dossier sur Histologe pour le partenaire ARS et ajoute un message de suivi.
+La synchronisation des statuts fonctionne dans un sens spécifique (Esabora vers Signal Logement uniquement). 
+Elle déclenche une mise à jour de statut du dossier sur Signal Logement pour le partenaire ARS et ajoute un message de suivi.
 
 Voici un tableau de correspondance de statut entre les deux systèmes.
 
-| Déclencheur | Statut SISH | Statut Histologe | Message de suivi généré sur Histologe                                     |
+| Déclencheur | Statut SISH | Statut Signal Logement | Message de suivi généré sur Signal Logement                                     |
 |-------------|-------------|------------------|-----------------------------------------------------------------------|
-| Depuis l'application HISTOLOGE, un signalement (dossier) est affecté à un partenaire ARS depuis Histologe | A traiter | wait | ...remis en attente via SI-SH |
+| Depuis l'application Signal Logement, un signalement (dossier) est affecté à un partenaire ARS depuis Signal Logement | A traiter | wait | ...remis en attente via SI-SH |
 | Depuis l'application SISH, un agent ARS accepte un dossier | Importé - en cours | accepted | ...accepté via SI-SH |
 | Depuis l'application SISH, un agent ARS clôture un dossier | Importé - terminé | closed | ...cloturé via SI-SH |
 | Depuis l'application SISH, un agent ARS refuse un dossier en sélectionnant un motif | Rejeté | refused | ...refusé via SI-SH pour le motif suivant : ... |
 
 > [!IMPORTANT] 
-> La mise à jour des statuts doit donc être effectuée non pas sur Histologe mais sur Esabora.
-**Si une validation est effectuée sur HIstologe**, le signalement  sera toujours **remis en attente** car le statut sur Esabora prévaut sur celui d'Histologe.
+> La mise à jour des statuts ne peut pas être effectuée sur Signal Logement, elle doit obligatoirement se faire mais sur Esabora - Santé Habitat.
 
 
 Liste des informations envoyés par `SISH_ETAT_DOSSIER_SAS`
 | Données  |
 |-----------------------------|
-| Référence Histologe |
+| Référence Signal Logement |
 | Etat du dossier dans le SAS (A traiter / Importé / Rejeté) |
 | Date et heure de décision prise sur l'intégration ou non du dossier dans SI-SH (renseignée uniquement pour les états Importé / Rejeté) |
 | Cause du refus du dossier (renseignée uniquement pour l'état Rejeté) |
@@ -181,7 +180,7 @@ Liste des informations envoyés par `SISH_ETAT_DOSSIER_SAS`
 ### Synchronisation des visites
 Le web service `SISH_VISITES_DOSSIER_SAS`  permet d’obtenir la liste des visites **effectuées** à un dossier.
 
-Si un dossier SISH ne contient aucune visite effectuée, la liste retournée sera vide. Dans le cas contraire le web service renverra la liste des visites qui impliquera la création de visites et la génération de suivi sur Histologe
+Si un dossier SISH ne contient aucune visite effectuée, la liste retournée sera vide. Dans le cas contraire le web service renverra la liste des visites qui impliquera la création de visites et la génération de suivi sur Signal Logement
 
 Il existe 2 types de visite pour un dossier :
 * une visite initiale 
@@ -219,7 +218,7 @@ Liste des informations envoyés par `SISH_ARRETES_DOSSIER_SAS`
 
 
 ## Rattachement des dossiers
-A partir du logiciel SI-SH, il est possible pour un agent ARS de rattacher un dossier Histologe avec un dossier ARS déjà crée évitant ainsi les doublons.
+A partir du logiciel SI-SH, il est possible pour un agent ARS de rattacher un dossier Signa Logement avec un dossier ARS déjà crée évitant ainsi les doublons.
 
 Les informations telles que les statuts, visites et arrêtés pourront être synchronisées.
 
