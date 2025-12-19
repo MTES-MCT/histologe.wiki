@@ -43,6 +43,7 @@ Les principes du formulaire :
 - Certaines réponses hors désordres impactent la pré-qualification 
 - Des tags sont générés en fonction de la pré-qualification et des réponses renseignées
 - Des informations textuelles sont ajoutées à certaines question pour accompagner et éduquer les usagers 
+- Un bouton "Finir plus tard" permet d'envoyer à l'usager un lien pour reprendre plus tard le remplissage de son signalement. Ce bouton est disponible à partir du moment où un brouillon est enregistré (donc après l'enregistrement de l'adresse du logement, de l'e-mail du déclarant, et/ou des coordonnées des occupants). Il ne valide pas, ni n'enregistre pas les données de l'écran en cours. 
 
 
 ### Découpage du formulaire
