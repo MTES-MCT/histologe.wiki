@@ -18,8 +18,8 @@ Tous les éléments du tableau JSON sont facultatifs, ci-dessous une documentati
 
 Les fichiers gérant le comportement js sont `component_json_response_handler.js` et `ajax_form_handler.js`
 
-## Message en retour du clic sur un lien sans modification de la page : 
-Exemple : Lien "Télécharger le PDF" du menu action de la fiche signalement. 
+## Message suite au clic sur un lien (sans impact sur les données affichées de la page) : 
+Exemple : Action "Télécharger le PDF" du menu action de la fiche signalement. 
 
 Premièrement on ajoute la classe css `simple-ajax-link` sur le lien 
 ```twig
@@ -29,8 +29,31 @@ Premièrement on ajoute la classe css `simple-ajax-link` sur le lien
     Télécharger le PDF
 </a>
 ```
-Ensuite on modifie la réponse du controller pour retourner le tableau JSON du comportement. Ici on retourne l'indication `stayOnPage` => true pour indiquer de ne pas recharger la page et un tableau de message flash, chaque message flash doit contenir un `type`, un ``title et un `message`
+Ensuite on modifie la réponse du controller pour retourner le tableau JSON. Ici on retourne l'indication `stayOnPage` => true pour indiquer de ne pas recharger la page et un tableau de message flash, chaque message flash doit contenir un `type`, un `title` et un `message`
 ```php
 $flashMessages[] = ['type' => 'success', 'title' => 'Export envoyé', 'message' => $message];
 return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
 ```
+
+## Message suite à la soumission d'une modale : 
+Exemple : Action "Envoyer le lien de suivi" du menu action de la fiche signalement. 
+
+Premièrement on s'assure que la modale soit englobé dans un `<div data-ajax-form>` afin qu'elle soit soumise en ajax
+```twig
+<div data-ajax-form>
+    {% include '_partials/_modal_send_lien_suivi.html.twig' %}
+</div>
+```
+Ensuite on modifie la réponse du controller pour retourner le tableau JSON. Ici on retourne le message de succès, l'indication de ne pas recharger la page et l'indication de refermer la modale. 
+```php
+$flashMessages[] = ['type' => 'success', 'title' => 'Lien de suivi envoyé', 'message' => 'Le lien de suivi a été envoyé par e-mail.'];
+return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages, 'closeModal' => true]);
+```
+En cas d'erreur on retournerait la même chose mais avec un message de `type` `alert` et sans fermeture de la modale.
+```php
+$flashMessages[] = ['type' => 'alert', 'title' => 'Erreur', 'message' => 'Le lien de suivi n\'a pas pu être envoyé par e-mail.'];
+return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
+```
+
+
+
