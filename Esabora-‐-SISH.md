@@ -222,6 +222,11 @@ A partir du logiciel SI-SH, il est possible pour un agent ARS de rattacher un do
 
 Les informations telles que les statuts, visites et arrêtés pourront être synchronisées.
 
+
+## Reprise des dossiers en échec
+Les dossiers en échec font l’objet d’une tentative de resynchronisation automatique chaque soir.
+Lorsque l’erreur persiste et qu’elle est liée à un problème réseau, le support doit se rapprocher du partenaire afin d’identifier et corriger la cause.
+
 ## Documentation
 
 La documentation sur les contrats d'interfaces de chaque web-service se trouve sur le drive : 
