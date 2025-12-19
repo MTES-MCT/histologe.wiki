@@ -1,5 +1,4 @@
 # API Signal Logement
-
 📎 Documentation : https://bo.signal-logement.beta.gouv.fr/api/doc 
 
 ## 🧑‍🔬 Recommandation en environnement demo
@@ -10,38 +9,35 @@ Les mots de passe devront être partagé par le service https://vaultwarden.incu
 
 ## 🛠️ Création utilisateur API 
 
-### 🛠️ Exemple d’utilisation
+### Créer un utilisateur 
+Depuis le Back-Office, accéder au menu :
+1. Accueil → Outils SA → Liste des utilisateurs API
 
-Avant de lancer la commande, identifier l’identifiant (id) du partenaire auquel l’utilisateur API sera rattaché.
-```
-scalingo -a histologe-demo run php bin/console app:create-api-partner-users \
-  --api_email=api-974-epci02@signal-logement.fr \
-  --partner_id=4131
-```
+2. Cliquer sur « Ajouter un utilisateur API ».
 
-### 🛠️ Exemple avec création d’un partenaire et d’un utilisateur BO (environnement de test uniquement)
-```
-php bin/console app:create-api-partner-users \
-  --api_email=api-test@signal-logement.fr \
-  --zip=974 \
-  --partner_name="TEST PARTENAIRE" \
-  --bo_email=bo-test@signal-logement.fr
-```
+3. Renseigner l’adresse e-mail de l’utilisateur.
 
-```
- [OK] API account was created for api-test@signal-logement.fr with password xxxxxxxxxxxxxxxxx
-```
+4. Valider la création de l’utilisateur.
+   Un mot de passe est généré automatiquement et affiché dans un message flash.
 
+### ⚠️ Point de vigilance support
 
-Option | Obligatoire | Description
--- | -- | --
-`--api_email` | ✅ Oui | Email du compte API à créer. Il servira pour s’authentifier aux routes protégées de l’API. Doit être une adresse valide et unique.
-`--partner_id` | ❌ Optionnel | ID d’un partenaire existant. Utilisé pour rattacher directement l’utilisateur API. Ne doit pas être combiné avec `zip`, `partner_name` ou `bo_email`.
-`--zip` | ❌ Optionnel | Code postal du territoire où sera créé un nouveau partenaire (utilisable uniquement hors environnement de production).
-`--partner_name` | ❌ Optionnel | Nom du nouveau partenaire à créer sur le territoire donné par `--zip`.
-`--bo_email` | ❌ Optionnel | Email agent du compte back-office rattaché au partenaire. Utilisé pour les tests en environnement non production.
+* Le mot de passe est affiché une seule fois.
+* Il n’est ni stocké ni récupérable ultérieurement.
+* Doit impérativement être conserver afin de le transmettre via vaultwarden.
 
-### ⚠️ Sécurité
+👉 En cas de perte du mot de passe, aucune réinitialisation n’est possible :
+la seule solution consiste à supprimer l’utilisateur API et en créer un nouveau.
+
+## 🛠️ Gestion des permissions
+1. Sur la liste des utilisateurs API, cliquer sur le bouton d'action
+2. Attribuer les permissions à l’utilisateur API :
+* soit en sélectionnant un ou plusieurs partenaires.
+* soit en sélectionnant un ou plusieurs groupes de partenaires.
+
+ℹ️ Il est possible d’associer plusieurs partenaires et/ou groupes à un même utilisateur API.
+
+## ⚠️ Partager le mot de passe de manière sécurisé
 
 Générer un lien sécurisé sur https://vaultwarden.incubateur.net afin de partager le mot de passe  
 
@@ -53,11 +49,3 @@ Générer un lien sécurisé sur https://vaultwarden.incubateur.net afin de part
    * **Date de suppression** _(valeur : 1 semaine après la date de création)_
    * **Date d’expiration (optionnel)** _(ex: 48h, privilégier un partage entre lundi et jeudi)_
    * **Nombre maximum d’accès (optionnel)** _(ex : 1, si 1 ne mettre personne en copie)_
-
-### 🧪 Comportement
-
-* Si `--partner_id` est fourni, la commande crée uniquement un utilisateur API rattaché au partenaire.
-* Si `--zip`, `--partner_name` et `--bo_email` sont fournis dans un environnement autre que la production, la commande : 
-  * Crée un nouveau partenaire.
-  * Crée un utilisateur BO associé au partenaire.
-  * Crée un utilisateur API pour ce même partenaire.
