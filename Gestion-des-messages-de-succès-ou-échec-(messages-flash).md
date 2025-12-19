@@ -137,7 +137,7 @@ document.addEventListener('click', (e) => {
   }
 });
 ```
-[Diff de changements apportés](https://github.com/MTES-MCT/histologe/pull/4931/changes/7775b23a06326d2f6a26cea9c18877edbd18cb06#diff-50e9ca49c8ace45c5c96bc1bf9085204dcacd487b37d6b2eceab2a930753d9ee)
+[Exemple d'une diff de changements apportés pour passer à la délégation d'événements](https://github.com/MTES-MCT/histologe/pull/4931/changes/7775b23a06326d2f6a26cea9c18877edbd18cb06#diff-50e9ca49c8ace45c5c96bc1bf9085204dcacd487b37d6b2eceab2a930753d9ee)
 
 Dans le controller nous créons une fonction `handleSearch` qui sera utilisé par l'index et les controler d'action devant retourné le html filtré. 
 ```php
