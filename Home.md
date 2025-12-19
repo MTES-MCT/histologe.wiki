@@ -69,6 +69,7 @@
 * [Déploiement sites faciles](/MTES-MCT/histologe/wiki/Sites-faciles)
 * [Plateforme de démo](/MTES-MCT/histologe/wiki/Plateforme-de-d%C3%A9mo)
 * [Synchronisation base de données](/MTES-MCT/histologe/wiki/Synchronisation-base-de-données)
+* [Gestion des messages de succès ou échec (messages flash)](/MTES-MCT/histologe/wiki/Gestion-des-messages-de-succès-ou-échec-(messages-flash))
 
 ### 🗃️ Archive
 * [Formulaire 2022](/MTES-MCT/histologe/wiki/Formulaire-2022)
