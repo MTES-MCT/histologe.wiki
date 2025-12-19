@@ -103,6 +103,32 @@ return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
 ## Message suite à la suppression d'un élément dans une liste filtrée et paginée : 
 Exemple : Suppression d'une étiquette
 
+Comme toujours la modale doit être englobé dans un `<div data-ajax-form>` afin qu'elle soit soumise en ajax
+
+Ensuite on effectue un travail préparatoire pour séparer en template distincts les parties de la page contenant les données qui vont changer suite à notre action.
+Ici il s'agit de `back/tags/_title-list-results.html.twig` et `back/tags/_table-list-results.html.twig` on les englobe dans un id css que l'on pourra ciblé.
+```twig
+<section class="fr-col-12 fr-py-5v" id="title-list-results">
+    {% include 'back/tags/_title-list-results.html.twig' %}
+</section>
+```
+```twig
+<section class="fr-col-12 fr-pt-0 fr-px-5v" id="table-list-results">
+    {% include 'back/tags/_table-list-results.html.twig' %}
+</section>
+```
+Dans le formulaire soumis par la modale on ajoute un champ `search_params` qui contient la liste des paramètre de l'url (recherche, pagination) qui permettront au controller de renvoyer la version du html actualisé avec la prise en compte de ses paramètre initiaux.
+On s'assure aussi que le formulaire contient l'attribut `data-submit-type="formData"` (dans le cas inverse la soumission se fait sous la forme d'un payload json et le paramètre `search_params` sera ignoré.
+```twig
+<form method="POST" action="{{ path('back_tags_delete') }}" id="form-delete-tag-{{ tag.id }}" data-submit-type="formData">
+    <input type="hidden" name="tag_id" value="{{ tag.id }}">
+    <input type="hidden" name="_token" value="{{ csrf_token('tag_delete') }}">
+    <input type="hidden" name="search_params" value="{{ app.request.query.all|url_encode }}">
+</form>
+```
+
+
+
 
 
 
