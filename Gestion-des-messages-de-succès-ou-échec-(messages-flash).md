@@ -98,6 +98,11 @@ En cas d'erreur il suffit de retourner le message d'erreur avec l'indication de 
 $flashMessages[] = ['type' => 'alert', 'title' => 'Erreur', 'message' => 'Le jeton CSRF est invalide. Veuillez actualiser la page et réessayer.'];
 return $this->json(['stayOnPage' => true, 'flashMessages' => $flashMessages]);
 ```
+⚠️ Si le contenu html rechargé contient des éléments donnant lieu a des interaction javascript il faut bien penser a ce que leur interraction soit géré via la délégation d'événements afin que les interactions continuent a fonctionner aprés la mise a jour sans rechargement de la page. Voir un cas concret dans l'exemple suivant.
+
+## Message suite à la suppression d'un élément dans une liste filtrée et paginée : 
+Exemple : Suppression d'une étiquette
+
 
 
 
