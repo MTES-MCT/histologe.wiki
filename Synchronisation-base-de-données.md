@@ -64,12 +64,21 @@ Un **namespace** dans un **Container Registry** est un espace de rangement logiq
     * Région : PAR
 * Tester l'authentification au registry
 
+_`SCW_SECRET_KEY` est à récupérer dans le coffre fort_
+
+``
+export SCW_SECRET_KEY=XXXXXXXXXXXXXXXXXXXXXX
+```
+
 ```
 docker login rg.fr-par.scw.cloud/signal-logement \
   -u nologin \
   --password-stdin <<< "$SCW_SECRET_KEY"
 
 ```
+Login succed
+
+
 
 ### 🐳 3. Image Docker du job Scalingo
 
