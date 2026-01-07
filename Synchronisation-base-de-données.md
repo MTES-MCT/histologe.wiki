@@ -66,7 +66,7 @@ Un **namespace** dans un **Container Registry** est un espace de rangement logiq
 
 _`SCW_SECRET_KEY` est à récupérer dans le coffre fort_
 
-``
+```
 export SCW_SECRET_KEY=XXXXXXXXXXXXXXXXXXXXXX
 ```
 
@@ -76,8 +76,7 @@ docker login rg.fr-par.scw.cloud/signal-logement \
   --password-stdin <<< "$SCW_SECRET_KEY"
 
 ```
-Login succed
-
+_Login succed_
 
 
 ### 🐳 3. Image Docker du job Scalingo
