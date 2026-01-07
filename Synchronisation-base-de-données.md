@@ -33,6 +33,7 @@ Le job est conçu pour :
 ```
 
 ### 🔐 1. Création de l’IAM applicatif (Scaleway)
+
 **Objectif**
 
 Créer une identité non liée à un utilisateur humain, dédiée aux jobs automatisés.
@@ -48,6 +49,7 @@ Créer une identité non liée à un utilisateur humain, dédiée aux jobs autom
      * Règle 1 : `ContainerRegistryFullAccess` sur l'application `signal-logement`
 
 ### 📦 2. Container Registry : namespace & image
+
 **Objectif** 
 Le **Container Registry** est le service qui permet de stocker, versionner et distribuer notre image Docker utilisé par le job de synchro, il joue le rôle point de passage entre la phase de build et la phase d'éxécution.
 
@@ -68,6 +70,7 @@ docker login rg.fr-par.scw.cloud/signal-logement \
 ```
 
 ### 🐳 3. Image Docker du job Scalingo
+
 **Objectif** 
 Fournir une image Docker exécutable et versionnée pour déclencher la synchronisation Metabase via Scalingo.
 
@@ -81,6 +84,7 @@ app-signal-logement/
 ```
 
 ### 🏗️ 4. Build, tag et push de l’image Docker
+
 **Objectif**
 Le projet fournit des tâches Makefile prêtes à l’emploi pour construire, tester et publier l’image Docker du job de synchronisation vers le registry Scaleway.
 
@@ -123,6 +127,12 @@ Après le push de l’image Docker, vérifier que l’image et son tag sont bien
 * Vérifier la présence du tag (ex. 1.0.0)
 
 ### 🕒 5. Création du Job Scaleway
+
+**Objectif**
+
+Créer un Serverless Job Scaleway qui exécute l’image Docker publiée dans le Container Registry afin de déclencher automatiquement (cron) la synchronisation Metabase via la CLI Scalingo.
+
+**Etapes**
 
 * Aller dans Serverless Compute → Jobs → Créer un job 
 * Le formulaire possède trois sections minimum à remplir : 
