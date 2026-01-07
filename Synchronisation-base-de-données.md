@@ -50,12 +50,14 @@ Créer une identité non liée à un utilisateur humain, dédiée aux jobs autom
 
 ### 📦 2. Container Registry : namespace & image
 
-**Objectif** 
+**Objectif**
+
 Le **Container Registry** est le service qui permet de stocker, versionner et distribuer notre image Docker utilisé par le job de synchro, il joue le rôle point de passage entre la phase de build et la phase d'éxécution.
 
 Un **namespace** dans un **Container Registry** est un espace de rangement logique qui permet de regrouper, organiser des images Docker
 
 **Étapes**
+
 * Aller dans Containers → Container Registry → Créer un namespace:
     * Nom : signal-logement
     * Visibilité : Privée
@@ -71,10 +73,12 @@ docker login rg.fr-par.scw.cloud/signal-logement \
 
 ### 🐳 3. Image Docker du job Scalingo
 
-**Objectif** 
+**Objectif**
+
 Fournir une image Docker exécutable et versionnée pour déclencher la synchronisation Metabase via Scalingo.
 
 **Arborescence**
+
 ```
 app-signal-logement/
 └── .docker/
@@ -86,9 +90,11 @@ app-signal-logement/
 ### 🏗️ 4. Build, tag et push de l’image Docker
 
 **Objectif**
+
 Le projet fournit des tâches Makefile prêtes à l’emploi pour construire, tester et publier l’image Docker du job de synchronisation vers le registry Scaleway.
 
 **Description**
+
 Ces commandes permettent de : 
 * construire l’image en local `make scalingo-job-build`
 * la tester avant publication `make scalingo-job-run`
@@ -110,6 +116,7 @@ Avant de tagger et pousser une nouvelle image, vérifier la dernière version d�
 * garantir la traçabilité des exécutions en production
 
 **🧠 Résumé du workflow**
+
 ```
 make scalingo-job-build
         ↓
