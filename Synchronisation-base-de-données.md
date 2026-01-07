@@ -125,7 +125,10 @@ make scalingo-job-run (optionnel)
 make scalingo-job-release METABASE_SYNC_IMAGE_VERSION=1.0.x
 ```
 
+### 🔎 5. Vérification de la publication de l’image dans le Container Registry
+
 Après le push de l’image Docker, vérifier que l’image et son tag sont bien présents dans le Container Registry Scaleway.
+
 🔍 Via la console Scaleway
 * Aller dans Scaleway Console
 * Ouvrir Container Registry
@@ -133,7 +136,7 @@ Après le push de l’image Docker, vérifier que l’image et son tag sont bien
 * Ouvrir l’image concernée (ex. scalingo-sync-silo-metabase)
 * Vérifier la présence du tag (ex. 1.0.0)
 
-### 🕒 5. Création du Job Scaleway
+### 🕒 6. Création du Job Scaleway
 
 **Objectif**
 
