@@ -1,4 +1,4 @@
-## 🔄 Synchronisation Metabase via Scalingo & Scaleway Job
+## 🔄 Synchronisation Metabase Scalingo via Scaleway Job
 Cette documentation décrit la mise en place d’un [serverless job](https://www.scaleway.com/en/docs/serverless-jobs/quickstart/) y permettant de déclencher, via la CLI Scalingo, un script de synchronisation de données exécuté sur l'application preprod.
 
 Le job est conçu pour :
