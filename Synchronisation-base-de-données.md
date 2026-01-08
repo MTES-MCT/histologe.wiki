@@ -90,7 +90,7 @@ Fournir une image Docker exécutable et versionnée pour déclencher la synchron
 ```
 app-signal-logement/
 └── .docker/
-    └── metabase/               # Image Docker du job de synchronisation Metabase
+    └── scalingo-job/               # Image Docker du job de synchronisation Metabase
         ├── Dockerfile          # Image Docker exécutée par le Serverless Job Scaleway
         └── sync-db.sh          # Script de synchronisation des données vers Metabase
 ```
