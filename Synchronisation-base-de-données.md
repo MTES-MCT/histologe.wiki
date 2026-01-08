@@ -173,6 +173,15 @@ Pour une exécution 1 fois par jour avec un traitement qui doit durer quelques s
 * Mémoire : 256 Mo (ou 512 Mo pour plus de confort)
 * CPU : 140 mVCPU (ou 280 mVCPU)
 
+### 📈 7. Monitoring
+**Objectif**
+Assurer le suivi de l’exécution du Job Scaleway afin de vérifier que la synchronisation s’exécute correctement
+
+**Etapes**
+
+* Aller dans Serverless Compute → Jobs → Vue d'ensemble
+<img width="964" height="225" alt="image" src="https://github.com/user-attachments/assets/4d390fce-9879-4ac4-88ab-df68dd906ddd" />
+
 ## 💾 Synchronisation base de données (Review app)
 
 Voici les étapes à effectuer afin de que le script de synchronisation puisse s'exécuter
