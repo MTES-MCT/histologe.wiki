@@ -1,7 +1,8 @@
 ## 🔄 Synchronisation Metabase Scalingo via Scaleway Job
 
 > [!NOTE]  
-> Suite à la PR https://github.com/MTES-MCT/histologe/pull/5212
+> Suite à la PR [[TECH] Stabiliser le fonctionnement de la synchro metabase #5212
+](https://github.com/MTES-MCT/histologe/pull/5212)
 
 
 Cette documentation décrit la mise en place d’un [serverless job](https://www.scaleway.com/en/docs/serverless-jobs/quickstart/) y permettant de déclencher, via la CLI Scalingo, un script de synchronisation de données exécuté sur l'application preprod.
