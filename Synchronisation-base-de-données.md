@@ -5,7 +5,7 @@
 ](https://github.com/MTES-MCT/histologe/pull/5212)
 
 
-Cette documentation décrit la mise en place d’un [serverless job](https://www.scaleway.com/en/docs/serverless-jobs/quickstart/) y permettant de déclencher, via la CLI Scalingo, un script de synchronisation de données exécuté sur l'application preprod.
+Cette documentation décrit la mise en place d’un [serverless job](https://www.scaleway.com/en/docs/serverless-jobs/quickstart/) y permettant de déclencher, via la [CLI Scalingo](https://doc.scalingo.com/tools/cli/start), un script de synchronisation de données exécuté sur l'application preprod.
 
 Le job est conçu pour :
 * être sécurisé [(IAM applicatif)](https://www.scaleway.com/fr/iam/)
