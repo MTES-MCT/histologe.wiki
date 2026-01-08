@@ -175,6 +175,7 @@ Pour une exécution 1 fois par jour avec un traitement qui doit durer quelques s
 
 ### 📈 7. Monitoring
 **Objectif**
+
 Assurer le suivi de l’exécution du Job Scaleway afin de vérifier que la synchronisation s’exécute correctement
 
 **Etapes**
