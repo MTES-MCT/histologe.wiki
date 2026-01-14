@@ -11,13 +11,42 @@ Pour éviter le double emploi des solutions, un interfaçage avec Histologe a é
 
 ### Partenaires concernés
 Esabora est utilisé par : 
-* Le SCHS de Pau (64)
-* Le SCHS de Grasse (06)
-* Le SCHS de Lille (59) - en test
-* Le SCHS de Châlons en Champagne (51)
-* Le SCHS de Montpellier (34)
-* Le SCHS de Saint Nazaire (44)
-* Le SCHS de Lyon (69)
+- SCHS Saint Nazaire (44)
+- SCHS VENISSIEUX (69)
+- SCHS TOULOUSE  (31)
+- SCHS Pau (64)
+- SCHS NICE (06)
+- SCHS GRASSE (06)
+- SCHS Ville de Montpellier (34)
+- SCHS Mairie de Chalons-en-Champagne (51)
+- SCHS CALAIS (62)
+- SCHS Ville de Sète (34)
+- SCHS Agglomeration creil sud Oise/Mairie de Creil (60)
+- SCHS Bobigny (93)
+- SCHS La Courneuve (93)
+- SCHS Saint-Ouen (93)
+- SCHS CAGNES-SUR-MER (06)
+- SCHS Limoges Métropole (87)
+- SCHS ville de Valence (26)
+- SCHS ville de Romans (26)
+- SCHS Fort-de-France (26)
+
+La liste des partenaires connectés via MD
+- SCHS VENISSIEUX (69)
+- SCHS TOULOUSE  (31)
+- SCHS NICE (06)
+- SCHS GRASSE (06)
+- SCHS Ville de Montpellier (34)
+- SCHS Mairie de Chalons-en-Champagne (51)
+- SCHS Ville de Sète (34)
+- SCHS Bobigny (93)
+- SCHS La Courneuve (93)
+- SCHS Saint-Ouen (93)
+- SCHS CAGNES-SUR-MER (06)
+- SCHS Limoges Métropole (87)
+- SCHS ville de Valence (26)
+- SCHS ville de Romans (26)
+
 
 ## Création d'un dossier dans le sas Esabora
 1. Création du signalement sur Histologe
