@@ -31,7 +31,7 @@ Esabora est utilisé par :
 - SCHS ville de Romans (26)
 - SCHS Fort-de-France (972)
 
-La liste des partenaires connectés via MD
+La liste des partenaires ayant paramétré l'option récupération d’événement
 - SCHS VENISSIEUX (69)
 - SCHS TOULOUSE  (31)
 - SCHS NICE (06)
