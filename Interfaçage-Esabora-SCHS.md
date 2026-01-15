@@ -29,7 +29,7 @@ Esabora est utilisé par :
 - SCHS Limoges Métropole (87)
 - SCHS ville de Valence (26)
 - SCHS ville de Romans (26)
-- SCHS Fort-de-France (26)
+- SCHS Fort-de-France (972)
 
 La liste des partenaires connectés via MD
 - SCHS VENISSIEUX (69)
