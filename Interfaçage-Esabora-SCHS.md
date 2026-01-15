@@ -11,7 +11,7 @@ Pour éviter le double emploi des solutions, un interfaçage avec Histologe a é
 
 ### Partenaires concernés
 Esabora est utilisé par : 
-- SCHS Saint Nazaire (44) <3 <3
+- SCHS Saint Nazaire (44) ❤️❤️❤️
 - SCHS VENISSIEUX (69)
 - SCHS TOULOUSE  (31)
 - SCHS Pau (64)
