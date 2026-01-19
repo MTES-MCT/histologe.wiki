@@ -127,7 +127,7 @@ Exemple: Template actuel
 
 🔧 7. Dans le fil créé ci-dessus sur Mattermost, tagger toutes les personnes qui ont de la documentation à faire (en fonction du tag "MAJ Documentation" sur les tickets)
 
-🔧 8. Si certains tickets sont tagués xxx, faire un mail pour prévenir Jean-Marc
+🔧 8. Si certains tickets sont tagués "Comm SISH", faire un mail pour prévenir Jean-Marc
 
 🔧 9. Dans le backlog, créer un nouveau [milestone](https://github.com/MTES-MCT/histologe/milestones) (s'il n'existe pas déjà) avec le numéro de version, [`v1.7.3`](https://github.com/MTES-MCT/histologe/issues?q=is%3Aissue+is%3Aclosed+label%3Av1.7.3), l'attribuer aux tickets effectués et les fermer (ils passeront en `Done` automatiquement)
 
