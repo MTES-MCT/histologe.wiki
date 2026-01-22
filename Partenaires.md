@@ -87,7 +87,8 @@ Les champs à remplir dans le formulaire de création dépendent du type de part
 
 ### Types de partenaires
 Plusieurs [types de partenaires](https://docs.google.com/spreadsheets/d/1j5AjRJ0Oa4ib4VjjbOB10R_aDyvuLILnECFVx-Kp9w0/edit#gid=0) sont disponibles.
-En fonction du type de partenaire sélectionné, différents champs vont être affichés dans le formulaire.
+- En fonction du type de partenaire sélectionné, différents champs vont être affichés dans le formulaire.
+- En fonction du type de partenaire sélectionné, des compétences peuvent être préselectionnées en fonction de la configuration disponible dans le fichier [competence.yml](https://github.com/MTES-MCT/histologe/blob/main/config/app/competences.yaml)
 
 | Type | Champ INSEE | Champs ESABORA | Champ zone permis de louer
 | :--- | :---: | :---: | :---:
