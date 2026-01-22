@@ -125,11 +125,11 @@ Exemple: Template actuel
 ```
 🔧 6. Informer l'équipe en collant la release note sur le channel mattermost [histologe---dev-et-ux](https://mattermost.incubateur.net/betagouv/pl/uthpjhq7zigd3c1arb1j1kzucc)
 
-🔧 7. Dans le fil créé ci-dessus sur Mattermost, tagger toutes les personnes qui ont de la documentation à faire (en fonction du tag "MAJ Documentation" sur les tickets)
+🔧 7. Dans le backlog, créer un nouveau [milestone](https://github.com/MTES-MCT/histologe/milestones) (s'il n'existe pas déjà) avec le numéro de version, [`v1.7.3`](https://github.com/MTES-MCT/histologe/issues?q=is%3Aissue+is%3Aclosed+label%3Av1.7.3), l'attribuer aux tickets effectués et les fermer (ils passeront en `Prêt à déployer` automatiquement, et on peut ensuite les passer tous au status `En prod` ici https://github.com/orgs/MTES-MCT/projects/39/views/3)
 
-🔧 8. Si certains tickets sont tagués "Comm SISH", faire un mail pour prévenir Jean-Marc
+🔧 8. Dans le fil créé ci-dessus sur Mattermost, tagger toutes les personnes qui ont de la documentation à faire (en fonction du tag "MAJ Documentation" sur les tickets)
 
-🔧 9. Dans le backlog, créer un nouveau [milestone](https://github.com/MTES-MCT/histologe/milestones) (s'il n'existe pas déjà) avec le numéro de version, [`v1.7.3`](https://github.com/MTES-MCT/histologe/issues?q=is%3Aissue+is%3Aclosed+label%3Av1.7.3), l'attribuer aux tickets effectués et les fermer (ils passeront en `Done` automatiquement)
+🔧 9. Si certains tickets sont tagués "Comm SISH", faire un mail pour prévenir Jean-Marc
 
 ### :abacus: Commandes
 
