@@ -59,6 +59,7 @@ Les informations saisies ne sont pas sensibles à la casse.
 
 - Quelle réponse apportez-vous au locataire ?
   - Oui, je m'engage à réaliser les travaux nécessaires
+  - Oui, je m'engage à réaliser les travaux nécessaires et j'ai déjà commencé les démarches
   - Oui, je m'engage à réaliser les travaux nécessaires et j'ai besoin d'un accompagnement
   - Non, je conteste les désordres déclarés et ne m'engage pas à réaliser de travaux
 
@@ -66,13 +67,23 @@ Si pas de nouvelles au bout de 3 semaines : on passe en statut NEED_VALIDATION (
 
 Si réponse Non : on passe en statut NEED_VALIDATION
 
-Si Oui : le signalement reste dans ce statut. On demande des nouvelles à l'usager de manière régulière.
+Si Oui / Oui, les démarches sont commencées : le signalement reste dans ce statut. On demande des nouvelles à l'usager de manière régulière.
 
 Si Oui avec aide : le signalement reste dans ce statut. Des partenaires aux compétences spécifiques (AIDE_BAILLEURS) sont affectés automatiquement au dossier.
 
-Si Oui ou Oui avec aide : un contrat d'engagement est rédigé au nom du bailleur pour lui rappeler son engagement.
+Si Oui / Oui, les démarches sont commencées / Oui avec aide : un contrat d'engagement est rédigé au nom du bailleur pour lui rappeler son engagement.
 
 Quoiqu'il arrive : le bailleur et le locataire peuvent arrêter la procédure à tout moment.
+
+### Rappels
+
+Si le bailleur accepte de faire les travaux, un mois après, on envoie une notification :
+- au bailleur par le biais d'un template Brevo
+- au locataire par le biais d'un suivi public
+
+Ensuite, on renvoie un mail tous les mois, à la date du dernier suivi public.
+
+`Tech : on utilise un cron qui appelle la commande remind-injonction-signalement`
 
 ### BO
 
