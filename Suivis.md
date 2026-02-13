@@ -59,12 +59,13 @@ Exemple : `nomdufichier52648.pdf (Arrêté municipal)`
 | Modification visite | Nom de l'agent + nom du partenaire | **Changement de date de visite :** la visite du logement initialement prévue le {{ancienne date}} a été décalée au **{{nouvelle date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui  | INTERVENTION_IS_RESCHEDULED
 | Rappel visite prévue à J-2 | NULL | **Rappel de visite** : la visite du logement situé {{adresse}} aura lieu le **{{date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui  | INTERVENTION_PLANNED_REMINDER
 | Conclusion visite renseignée | Nom de l'agent + du partenaire | Après visite du logement par {{nom partenaire opérateur}}, la situation observée du logement est : **{{conclusion visite}}**. <br/> **Commentaire** opérateur : {{commentaire}}. | Oui   | INTERVENTION_IS_CREATED
-| Conclusion visite non effectuée | Nom de l'agent + du partenaire | La visite du logement prévue le {{date}} n'a pas pu avoir lieu pour le motif suivant : {{commentaire}}. | Oui/Non | INTERVENTION_AS_CONCLUSION
+| Conclusion visite non effectuée | Nom de l'agent + du partenaire | La visite du logement prévue le {{date}} n'a pas pu avoir lieu pour le motif suivant : {{commentaire}}. | Oui/Non | INTERVENTION_HAS_CONCLUSION
 | Annulation de la visite | Nom de l'agent + du partenaire | **Annulation de visite** : la visite du logement prévue le {{date}} a été annulée pour le motif suivant : {{commentaire}}. | Oui  | INTERVENTION_IS_CANCELED
 | Edition de la conclusion de visite |  Nom de l'agent + du partenaire | Edition de la conclusion de visite par {{nom partenaire opérateur}}  | Oui / Non | INTERVENTION_HAS_CONCLUSION_EDITED 
 | Edition de la conclusion de visite |  Nom de l'agent + du partenaire | Les informations sur la visite du logement effectuée le {{ date}} par {{nom partenaire opérateur}} ont été modifiées  | Oui / Non | INTERVENTION_HAS_CONCLUSION_EDITED 
 | Photos de visite |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté {{ nb }} photos de la visite du {{date}} :<br/> {{liste des photos}}* | Oui | NEW_DOCUMENT   
-| xxx | xxx | xxx | xxx | xxx |
+| xxx | Nom de l'agent + du partenaire | La visite du logement prévue le {{ date }} n'a pas pu avoir lieu pour le motif suivant : {{motif}} | Oui | INTERVENTION_IS_ABORTED |
+| xxx | xxx | xxx | xxx | INTERVENTION_IS_DONE |
 
 *Les photos sont affichées sous forme de liste non ordonnée. On affiche : le nom du document suivi de sa description. Si aucun description on affiche `Pas de description`    
 Exemple : `nomdufichier52648.jpg : description du fichier` 
@@ -74,6 +75,11 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| xxx | xxx | xxx | xxx | INTERVENTION_CONTROLE_IS_CREATED |
+| xxx | xxx | xxx | xxx | INTERVENTION_CONTROLE_IS_RESCHEDULED |
+| xxx | xxx | xxx | xxx | INTERVENTION_CONTROLE_IS_DONE |
+| xxx | xxx | xxx | xxx | INTERVENTION_ARRETE_IS_CREATED |
+| xxx | xxx | xxx | xxx | INTERVENTION_ARRETE_IS_RESCHEDULED |
 | xxx | xxx | xxx | xxx | xxx |
 
 ## Suivis injonction bailleur
@@ -81,6 +87,16 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| xxx | NULL | Le bailleur s'engage à résoudre les désordres signalés. | Oui | INJONCTION_BAILLEUR_REPONSE_OUI |
+| xxx | NULL | Le bailleur s'engage à résoudre les désordres signalés. | Oui | INJONCTION_BAILLEUR_REPONSE_OUI_AVEC_AIDE |
+| xxx | NULL | Le bailleur s'engage à résoudre les désordres signalés, et indique que les démarches ont déjà commencé | Oui | INJONCTION_BAILLEUR_REPONSE_OUI_DEMARCHES_COMMENCEES |
+| xxx | NULL | Le bailleur refuse de résoudre les désordres signalés, le signalement va être pris en charge par les partenaires compétents. | Oui | INJONCTION_BAILLEUR_REPONSE_NON |
+| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_REPONSE_COMMENTAIRE |
+| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_USAGER |
+| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR |
+| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR_COMMENTAIRE |
+| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_EXPIREE |
+| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_CLOTURE_PAR_USAGER |
 | xxx | xxx | xxx | xxx | xxx |
 
 
