@@ -5,7 +5,7 @@ Ils sont détaillés ici.
 
 
 ## Suivis générés par l'usager (manuels ou auto)
-Hors injonction bailleur
+[Hors Injonction Bailleur, voir plus bas](https://github.com/MTES-MCT/histologe/wiki/Suivis#suivis-injonction-bailleur)
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
@@ -14,7 +14,7 @@ Hors injonction bailleur
 | l'usager demande la fermeture du dossier sur sa fiche suivi ou depuis la demande de feedback | usager | {{ usager }} souhaite fermer son dossier sur Signal Logement pour le motif suivant : {{ motif }} {{ commentaire }} | Oui | DEMANDE_ABANDON_PROCEDURE |
 | l'usager demande la poursuite de la procédure depuis la demande de feedback | usager | {{ usager }} a indiqué vouloir poursuivre la procédure sur Signal Logement {{ commentaire }} | Oui | DEMANDE_POURSUITE_PROCEDURE |
 | l'usager met à jour son signalement sur sa fiche suivi | l'usager | {{ usager }} a mis à jour {{ partie modifiée}} {{ liste des modifications }} | Oui | SIGNALEMENT_EDITED_FO |
-| Un ou plusieurs documents ou photos usagers ont été supprimés par l'usager | Nom de l'agent + nom du partenaire | Photo/Document supprimé par l'usager :{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_USAGER
+| Un ou plusieurs documents ou photos usagers ont été supprimés par l'usager | Usager | Photo/Document supprimé par l'usager :{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_USAGER
 | xxx | xxx | xxx | xxx | xxx |
 
 
@@ -32,19 +32,14 @@ Hors injonction bailleur
 | xxx | xxx | Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}} | Non | AFFECTATION_IS_CLOSED |
 | xxx | Utilisateur système | Suite à votre signalement, le ou les partenaires compétents sur votre dossier ont été informés et ont validé la prise en charge de votre dossier. | Oui | AFFECTATION_IS_ACCEPTED |
 | xxx | xxx | xxx | xxx | xxx |
-| xxx | xxx | xxx | xxx | xxx |
-| xxx | xxx | xxx | xxx | xxx |
-| xxx | xxx | xxx | xxx | xxx |
 
 
 ## Suivis automatiques techniques 
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
-| xxx | NULL | Un message automatique a été envoyé à l'usager pour lui demander de mettre à jour sa situation. | Non | ASK_FEEDBACK_SENT |
+| Envoyé automatiquement à intervalle régulier | NULL | Un message automatique a été envoyé à l'usager pour lui demander de mettre à jour sa situation. | Non | ASK_FEEDBACK_SENT |
 | 30 minutes après l'enregistrement du dossier s'il manque des fichiers | Utilisateur système | Bonjour, Vous avez signalé un problème sur un logement. Votre dossier a bien été enregistré par nos services. Afin de nous aider à traiter au mieux votre dossier, veuillez nous fournir : {{liste des documents}} | Oui | ASK_DOCUMENT |
-| xxx | xxx | xxx | xxx | xxx |
-| xxx | xxx | xxx | xxx | xxx |
 | xxx | xxx | xxx | xxx | xxx |
 
 ## Suivis générés depuis la fiche signalement BO 
@@ -65,9 +60,6 @@ Hors injonction bailleur
 | Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Oui | NEW_DOCUMENT
 | Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Oui | NEW_DOCUMENT
 | Un ou plusieurs documents partenaires ont été supprimés | Nom de l'agent + nom du partenaire | {{nom partenaire}} a supprimé les documents suivants : <br/>{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_PARTNER
-| xxx | xxx | xxx | xxx | xxx |
-| xxx | xxx | xxx | xxx | xxx |
-| xxx | xxx | xxx | xxx | xxx |
 | xxx | xxx | xxx | xxx | xxx |
 
 *Les documents sont affichés sous forme de liste non ordonnée. On affiche : le nom du document suivi de son type entre parenthèses.    
@@ -91,8 +83,6 @@ Exemple : `nomdufichier52648.pdf (Arrêté municipal)`
 | Edition de la conclusion de visite |  Nom de l'agent + du partenaire | Les informations sur la visite du logement effectuée le {{ date}} par {{nom partenaire opérateur}} ont été modifiées  | Oui / Non | INTERVENTION_HAS_CONCLUSION_EDITED 
 | Photos de visite |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté {{ nb }} photos de la visite du {{date}} :<br/> {{liste des photos}}* | Oui | NEW_DOCUMENT   
 | xxx | Nom de l'agent + du partenaire | La visite du logement prévue le {{ date }} n'a pas pu avoir lieu pour le motif suivant : {{motif}} | Oui | INTERVENTION_IS_ABORTED |
-| xxx | xxx | xxx | xxx | INTERVENTION_IS_DONE |
-| xxx | xxx | xxx | xxx | xxx |
 | xxx | xxx | xxx | xxx | xxx |
 
 *Les photos sont affichées sous forme de liste non ordonnée. On affiche : le nom du document suivi de sa description. Si aucun description on affiche `Pas de description`    
@@ -100,17 +90,17 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 
 
 ## Suivis créés depuis SISH / SCHS /Idoss
-
-| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
-| :--- | :--- | :--- | :---: | :---: | 
-| xxx | xxx | xxx | xxx | INTERVENTION_CONTROLE_IS_CREATED |
-| xxx | xxx | xxx | xxx | INTERVENTION_CONTROLE_IS_RESCHEDULED |
-| xxx | xxx | xxx | xxx | INTERVENTION_CONTROLE_IS_DONE |
-| xxx | xxx | xxx | xxx | INTERVENTION_ARRETE_IS_CREATED |
-| xxx | xxx | xxx | xxx | INTERVENTION_ARRETE_IS_RESCHEDULED |
-| xxx | Utilisateur système | Le signalement a été accepté / remis en attente / refusé / cloturé par {{ interconnexion / partenaire }} | Non | SIGNALEMENT_STATUS_IS_SYNCHRO |
-| xxx | utilisateur système | Message provenant d\'esabora SCHS : {{ libre}} | Non | MESSAGE_ESABORA_SCHS |
-| xxx | xxx | xxx | xxx | xxx |
+| Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :---: | :---: | 
+| utilisateur systeme | Visite de contrôle programmée : une visite de contrôle du logement situé {{ adresse }} est prévue le {{ date }}.<br />La visite de contrôle sera effectuée par {{ partenaire }}. | Oui/Non | INTERVENTION_CONTROLE_IS_CREATED |
+| utilisateur systeme | La date de visite de contrôle dans SI-Santé Habitat (SI-SH) a été modifiée ; La nouvelle date est le {{ date }}. | Oui/Non | INTERVENTION_CONTROLE_IS_RESCHEDULED |
+| utilisateur systeme | Visite de contrôle réalisée : une visite de contrôle du logement situé {{ adresse }} a été effectuée le {{ date }}.<br />La visite de contrôle a été réalisée par {{ partenaire }}. | Oui/Non | INTERVENTION_CONTROLE_IS_DONE |
+| utilisateur systeme | L'arrêté {{ numéro_arrete }} du {{ date_arrete }} dans le dossier de {{ numéro dossier sish }}.<br />Type arrêté: {{ libre }}  /  Un arrêté de mainlevée {{ numéro_arrete_ml }} du {{ dateML }} a été pris pour l'arrêté {{ numéro_arrete }} du {{ date_arrete }} dans le dossier de {{ numéro dossier sish }}. | Oui/Non | INTERVENTION_ARRETE_IS_CREATED |
+| utilisateur systeme | Un arrêté de mainlevée {{ numéro_arrete_ml }} du {{ dateML }} a été pris pour l'arrêté  {{ numéro_arrete }} du {{ date_arrete }} dans le dossier de {{ numéro dossier sish }}. | Oui/Non | INTERVENTION_ARRETE_IS_RESCHEDULED |
+| utilisateur systeme | Visite réalisée : une visite du logement situé {{ adresse }} a été effectuée le {{ date }}.<br />La visite a été réalisée par {{ partenaire }}. | Oui/Non | INTERVENTION_IS_DONE |
+| Utilisateur système | Le signalement a été accepté / remis en attente / refusé / cloturé par {{ interconnexion / partenaire }} | Non | SIGNALEMENT_STATUS_IS_SYNCHRO |
+| utilisateur système | Message provenant d\'esabora SCHS : {{ libre}} | Non | MESSAGE_ESABORA_SCHS |
+| xxx | xxx | xxx | xxx |
 
 
 ## Suivis injonction bailleur
