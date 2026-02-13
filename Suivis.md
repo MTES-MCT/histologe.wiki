@@ -3,7 +3,12 @@
 Certains suivis sont créés manuellement, d'autres automatiquement suites à des actions dans le BO. Ils sont détaillés ici.
 
 
-## Suivis auto existants 
+## Suivis auto divers 
+
+
+| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :--- | :---: | :---: | 
+
 - Signalement validé
 - Le signalement a été refusé avec le motif suivant {{motif refus}}
 - Ajout de documents au signalement : {{liste des documents}}
@@ -15,8 +20,8 @@ Certains suivis sont créés manuellement, d'autres automatiquement suites à de
 - Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}}
 
 ## Suivis signalement 
-| Déclencheur | Auteur | Contenu | Partagé à l'usager 
-| :--- | :--- | :--- | :---: | 
+| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :--- | :---: | :---: | 
 | Edition de l'adresse | Nom de l'agent + nom du partenaire | L'adresse du logement a été modifiée par {{nom partenaire}} | Non
 | Edition des coordonnées occupant | Nom de l'agent + nom du partenaire | Les coordonnées du foyer ont été modifiées par {{nom partenaire}} | Non
 | Edition des coordonnées tiers déclarant | Nom de l'agent + nom du partenaire | Les coordonnées du tiers déclarant ont été modifiées par {{nom partenaire}} | Non
@@ -36,8 +41,8 @@ Exemple : `nomdufichier52648.pdf (Arrêté municipal)`
 
 ## Suivis visite
 
-| Déclencheur | Auteur | Contenu | Partagé à l'usager 
-| :--- | :--- | :--- | :---: | 
+| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :--- | :---: | :---: | 
 | Une date de visite future a été renseignée | Nom de l'agent + nom du partenaire | **Visite programmée** : une visite du logement situé {{adresse}} est prévue le **{{date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui 
 | Aucune date de visite renseignée 15 jours après que le partenaire avec la compétence "visite" a accepté l'affectation | Suivi automatique | Aucune information de visite n'a été renseignée pour le logement. Merci de programmer une visite dès que possible ! | Non 
 | Modification visite | Nom de l'agent + nom du partenaire | **Changement de date de visite :** la visite du logement initialement prévue le {{ancienne date}} a été décalée au **{{nouvelle date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui 
@@ -54,10 +59,14 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 
 ## Suivis créés depuis SISH
 
+| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :--- | :---: | :---: | 
 
 ## Suivis injonction bailleur
 
 
+| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :--- | :---: | :---: | 
 
 
 
