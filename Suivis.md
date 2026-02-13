@@ -30,18 +30,18 @@ Certains suivis sont créés manuellement, d'autres automatiquement suites à de
 ## Suivis signalement 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
-| Edition de l'adresse | Nom de l'agent + nom du partenaire | L'adresse du logement a été modifiée par {{nom partenaire}} | Non
-| Edition des coordonnées occupant | Nom de l'agent + nom du partenaire | Les coordonnées du foyer ont été modifiées par {{nom partenaire}} | Non
-| Edition des coordonnées tiers déclarant | Nom de l'agent + nom du partenaire | Les coordonnées du tiers déclarant ont été modifiées par {{nom partenaire}} | Non
-| Edition des coordonnées bailleur | Nom de l'agent + nom du partenaire | Les coordonnées du bailleur ont été modifiées par {{nom partenaire}} | Non
-| Edition des info logement | Nom de l'agent + nom du partenaire | Les informations sur le logement ont été modifiées par {{nom partenaire}} | Non
-| Edition de la situation du foyer | Nom de l'agent + nom du partenaire | La situation du foyer a été modifiée par {{nom partenaire}} | Non
-| Edition de la procédure et démarches | Nom de l'agent + nom du partenaire | Les procédures et démarches ont été modifiées par {{nom partenaire}} | Non
-| Un ou des documents partenaires ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents partenaires ont été ajoutés au signalement : {{liste des documents}}* | Non
-| Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Oui
-| Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Oui
+| Edition de l'adresse | Nom de l'agent + nom du partenaire | L'adresse du logement a été modifiée par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
+| Edition des coordonnées occupant | Nom de l'agent + nom du partenaire | Les coordonnées du foyer ont été modifiées par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
+| Edition des coordonnées tiers déclarant | Nom de l'agent + nom du partenaire | Les coordonnées du tiers déclarant ont été modifiées par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
+| Edition des coordonnées bailleur | Nom de l'agent + nom du partenaire | Les coordonnées du bailleur ont été modifiées par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
+| Edition des info logement | Nom de l'agent + nom du partenaire | Les informations sur le logement ont été modifiées par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
+| Edition de la situation du foyer | Nom de l'agent + nom du partenaire | La situation du foyer a été modifiée par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
+| Edition de la procédure et démarches | Nom de l'agent + nom du partenaire | Les procédures et démarches ont été modifiées par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
+| Un ou des documents partenaires ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents partenaires ont été ajoutés au signalement : {{liste des documents}}* | Non | NEW_DOCUMENT
+| Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Oui | NEW_DOCUMENT
+| Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Oui | NEW_DOCUMENT
 | Un ou plusieurs documents partenaires ont été supprimés | Nom de l'agent + nom du partenaire | {{nom partenaire}} a supprimé les documents suivants : <br/>{{liste des documents}}* | Non
-| xxx | xxx | xxx | xxx | xxx |
+| 30 minutes après l'enregistrement du dossier s'il manque des fichiers | Utilisateur système | Bonjour, Vous avez signalé un problème sur un logement. Votre dossier a bien été enregistré par nos services. Afin de nous aider à traiter au mieux votre dossier, veuillez nous fournir : {{liste des documents}} | Oui | ASK_DOCUMENT |
 
 *Les documents sont affichés sous forme de liste non ordonnée. On affiche : le nom du document suivi de son type entre parenthèses.    
 Exemple : `nomdufichier52648.pdf (Arrêté municipal)` 
