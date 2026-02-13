@@ -40,7 +40,8 @@ Certains suivis sont créés manuellement, d'autres automatiquement suites à de
 | Un ou des documents partenaires ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents partenaires ont été ajoutés au signalement : {{liste des documents}}* | Non | NEW_DOCUMENT
 | Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Oui | NEW_DOCUMENT
 | Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Oui | NEW_DOCUMENT
-| Un ou plusieurs documents partenaires ont été supprimés | Nom de l'agent + nom du partenaire | {{nom partenaire}} a supprimé les documents suivants : <br/>{{liste des documents}}* | Non
+| Un ou plusieurs documents partenaires ont été supprimés | Nom de l'agent + nom du partenaire | {{nom partenaire}} a supprimé les documents suivants : <br/>{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_PARTNER
+| Un ou plusieurs documents ou photos usagers ont été supprimés par l'usager | Nom de l'agent + nom du partenaire | Photo/Document supprimé par l'usager :{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_USAGER
 | 30 minutes après l'enregistrement du dossier s'il manque des fichiers | Utilisateur système | Bonjour, Vous avez signalé un problème sur un logement. Votre dossier a bien été enregistré par nos services. Afin de nous aider à traiter au mieux votre dossier, veuillez nous fournir : {{liste des documents}} | Oui | ASK_DOCUMENT |
 
 *Les documents sont affichés sous forme de liste non ordonnée. On affiche : le nom du document suivi de son type entre parenthèses.    
