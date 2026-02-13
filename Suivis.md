@@ -5,6 +5,7 @@ Ils sont détaillés ici.
 
 
 ## Suivis générés par l'usager (manuels ou auto)
+Hors injonction bailleur
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
