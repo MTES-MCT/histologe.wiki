@@ -1,5 +1,5 @@
 # Ecran d'introduction
-Texte statique
+Texte statique de présentation
 
 # Adresse du logement
 Dans le premier champ, on commence à saisir l'adresse dans le champ `Adresse du logement`.
