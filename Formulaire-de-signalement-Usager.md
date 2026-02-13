@@ -17,3 +17,5 @@ Quand on sélectionne un bâtiment sur la carte :
 
 Au moment de la transformation en signalement :
 - on se sert de l'identifiant du bâtiment pour enregistrer la géolocalisation précise
+
+# TODO : compléter...
