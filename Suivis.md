@@ -53,15 +53,17 @@ Exemple : `nomdufichier52648.pdf (Arrêté municipal)`
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
-| Une date de visite future a été renseignée | Nom de l'agent + nom du partenaire | **Visite programmée** : une visite du logement situé {{adresse}} est prévue le **{{date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui 
-| Aucune date de visite renseignée 15 jours après que le partenaire avec la compétence "visite" a accepté l'affectation | Suivi automatique | Aucune information de visite n'a été renseignée pour le logement. Merci de programmer une visite dès que possible ! | Non 
-| Modification visite | Nom de l'agent + nom du partenaire | **Changement de date de visite :** la visite du logement initialement prévue le {{ancienne date}} a été décalée au **{{nouvelle date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui 
-| Rappel visite prévue à J-2 | Suivi automatique | **Rappel de visite** : la visite du logement situé {{adresse}} aura lieu le **{{date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui 
-| Conclusion visite renseignée | Nom de l'agent + du partenaire | Après visite du logement par {{nom partenaire opérateur}}, la situation observée du logement est : **{{conclusion visite}}**. <br/> **Commentaire** opérateur : {{commentaire}}. | Oui  
-| Conclusion visite non effectuée | Nom de l'agent + du aprtenaire | La visite du logement prévue le {{date}} n'a pas pu avoir lieu pour le motif suivant : {{commentaire}}. | Oui
-| Annulation de la visite | Nom de l'agent + du partenaire | **Annulation de visite** : la visite du logement prévue le {{date}} a été annulée pour le motif suivant : {{commentaire}}. | Oui 
-| Rapport de visite ajouté |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté un rapport pour visite du {{date}} :<br/> {{nom du fichier}} | Oui 
-| Photos de visite |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté des photos de la visite du {{date}} :<br/> {{liste des photos}}* | Oui   
+| Tâche automatique | NULL | La réalisation d'une visite est nécessaire pour caractériser les désordres signalés. Merci de renseigner la date ou ... | Non | INTERVENTION_IS_REQUIRED
+| Aucune date de visite renseignée 15 jours après que le partenaire avec la compétence "visite" a accepté l'affectation | NULL | Aucune information de visite n'a été renseignée pour le logement. Merci de programmer une visite dès que possible ! | Non | INTERVENTION_IS_REQUIRED
+| Une date de visite future a été renseignée | Nom de l'agent + nom du partenaire | **Visite programmée** : une visite du logement situé {{adresse}} est prévue le **{{date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui | INTERVENTION_IS_CREATED
+| Modification visite | Nom de l'agent + nom du partenaire | **Changement de date de visite :** la visite du logement initialement prévue le {{ancienne date}} a été décalée au **{{nouvelle date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui  | INTERVENTION_IS_RESCHEDULED
+| Rappel visite prévue à J-2 | NULL | **Rappel de visite** : la visite du logement situé {{adresse}} aura lieu le **{{date}}**. <br/> La visite sera effectuée par {{nom partenaire opérateur}}. | Oui  | INTERVENTION_PLANNED_REMINDER
+| Conclusion visite renseignée | Nom de l'agent + du partenaire | Après visite du logement par {{nom partenaire opérateur}}, la situation observée du logement est : **{{conclusion visite}}**. <br/> **Commentaire** opérateur : {{commentaire}}. | Oui   | INTERVENTION_IS_CREATED
+| Conclusion visite non effectuée | Nom de l'agent + du partenaire | La visite du logement prévue le {{date}} n'a pas pu avoir lieu pour le motif suivant : {{commentaire}}. | Oui/Non | INTERVENTION_AS_CONCLUSION
+| Annulation de la visite | Nom de l'agent + du partenaire | **Annulation de visite** : la visite du logement prévue le {{date}} a été annulée pour le motif suivant : {{commentaire}}. | Oui  | INTERVENTION_IS_CANCELED
+| Edition de la conclusion de visite |  Nom de l'agent + du partenaire | Edition de la conclusion de visite par {{nom partenaire opérateur}}  | Oui / Non | INTERVENTION_HAS_CONCLUSION_EDITED 
+| Edition de la conclusion de visite |  Nom de l'agent + du partenaire | Les informations sur la visite du logement effectuée le {{ date}} par {{nom partenaire opérateur}} ont été modifiées  | Oui / Non | INTERVENTION_HAS_CONCLUSION_EDITED 
+| Photos de visite |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté {{ nb }} photos de la visite du {{date}} :<br/> {{liste des photos}}* | Oui | NEW_DOCUMENT   
 | xxx | xxx | xxx | xxx | xxx |
 
 *Les photos sont affichées sous forme de liste non ordonnée. On affiche : le nom du document suivi de sa description. Si aucun description on affiche `Pas de description`    
