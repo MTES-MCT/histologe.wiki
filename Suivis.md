@@ -3,11 +3,20 @@
 Certains suivis sont créés manuellement, d'autres automatiquement suites à des actions dans le BO. Ils sont détaillés ici.
 
 
+## Suivis manuels 
+
+
+| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :--- | :---: | :---: | 
+| xxx | xxx | xxx | xxx | xxx |
+
+
 ## Suivis auto divers 
 
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| xxx | xxx | xxx | xxx | xxx |
 
 - Signalement validé
 - Le signalement a été refusé avec le motif suivant {{motif refus}}
@@ -33,6 +42,7 @@ Certains suivis sont créés manuellement, d'autres automatiquement suites à de
 | Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Oui
 | Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Oui
 | Un ou plusieurs documents partenaires ont été supprimés | Nom de l'agent + nom du partenaire | {{nom partenaire}} a supprimé les documents suivants : <br/>{{liste des documents}}* | Non
+| xxx | xxx | xxx | xxx | xxx |
 
 *Les documents sont affichés sous forme de liste non ordonnée. On affiche : le nom du document suivi de son type entre parenthèses.    
 Exemple : `nomdufichier52648.pdf (Arrêté municipal)` 
@@ -52,6 +62,7 @@ Exemple : `nomdufichier52648.pdf (Arrêté municipal)`
 | Annulation de la visite | Nom de l'agent + du partenaire | **Annulation de visite** : la visite du logement prévue le {{date}} a été annulée pour le motif suivant : {{commentaire}}. | Oui 
 | Rapport de visite ajouté |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté un rapport pour visite du {{date}} :<br/> {{nom du fichier}} | Oui 
 | Photos de visite |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté des photos de la visite du {{date}} :<br/> {{liste des photos}}* | Oui   
+| xxx | xxx | xxx | xxx | xxx |
 
 *Les photos sont affichées sous forme de liste non ordonnée. On affiche : le nom du document suivi de sa description. Si aucun description on affiche `Pas de description`    
 Exemple : `nomdufichier52648.jpg : description du fichier` 
@@ -61,12 +72,14 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| xxx | xxx | xxx | xxx | xxx |
 
 ## Suivis injonction bailleur
 
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| xxx | xxx | xxx | xxx | xxx |
 
 
 
