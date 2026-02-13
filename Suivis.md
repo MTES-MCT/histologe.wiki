@@ -16,15 +16,15 @@ Certains suivis sont créés manuellement, d'autres automatiquement suites à de
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
-| xxx | xxx | Signalement validé | xxx | SIGNALEMENT_IS_ACTIVE |
-| xxx | xxx | Le signalement a été refusé avec le motif suivant {{motif refus}} | xxx | xxx |
-| xxx | xxx | Ajout de documents au signalement : {{liste des documents}} | xxx | xxx |
-| xxx | xxx | Ajout de photos au signalement : {{liste des photos}} | xxx | xxx |
-| xxx | xxx | Signalement clôturé car non valide avec le motif suivant : {{motif refus}} | xxx | xxx |
-| xxx | xxx | Signalement rouvert pour {{partenaire}} | xxx | xxx |
-| xxx | xxx | Signalement rouvert pour tous les partenaires | xxx | xxx |
-| xxx | xxx | Le signalement a été clôturé pour tous les partenaires avec le motif suivant {{motif clôture}} | xxx | xxx |
-| xxx | xxx | Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}} | xxx | xxx |
+| xxx | xxx | Signalement validé | Oui | SIGNALEMENT_IS_ACTIVE |
+| xxx | xxx | Le signalement a été refusé avec le motif suivant {{motif refus}} | Non | AFFECTATION_IS_REFUSED |
+| xxx | xxx | Ajout de documents au signalement : {{liste des documents}} | Non | NEW_DOCUMENT |
+| xxx | xxx | Ajout de photos au signalement : {{liste des photos}} | Non | NEW_DOCUMENT |
+| xxx | xxx | Signalement clôturé car non valide avec le motif suivant : {{motif refus}} | Oui | MESSAGE_PARTNER |
+| xxx | xxx | Signalement rouvert pour {{partenaire}} | Non/Oui | SIGNALEMENT_IS_REOPENED |
+| xxx | xxx | Signalement rouvert pour tous les partenaires | Oui/Non | SIGNALEMENT_IS_REOPENED |
+| xxx | xxx | Le signalement a été clôturé pour tous les partenaires avec le motif suivant {{motif clôture}} | Oui | SIGNALEMENT_IS_CLOSED |
+| xxx | xxx | Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}} | Non | AFFECTATION_IS_CLOSED |
 | xxx | xxx | xxx | xxx | xxx |
 
 ## Suivis signalement 
