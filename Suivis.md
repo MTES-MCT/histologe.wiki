@@ -1,6 +1,7 @@
-# Suivis automatiques 
+# Suivis 
 
-Certains suivis sont créés automatiquement suites à des actions dans le BO. Ils sont détaillés ici.
+Certains suivis sont créés manuellement, d'autres automatiquement suites à des actions dans le BO. Ils sont détaillés ici.
+
 
 ## Suivis auto existants 
 - Signalement validé
@@ -49,3 +50,14 @@ Exemple : `nomdufichier52648.pdf (Arrêté municipal)`
 
 *Les photos sont affichées sous forme de liste non ordonnée. On affiche : le nom du document suivi de sa description. Si aucun description on affiche `Pas de description`    
 Exemple : `nomdufichier52648.jpg : description du fichier` 
+
+
+## Suivis créés depuis SISH
+
+
+## Suivis injonction bailleur
+
+
+
+
+
