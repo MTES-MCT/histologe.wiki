@@ -1,35 +1,58 @@
 # Suivis 
 
-Certains suivis sont créés manuellement, d'autres automatiquement suites à des actions dans le BO. Ils sont détaillés ici.
+Certains suivis sont créés manuellement, d'autres automatiquement suites à des actions dans le BO. 
+Ils sont détaillés ici.
 
 
-## Suivis manuels 
-
+## Suivis générés par l'usager (manuels ou auto)
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| l'usager ajoute un suivi | usager | {{ libre }} | Oui | MESSAGE_USAGER |
+| l'usager ajoute un suivi dans les 30 jours après la fermeture du signalement | usager | {{ libre }} | Oui | MESSAGE_USAGER |
+| l'usager demande la fermeture du dossier sur sa fiche suivi ou depuis la demande de feedback | usager | {{ usager }} souhaite fermer son dossier sur Signal Logement pour le motif suivant : {{ motif }} {{ commentaire }} | Oui | DEMANDE_ABANDON_PROCEDURE |
+| l'usager demande la poursuite de la procédure depuis la demande de feedback | usager | {{ usager }} a indiqué vouloir poursuivre la procédure sur Signal Logement {{ commentaire }} | Oui | DEMANDE_POURSUITE_PROCEDURE |
+| l'usager met à jour son signalement sur sa fiche suivi | l'usager | {{ usager }} a mis à jour {{ partie modifiée}} {{ liste des modifications }} | Oui | SIGNALEMENT_EDITED_FO |
+| Un ou plusieurs documents ou photos usagers ont été supprimés par l'usager | Nom de l'agent + nom du partenaire | Photo/Document supprimé par l'usager :{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_USAGER
 | xxx | xxx | xxx | xxx | xxx |
 
 
-## Suivis auto divers 
-
+## Suivis liés au statut du signalement et des affectations 
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| xxx | RT | Signalement cloturé car non-valide avec le motif suivant : {{ motif }} | Oui | SIGNALEMENT_IS_REFUSED |
 | xxx | xxx | Signalement validé | Oui | SIGNALEMENT_IS_ACTIVE |
-| xxx | xxx | Le signalement a été refusé avec le motif suivant {{motif refus}} | Non | AFFECTATION_IS_REFUSED |
-| xxx | xxx | Ajout de documents au signalement : {{liste des documents}} | Non | NEW_DOCUMENT |
-| xxx | xxx | Ajout de photos au signalement : {{liste des photos}} | Non | NEW_DOCUMENT |
+| xxx | xxx | Le signalement a été clôturé pour tous les partenaires avec le motif suivant {{motif clôture}} | Oui | SIGNALEMENT_IS_CLOSED |
 | xxx | xxx | Signalement clôturé car non valide avec le motif suivant : {{motif refus}} | Oui | MESSAGE_PARTNER |
+| xxx | xxx | Le signalement a été refusé avec le motif suivant {{motif refus}} | Non | AFFECTATION_IS_REFUSED |
 | xxx | xxx | Signalement rouvert pour {{partenaire}} | Non/Oui | SIGNALEMENT_IS_REOPENED |
 | xxx | xxx | Signalement rouvert pour tous les partenaires | Oui/Non | SIGNALEMENT_IS_REOPENED |
-| xxx | xxx | Le signalement a été clôturé pour tous les partenaires avec le motif suivant {{motif clôture}} | Oui | SIGNALEMENT_IS_CLOSED |
 | xxx | xxx | Le signalement a été clôturé pour {{partenaire}} avec le motif suivant {{motif clôture}} | Non | AFFECTATION_IS_CLOSED |
+| xxx | Utilisateur système | Suite à votre signalement, le ou les partenaires compétents sur votre dossier ont été informés et ont validé la prise en charge de votre dossier. | Oui | AFFECTATION_IS_ACCEPTED |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
 | xxx | xxx | xxx | xxx | xxx |
 
-## Suivis signalement 
+
+## Suivis automatiques techniques 
+
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
+| xxx | NULL | Un message automatique a été envoyé à l'usager pour lui demander de mettre à jour sa situation. | Non | ASK_FEEDBACK_SENT |
+| 30 minutes après l'enregistrement du dossier s'il manque des fichiers | Utilisateur système | Bonjour, Vous avez signalé un problème sur un logement. Votre dossier a bien été enregistré par nos services. Afin de nous aider à traiter au mieux votre dossier, veuillez nous fournir : {{liste des documents}} | Oui | ASK_DOCUMENT |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
+
+## Suivis générés depuis la fiche signalement BO 
+
+| Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
+| :--- | :--- | :--- | :---: | :---: | 
+| le partenaire ajoute un suivi | partenaire | {{ libre }} | Oui / Non | MESSAGE_PARTNER |
+| xxx | xxx | Ajout de documents au signalement : {{liste des documents}} | Non | NEW_DOCUMENT |
+| xxx | xxx | Ajout de photos au signalement : {{liste des photos}} | Non | NEW_DOCUMENT |
 | Edition de l'adresse | Nom de l'agent + nom du partenaire | L'adresse du logement a été modifiée par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
 | Edition des coordonnées occupant | Nom de l'agent + nom du partenaire | Les coordonnées du foyer ont été modifiées par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
 | Edition des coordonnées tiers déclarant | Nom de l'agent + nom du partenaire | Les coordonnées du tiers déclarant ont été modifiées par {{nom partenaire}} | Non | SIGNALEMENT_EDITED_BO
@@ -41,8 +64,10 @@ Certains suivis sont créés manuellement, d'autres automatiquement suites à de
 | Un ou des documents situation usager ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Un ou plusieurs documents sur la situation usager ont été ajoutés au signalement : <br/>{{liste des documents}}* | Oui | NEW_DOCUMENT
 | Une ou des photos ont été ajoutés au signalement | Nom de l'agent + nom du partenaire | Une ou plusieurs photos ont été ajoutées au signalement, concernant les désordres suivants : <br/>{{liste des désordres associés}}** | Oui | NEW_DOCUMENT
 | Un ou plusieurs documents partenaires ont été supprimés | Nom de l'agent + nom du partenaire | {{nom partenaire}} a supprimé les documents suivants : <br/>{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_PARTNER
-| Un ou plusieurs documents ou photos usagers ont été supprimés par l'usager | Nom de l'agent + nom du partenaire | Photo/Document supprimé par l'usager :{{liste des documents}}* | Non | DOCUMENT_DELETED_BY_USAGER
-| 30 minutes après l'enregistrement du dossier s'il manque des fichiers | Utilisateur système | Bonjour, Vous avez signalé un problème sur un logement. Votre dossier a bien été enregistré par nos services. Afin de nous aider à traiter au mieux votre dossier, veuillez nous fournir : {{liste des documents}} | Oui | ASK_DOCUMENT |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
 
 *Les documents sont affichés sous forme de liste non ordonnée. On affiche : le nom du document suivi de son type entre parenthèses.    
 Exemple : `nomdufichier52648.pdf (Arrêté municipal)` 
@@ -66,12 +91,14 @@ Exemple : `nomdufichier52648.pdf (Arrêté municipal)`
 | Photos de visite |  Nom de l'agent + du partenaire | {{nom partenaire opérateur}} a ajouté {{ nb }} photos de la visite du {{date}} :<br/> {{liste des photos}}* | Oui | NEW_DOCUMENT   
 | xxx | Nom de l'agent + du partenaire | La visite du logement prévue le {{ date }} n'a pas pu avoir lieu pour le motif suivant : {{motif}} | Oui | INTERVENTION_IS_ABORTED |
 | xxx | xxx | xxx | xxx | INTERVENTION_IS_DONE |
+| xxx | xxx | xxx | xxx | xxx |
+| xxx | xxx | xxx | xxx | xxx |
 
 *Les photos sont affichées sous forme de liste non ordonnée. On affiche : le nom du document suivi de sa description. Si aucun description on affiche `Pas de description`    
 Exemple : `nomdufichier52648.jpg : description du fichier` 
 
 
-## Suivis créés depuis SISH
+## Suivis créés depuis SISH / SCHS /Idoss
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
@@ -80,10 +107,12 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 | xxx | xxx | xxx | xxx | INTERVENTION_CONTROLE_IS_DONE |
 | xxx | xxx | xxx | xxx | INTERVENTION_ARRETE_IS_CREATED |
 | xxx | xxx | xxx | xxx | INTERVENTION_ARRETE_IS_RESCHEDULED |
+| xxx | Utilisateur système | Le signalement a été accepté / remis en attente / refusé / cloturé par {{ interconnexion / partenaire }} | Non | SIGNALEMENT_STATUS_IS_SYNCHRO |
+| xxx | utilisateur système | Message provenant d\'esabora SCHS : {{ libre}} | Non | MESSAGE_ESABORA_SCHS |
 | xxx | xxx | xxx | xxx | xxx |
 
-## Suivis injonction bailleur
 
+## Suivis injonction bailleur
 
 | Déclencheur | Auteur | Contenu | Partagé à l'usager | Catégorie |
 | :--- | :--- | :--- | :---: | :---: | 
@@ -96,7 +125,7 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 | xxx | NULL | Le bailleur souhaite arrêter la procédure d'injonction, le signalement va être pris en charge par les partenaires compétents. | Oui | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR |
 | xxx | NULL | Libre | Non | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR_COMMENTAIRE |
 | xxx | utilisateur système | La procédure d'injonction a expiré pour le bailleur. Le signalement est désormais en attente de validation. | Oui | INJONCTION_BAILLEUR_EXPIREE |
-| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_CLOTURE_PAR_USAGER |
+| xxx | Usager | {{ usager }}  a clôturé son dossier en démarche accélérée pour le motif suivant :{{ motif }} Détails du motif d\'arrêt de procédure : {{ commentaire }} | Oui | INJONCTION_BAILLEUR_CLOTURE_PAR_USAGER |
 | xxx | xxx | xxx | xxx | xxx |
 
 
