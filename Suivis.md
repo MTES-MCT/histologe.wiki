@@ -91,11 +91,11 @@ Exemple : `nomdufichier52648.jpg : description du fichier`
 | xxx | NULL | Le bailleur s'engage à résoudre les désordres signalés. | Oui | INJONCTION_BAILLEUR_REPONSE_OUI_AVEC_AIDE |
 | xxx | NULL | Le bailleur s'engage à résoudre les désordres signalés, et indique que les démarches ont déjà commencé | Oui | INJONCTION_BAILLEUR_REPONSE_OUI_DEMARCHES_COMMENCEES |
 | xxx | NULL | Le bailleur refuse de résoudre les désordres signalés, le signalement va être pris en charge par les partenaires compétents. | Oui | INJONCTION_BAILLEUR_REPONSE_NON |
-| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_REPONSE_COMMENTAIRE |
-| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_USAGER |
-| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR |
-| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR_COMMENTAIRE |
-| xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_EXPIREE |
+| xxx | NULL | Libre | Non | INJONCTION_BAILLEUR_REPONSE_COMMENTAIRE |
+| xxx | Usager | {{ nom usager }} a indiqué vouloir basculer de la démarche accélérée vers la procédure administrative Commentaire : {{libre}} | Oui | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_USAGER |
+| xxx | NULL | Le bailleur souhaite arrêter la procédure d'injonction, le signalement va être pris en charge par les partenaires compétents. | Oui | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR |
+| xxx | NULL | Libre | Non | INJONCTION_BAILLEUR_BASCULE_PROCEDURE_PAR_BAILLEUR_COMMENTAIRE |
+| xxx | utilisateur système | La procédure d'injonction a expiré pour le bailleur. Le signalement est désormais en attente de validation. | Oui | INJONCTION_BAILLEUR_EXPIREE |
 | xxx | xxx | xxx | xxx | INJONCTION_BAILLEUR_CLOTURE_PAR_USAGER |
 | xxx | xxx | xxx | xxx | xxx |
 
