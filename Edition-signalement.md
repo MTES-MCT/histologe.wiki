@@ -27,8 +27,19 @@ Prérequis :
 - Nouvelle localisation sur la carto
 - Création d'un [suivi automatique](/MTES-MCT/histologe/wiki/Suivis-automatiques#suivis-%C3%A9dition-signalement)
 
-## Editer les coordonnées
+## Passer en logement vacant / logement occupé
+### Flow
+- Dans le header de la fiche signalement, au dessus des étiquettes est indiqué la situation du logement (logement vacant / logement occupé)
+- Seul les RT ont la possibilité de modifier cette valeur
 
+### Conséquence
+- En logement vacant les usagers (occupant et tiers déclarant) ne recevront plus de mises à jour sur le dossier, les suivis seront forcément interne. Les usagers pourront continuer à accéder au dossier mais ne pourront plus interagir. 
+
+<img width="577" height="228" alt="Screenshot 2026-02-19 at 16-10-37 #2025-09 Signalement - Signal-Logement" src="https://github.com/user-attachments/assets/65a0e47f-11ff-411d-9dba-d397deed8fef" />
+<img width="547" height="175" alt="Screenshot 2026-02-19 at 16-15-04 #2025-09 Signalement - Signal-Logement" src="https://github.com/user-attachments/assets/cd798fdb-58f3-4fe4-bfb2-a7ffeaa257b8" />
+
+
+## Editer les coordonnées
 ### Coordonnées du foyer (occupant)
 #### Flow
 1. Accéder au signalement
