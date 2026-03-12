@@ -73,6 +73,13 @@ En fonction du profil, ce seront aussi celles : du bailleur du logement, de la p
 
 Les adresses postales demandées sont à chercher et valider dans la BAN.
 
+##### Détection de doublons
+Lorsque l'adresse postale ainsi que les coordonnées du déclarant sont saisies, on procède à une détection de doublons éventuels.
+
+D'une part, une vérification est faite si un brouillon existe déjà. Si on en trouve, on propose de continuer la saisie du signalement.
+
+D'autre part, une vérification est faite sur les signalements en cours de traitement (en attente, en cours de démarche accélérée, en cours de traitement). Si on en trouve, on propose de renvoyer le lien par mail.
+
 #### Type et composition du logement
 Les questions permettent de : 
 - Adapter les questions posées dans les désordres
