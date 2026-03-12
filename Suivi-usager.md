@@ -3,17 +3,26 @@
 
 ## Actions possibles
 
-### Envoyer un message
-L'usager peut saisir un message qui devient un suivi dans la fiche du signalement.
+### Inviter un tiers
 
-### Editer les informations
+### Messagerie
+L'usager peut consulter les suivis publics et saisir un message qui devient un suivi dans la fiche du signalement. (en ajoutant ou non des photos / documents)
 
-| Données | Conditions
-| :--- | :----
-| Informations bailleur | Si il manque des informations
-| Bailleur prévenu | Si le bailleur n'était pas prévenu au moment de la rédaction du signalement
-| Invitation tiers | Si le déclarant était un occupant locataire et qu'aucun tiers n'était invité sur le signalement
-| Complément d'adresse et géolocalisation | A tout moment. NB : Il ne peut pas modifier l'adresse elle-même.
-| Situation du foyer | A tout moment.
+### Voir et compléter le dossier
+
+L'usager peut demander à télécharger le dossier, ce qui lui envoie un pdf de son dossier
+
+Il a accès à différents blocs de données de son signalement, qu'il peut ou non compléter : 
+- Adresse du logement (avec choix du bâtiment sur la carte si pas fait)
+- Coordonnées de l'occupant (pas encore éditables)
+- Tiers déclarant (ou inviter un tiers)
 
 
+### Gérer les documents / photos
+L'usager peut consulter et ajouter des documents et photos à son dossier
+
+
+### Arrêter la procédure
+L'usager peut demander l'arrêt de la procédure, il doit choisir un motif (accord avec le propriétaire / Changement de logement / Problème résolu / Autre) et ajouter un texte pour préciser sa demande.
+
+Si c'est un dossier en démarche accélérée, [il peut demander à basculer en procédure classique](https://github.com/MTES-MCT/histologe/wiki/D%C3%A9marche-acc%C3%A9l%C3%A9r%C3%A9e-(injonction-bailleur)#fermeture-de-d%C3%A9marche-acc%C3%A9l%C3%A9r%C3%A9e-par-lusager)
