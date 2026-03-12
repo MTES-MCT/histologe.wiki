@@ -12,6 +12,8 @@ Prérequis :
 - Le signalement est en cours
 
 ## Editer l'adresse du signalement
+L'édition est accessible quand le statut est en attente (uniquement SA et RT) ou en cours (pour les utilisateurs faisant partie d'un partenaire affecté)
+
 ### Flow
 1. Accéder au signalement
 2. Au niveau de l'adresse, cliquer sur le bouton "Modifier"
