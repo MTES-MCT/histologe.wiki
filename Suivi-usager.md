@@ -15,7 +15,7 @@ L'usager peut demander à télécharger le dossier, ce qui lui envoie un pdf de 
 Il a accès à différents blocs de données de son signalement, qu'il peut ou non compléter : 
 - Adresse du logement (avec choix du bâtiment sur la carte si pas fait)
 - Coordonnées de l'occupant (pas encore éditables)
-- Tiers déclarant (ou [inviter un tiers](https://github.com/MTES-MCT/histologe/wiki/Suivi-usager#inviter-un-tiers==
+- Tiers déclarant (ou [inviter un tiers](https://github.com/MTES-MCT/histologe/wiki/Suivi-usager#inviter-un-tiers) )
 
 
 ### Gérer les documents / photos
