@@ -16,6 +16,13 @@ Il a accès à différents blocs de données de son signalement, qu'il peut ou n
 - Adresse du logement (avec choix du bâtiment sur la carte si pas fait)
 - Coordonnées de l'occupant (pas encore éditables)
 - Tiers déclarant (ou [inviter un tiers](https://github.com/MTES-MCT/histologe/wiki/Suivi-usager#inviter-un-tiers) )
+- Informations du bailleur
+- Agence
+- Assurance
+- Désordres déclarés (pas éditable)
+- Type et composition du logement (pas éditable)
+- Informations générales sur le logement (bientôt éditables)
+- Situation du foyer
 
 
 ### Gérer les documents / photos
