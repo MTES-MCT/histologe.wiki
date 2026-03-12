@@ -82,9 +82,11 @@ L'édition est accessible quand le statut est en attente (uniquement SA et RT) o
 
 ##### Conséquences
 - Retour sur la page signalement avec success message `Le tiers aidant a bien été invité.`
-- Affichage des nouvelles info dans le bloc
+- Dans le bloc il est indiqué qu'une invitation est en attente
 - Création d'un [suivi automatique](/MTES-MCT/histologe/wiki/Suivis-automatiques#suivis-%C3%A9dition-signalement)
-- Le tiers aidant reçoit une invitation par mail. Il doit valider les CGU avant d'accéder au signalement.
+- Le tiers aidant reçoit une invitation par mail qu'il peut accepter ou refuser. 
+- S'il la refuse, un suivi est créé et il est à nouveau possible d'inviter un tiers
+- S'il l'accepte, un suivi est créé, et ses infos sont affichées dans le bloc. Il doit valider les CGU avant d'accéder au signalement.
 
 ### Coordonnées du bailleur
 Accessible :
