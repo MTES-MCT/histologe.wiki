@@ -12,7 +12,7 @@ Prérequis :
 - Le signalement est en cours
 
 ## Editer l'adresse du signalement
-L'édition est accessible quand le statut est en attente (uniquement SA et RT) ou en cours (pour les utilisateurs faisant partie d'un partenaire affecté)
+L'édition est accessible quand le statut est en attente (uniquement SA et RT) ou en cours (pour les utilisateurs faisant partie d'un partenaire affecté).
 
 ### Flow
 1. Accéder au signalement
@@ -87,6 +87,10 @@ L'édition est accessible quand le statut est en attente (uniquement SA et RT) o
 - Le tiers aidant reçoit une invitation par mail. Il doit valider les CGU avant d'accéder au signalement.
 
 ### Coordonnées du bailleur
+Accessible :
+- si le déclarant est locataire
+- OU si le type de l'occupant n'est pas bailleur occupant et que le déclarant est tiers, tiers pro ou service secours
+
 #### Flow
 1. Accéder au signalement
 2. Dans le bloc "coordonnées bailleur", cliquer sur le bouton "Modifier"
@@ -98,6 +102,11 @@ L'édition est accessible quand le statut est en attente (uniquement SA et RT) o
 - Retour sur la page signalement avec success message `Les coordonnées du bailleur ont bien été modifiées`
 - Affichage des nouvelles info dans le bloc
 - Création d'un [suivi automatique](/MTES-MCT/histologe/wiki/Suivis-automatiques#suivis-%C3%A9dition-signalement)
+
+### Coordonnées de l'agence
+Accessible :
+- si le profil du déclarant n'est pas bailleur occupant
+- ET si le profil de l'occupant n'est pas bailleur occupant
 
 ## Editer les infos sur le logement
 ### Flow
