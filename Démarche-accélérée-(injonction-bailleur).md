@@ -85,13 +85,28 @@ Ensuite, on renvoie un mail tous les mois, à la date du dernier suivi public.
 
 `Tech : on utilise un cron qui appelle la commande remind-injonction-signalement`
 
+
+### Espace de suivi usager
+
+#### Fermeture de démarche accélérée par l'usager
+
+Lorsque le dossier est en démarche accélérée, l'usager dans son espace de suivi, peut décider de
+- demander l'arrêt de la procédure (et le signalement passe au statut INJONCTION_CLOSED, et un mail est envoyé au bailleur pour le prévenir)
+- basculer en procédure administrative (et le signalement passe au statut NEED_VALIDATION ou ACTIVE si auto-affectation)
+
 ### BO
 
 #### Dashboard
 Un widget affiche le nombre de dossiers qui sont au statut INJONCTION_BAILLEUR, peu importe l'avancée.
 
 #### Listing
-Une nouvelle page permet d'accéder à l'ensemble des dossiers en cours de démarche accélérée. Accès limité aux RT et aux partenaires ayant la compétence AIDE_BAILLEURS.
+Une nouvelle page permet d'accéder à l'ensemble des dossiers en cours de démarche accélérée, ou au statut démarche accélérée close. Accès limité aux RT et aux partenaires ayant la compétence AIDE_BAILLEURS.
+Cette liste peut-être filtrée : 
+- par territoire (pour les SA), 
+- par la réponse apportée par le bailleur (pas de réponse, oui, oui avec aide, oui les travaux ont commencé) Les dossiers pour lesquels les bailleurs ont répondu non sont dans la liste de signalements "normale" car le dossier a basculé en pnlhi
+- par le status du signalement, INJONCTION_BAILLEUR ou INJONCTION_CLOSED (statut quand l'usager met fin à la démarche)
+
+Pour chaque signalement, on peut accéder à la fiche signalement, voir le courrier initial envoyé au bailleur, et si la démarche a été fermée par l'usager, on peut voir le courrier envoyé au bailleur lors de la cloture
 
 #### Fiche signalement
 Seuls les partenaires ayant la compétence AIDE_BAILLEURS peuvent être affectés.
