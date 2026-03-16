@@ -26,12 +26,12 @@ endpoint = awscli_plugin_endpoint
 [profile default]
 region = /!\ A DEFINIR /!\
 s3 =
-  endpoint_url = https://s3.gra.cloud.ovh.net
+  endpoint_url = /!\ A PRENDRE SUR VAULT /!\
   signature_version = s3v4
   max_concurrent_requests = 20
   payload_signing_enabled = false
 s3api =
-  endpoint_url = https://s3.gra.cloud.ovh.net
+  endpoint_url = /!\ A PRENDRE SUR VAULT /!\
 ```
 
 Vérifier les credentials `cat ~/.aws/credentials`
