@@ -1,10 +1,21 @@
 Pour envoyer des fichiers sur OVH Cloud, la CLI AWS est nécessaire.
 
+# Vérifier l'installation
+
+```bash
+$ aws --version
+aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
+```
+
 Attention : une version trop avancée (v2 ou v1.44) ne fonctionne pas. Fonctionne au moins jusqu'en 1.32.0
+
+# Installation
 
 Pour Linux, installer via cette commande : `pipx install awscli==1.32.0 --force`
 
 [Documention installation AWS CLI](https://docs.ovh.com/fr/storage/object-storage/s3/getting-started-with-object-storage/)
+
+# Configuration
 
 Vérifier le fichier de configuration `cat ~/.aws/config`
 
@@ -27,6 +38,6 @@ Vérifier les credentials `cat ~/.aws/credentials`
 
 ```bash
 [default]
-aws_access_key_id = (sur vault)
-aws_secret_access_key = (sur vault)
+aws_access_key_id = /!\ A PRENDRE SUR VAULT /!\
+aws_secret_access_key = /!\ A PRENDRE SUR VAULT /!\
 ```
