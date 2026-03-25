@@ -217,3 +217,7 @@ Se référer à l'environnement de pre-production en cas de doute.
 ```bash
 scalingo -a histologe-preprod-pr2066 run sh /app/scripts/sync-db.sh
 ```
+
+## 📚 PR associées
+- [[TECH] Mise à jour image docker scalingo-sync-silo-metabase](https://github.com/MTES-MCT/histologe/pull/5614)
+   * Mise à jour scalingo CLI
