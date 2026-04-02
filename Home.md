@@ -63,7 +63,7 @@
 * [Dossier Facile](/MTES-MCT/histologe/wiki/Dossier-facile)
 * [Déploiement de l'application](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-l'application)
 * [Déploiement de Metabase](/MTES-MCT/histologe/wiki/D%C3%A9ploiement-de-metabase)
-* [Requêtes SQL Metabase](/MTES-MCT/histologe/wiki/Requ%C3%AAtes-SQL-Metabase)
+* [Metabase ‐ Tableau de bord Requêtes brutes SQL](/MTES-MCT/histologe/wiki/%5BMetabase-%E2%80%90-Tableau-de-bord%5D-Requ%C3%AAtes-brutes-SQL)
 * [Sauvegardes internes](https://github.com/MTES-MCT/histologe/wiki/Sauvegardes-internes)
 * [Gestion des incidents de sécurité](https://github.com/MTES-MCT/histologe/wiki/Gestion-des-incidents-de-s%C3%A9curit%C3%A9)
 * [Hébergement](/MTES-MCT/histologe/wiki/H%C3%A9bergement)
