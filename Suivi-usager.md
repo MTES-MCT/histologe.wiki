@@ -19,14 +19,14 @@ L'usager peut demander à télécharger le dossier, ce qui lui envoie un pdf de 
 
 Il a accès à différents blocs de données de son signalement, qu'il peut ou non compléter : 
 - Adresse du logement (avec choix du bâtiment sur la carte si pas fait)
-- Coordonnées de l'occupant (pas encore éditables)
+- Coordonnées de l'occupant
 - Tiers déclarant (informations non éditables pour l'instant si présentes, ou possibilité d'[inviter un tiers](https://github.com/MTES-MCT/histologe/wiki/Suivi-usager#inviter-un-tiers) )
 - Informations du bailleur
 - Agence
 - Assurance
 - Désordres déclarés (pas éditable)
-- Type et composition du logement (pas éditable)
-- Informations générales sur le logement (bientôt éditables)
+- Type et composition du logement
+- Informations générales sur le logement
 - Situation du foyer
 
 
