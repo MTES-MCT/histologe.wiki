@@ -67,7 +67,7 @@ Champs disponible :
 | Visite effectuée | Bouton radio Oui ou non | Tous | O
 | Occupant présent | Oui / Non -> Affiché si "Oui" à question précédente | Tous | Oui
 | Propriétaire présent | Oui / Non -> Affiché si "Oui" à question visite effectuée | Tous | Oui
-| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
+| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Suspicion d'insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Bouton upload fichier | Tous | N
 
@@ -146,7 +146,7 @@ Champs disponible :
 | Visite effectuée | Bouton radio Oui ou non | Tous | O
 | Occupant présent | Oui / Non -> Affiché si "Oui" à question précédente | Tous | Oui
 | Propriétaire présent | Oui / Non -> Affiché si "Oui" à question visite effectuée | Tous | Oui
-| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
+| Conclusion de la visite | Affiché si Oui -> Dropdown avec liste des procédures : Non décence, Infraction RSD, Insalubrité, Suspicion d'insalubrité, Mise en sécurité / Péril, Logement décent / Pas d'infraction, Responsabilité occupant / Assurantiel | Tous | O
 | Commentaire | éditeur de texte | Tous | O
 | Rapport de visite | Affiché si oui -> Bouton upload fichier | Tous | N
 
