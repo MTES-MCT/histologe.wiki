@@ -7,6 +7,7 @@ Accès rapide :
 - [Editer un partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#editer-un-partenaire)
 - [Gérer les utilisateurs d'un partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#g%C3%A9rer-les-utilisateurs-dun-partenaire)
 - [Supprimer un partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#supprimer-un-partenaire)
+- [Périmètre d'intervention du partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#permimetre-dintervention)
 
 ## Liste des partenaires
 Prérequis : 
@@ -299,3 +300,28 @@ Voulez-vous vraiment supprimer le partenaire ?
 *Boutons* : 
 - A droite : Oui, supprimer
 - A gauche : Non, annuler
+
+-----
+
+## Périmètre d'intervention du partenaire
+<img width="1361" height="693" alt="Screenshot 2026-04-03 at 14-37-09 Partenaire - Signal-Logement" src="https://github.com/user-attachments/assets/92adffc6-2bdf-4ff7-be1d-428dd9acbbee" />
+
+Il est possible de restreindre le périmètre d'intervention d'un partenaire selon des communes,EPCI, et zones.
+- Le champs commune permet de limiter le périmètre sur une ou plusieurs commune 
+- Le champs EPCI permet de limiter le périmètre sur un ou plusieurs EPCI (ce champ n'est pas disponible pour les partenaire de type commune)
+Ces deux champs filtre sur le code insee enregistré sur les signalements
+
+- Les champs Zones et Zones a exclure permettent de restreindre le périmètre en fonction de zone géographique.
+Le filtre se fait sur le champ géolocalisation des signalements.
+
+Si plusieurs des champs Commune, EPCI ou Zones sont renseigné, il suffit qu'une des valeur correspondent pour que le signalement soit considéré dans le périmètre.
+Exemple j'ai une commune Montpellier et une Zone hors de Montpellier, j'aurais accès a tous le signalements de Montpellier et ceux de la zone hors de Montpellier.
+
+
+
+
+
+
+
+
+
