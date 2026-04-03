@@ -7,7 +7,7 @@ Accès rapide :
 - [Editer un partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#editer-un-partenaire)
 - [Gérer les utilisateurs d'un partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#g%C3%A9rer-les-utilisateurs-dun-partenaire)
 - [Supprimer un partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#supprimer-un-partenaire)
-- [Périmètre d'intervention du partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#permimetre-dintervention)
+- [Périmètre d'intervention du partenaire](https://github.com/MTES-MCT/histologe/wiki/Partenaires#user-content-périmètre-dintervention-du-partenaire)
 
 ## Liste des partenaires
 Prérequis : 
@@ -304,7 +304,7 @@ Voulez-vous vraiment supprimer le partenaire ?
 -----
 
 ## Périmètre d'intervention du partenaire
-<img width="1361" height="693" alt="Screenshot 2026-04-03 at 14-37-09 Partenaire - Signal-Logement" src="https://github.com/user-attachments/assets/92adffc6-2bdf-4ff7-be1d-428dd9acbbee" />
+<img src="https://github.com/user-attachments/assets/92adffc6-2bdf-4ff7-be1d-428dd9acbbee" />
 
 Il est possible de restreindre le périmètre d'intervention d'un partenaire selon des communes,EPCI, et zones.
 - Le champs commune permet de limiter le périmètre sur une ou plusieurs commune 
