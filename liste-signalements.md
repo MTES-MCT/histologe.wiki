@@ -69,13 +69,13 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 | Type de dernier suivi | Filtre sur le type du dernier suivi | Partenaire / Usager / Automatique | Tous
 | Date du dernier suivi | Date du dernier suivi | Date picker, possible de sélectionner une plage de dates | Tous
 | Statut de l'affectation  | Filtre sur le statut des affectations partenaire | Accepté / En attente / Clôturé par au moins un partenaire / Clôturé par tous les partenaires / Refusé | Resp. territoire & SA
-| Criticité | Filtre sur le score de criticité | 2 compteurs permettant de définir un score minimum et un score max | Resp. territoire & SA
 | Déclarant |  Filtre sur le type de déclarant | Occupant / Bailleur occupant / Tiers bailleur / Tiers particulier / Tiers professionnel / Service de secours | Tous
 | Nature du parc | Si le logement est un logement social ou non | Public / Privé / Non renseigné | Tous
 | Bailleur social | Filtre sur les bailleurs sociaux du territoire | Liste déroulante par ordre alphabétique, préfiltrée sur le territoire (sauf pour le SA | Tous
 | Allocataire | Filtre si l'occupant est bénéficiaire de la CAF ou MSA | Non / CAF / MSA / Non renseigné | Tous
 | Enfants de - 6 ans | / | Oui / Non / Non renseigné | Tous
-| Situation | Permet de filtrer sur les infos du logement  | Attente relogement / Bail en cours / Préavis de départ | Tous
+| Type de situation | Filtre sur la situation de l'occupant  | Attente relogement / Bail en cours / Préavis de départ | Tous
+| Occupation du logement | Filtre sur la situation du logement | Tous / Logement vacant / Logement occupé / Logement occupé : propriétaire occupant / Logement occupé : locataire / Non renseigné | Tous
 
 ----
 
