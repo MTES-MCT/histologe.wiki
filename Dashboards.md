@@ -26,7 +26,7 @@
 
 ###  Liste Vos dernières actions 
 #### `Agent` - `RT` - `SA`
-- Liste des 10 derniers dossiers sur lesquels l'utilisateur actif a effectué une action
+- Liste **paginée** des derniers dossiers sur lesquels l'utilisateur actif a effectué une action sur les 3 derniers mois
 - Classée du plus récent au plus ancien
 - Picto DSFR > Digital > Calendar
 
