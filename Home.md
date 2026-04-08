@@ -25,6 +25,7 @@
 ### 💼 Front-office
 * [Page de suivi Usager](/MTES-MCT/histologe/wiki/Suivi-usager)
 * [Démarche accélérée / Injonction bailleur](/MTES-MCT/histologe/wiki/Démarche-accélérée-(injonction-bailleur))
+* [Service Secours](/MTES-MCT/histologe/wiki/Service-secours/)
 
 ### 💼 Back-office
 * [Tableaux de bord](/MTES-MCT/histologe/wiki/Dashboards)
@@ -47,7 +48,6 @@
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
 * [Relances automatiques](/MTES-MCT/histologe/wiki/Relances-automatiques)
 * [Abonnements (gestion par agent)](/MTES-MCT/histologe/wiki/Abonnements-(gestion-par-agent))
-* [Service Secours](/MTES-MCT/histologe/wiki/Service-secours/)
 
 ### ⚙️ Technique
 * [Ouverture Territoire](/MTES-MCT/histologe/wiki/Ouverture-de-territoire:-import-grille-d'affectation)
