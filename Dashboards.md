@@ -309,6 +309,22 @@ Pour le rôle agent :
 | Sous forme de label : nombre de jours (si > 365 = couleur rouge / si entre 181 et 365 jours = couleur orange / si entre 91 et 180 jours = couleur jaune / si entre 60 et 90 jours = couleur verte) | Ref du dossier + nom prénom + adresse du logement | Type d'action + sa date DD/MM/YYYY | Nom prénom de l'utilisateur + nom du partenaire | Bouton icône renvoyant vers le dossier
 
 
+
+####  Dossiers en attente
+#####  `RT` - `SA` 
+- Picto DSFR >  System > connection-lost
+- Tri : 
+    - `Activité la plus ancienne` (de la plus ancienne à la plus récente) = tri par défaut
+    - `Activité la plus récente` (du plus récent au plus ancien) 
+
+**Colonnes**
+| Dernière activité partenaire il y a | Référence | Dernière action | Action faite par | Bouton
+| :---- | :---- | :---- | :---- | :----
+| Sous forme de label : nombre de jours (si > 365 = couleur rouge / si entre 181 et 365 jours = couleur orange / si entre 91 et 180 jours = couleur jaune / si entre 60 et 90 jours = couleur verte) | Ref du dossier + nom prénom + adresse du logement | Type d'action + sa date DD/MM/YYYY | Nom prénom de l'utilisateur + nom du partenaire | Bouton icône renvoyant vers le dossier
+
+
+
+
 ## Onglet Activité récente
 
 <img src="https://github.com/user-attachments/assets/778761ff-f905-4efa-957c-afab025edb78" />
