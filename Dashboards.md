@@ -314,13 +314,32 @@ Pour le rôle agent :
 #####  `RT` - `SA` 
 - Picto DSFR >  System > connection-lost
 - Tri : 
-    - `Activité la plus ancienne` (de la plus ancienne à la plus récente) = tri par défaut
-    - `Activité la plus récente` (du plus récent au plus ancien) 
+    - `Affectation la plus ancienne` (de la plus ancienne à la plus récente) = tri par défaut
+    - `Affectation la plus récente` (du plus récent au plus ancien) 
+    - `Ordre alphabétique` (A -> Z) 
+    - `Ordre alphabétique` (Z -> A) 
 
 **Colonnes**
-| Dernière activité partenaire il y a | Référence | Dernière action | Action faite par | Bouton
+| Référence | Nombre de partenaires en attente | Dernière affectation | Parc | Bouton
 | :---- | :---- | :---- | :---- | :----
-| Sous forme de label : nombre de jours (si > 365 = couleur rouge / si entre 181 et 365 jours = couleur orange / si entre 91 et 180 jours = couleur jaune / si entre 60 et 90 jours = couleur verte) | Ref du dossier + nom prénom + adresse du logement | Type d'action + sa date DD/MM/YYYY | Nom prénom de l'utilisateur + nom du partenaire | Bouton icône renvoyant vers le dossier
+| Ref du dossier + nom prénom + adresse du logement | Nombre | Date DD/MM/YYYY à hh:mm | Sous forme de label : Privé / Public  | Bouton icône renvoyant vers le dossier
+
+
+
+
+####  Adresses e-mail à vérifier
+#####  `RT` - `SA` 
+- Picto DSFR >  System > presse-card
+- Tri : 
+    - `Date la plus récente` (du plus récent au plus ancien) = tri par défaut
+    - `Date la plus ancienne` (de la plus ancienne à la plus récente) 
+    - `Ordre alphabétique` (A -> Z) 
+    - `Ordre alphabétique` (Z -> A) 
+
+**Colonnes**
+| E-mail à vérifier | Référence | Déposé le | Dernière action | Bouton
+| :---- | :---- | :---- | :---- | :----
+| Sous forme de label : occupant / déclarant | Ref du dossier + nom prénom + adresse du logement | date DD/MM/YYYY | date DD/MM/YYYY par Nom prénom de l'utilisateur | Bouton icône renvoyant vers le dossier
 
 
 
