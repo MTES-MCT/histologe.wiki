@@ -170,11 +170,12 @@ Il s'agit des nouvelles affectations, pas encore acceptée par le partenaire
 > [!WARNING]
 > Cet onglet n'est pas affiché pour les agents ni les admin partenaires
 
-![Image](https://github.com/user-attachments/assets/09ed8203-64da-4686-ba06-0aa8a6482670)
+<img width="746" height="872" alt="image" src="https://github.com/user-attachments/assets/268f6edb-5bad-43d4-92d5-7bdd41bbc147" />
+
 
 ###  Dossiers fermés par tous les partenaires
 #####  `RT` - `SA`
-Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire FO.
+Regroupe les dossiers ouverts mais fermés par tous les partenaires affectés
 - Picto DSFR >  System > success
 - Tri : 
     - `Fermeture la plus ancienne` (de la plus ancienne à la plus récente) = tri par défaut
@@ -184,6 +185,19 @@ Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire FO.
 | Clôture partenaire le | Référence | Bouton
 | :---- | :---- | :---- 
 | Date de la dernière clôture partenaire sur le dossier | Ref du dossier + nom prénom + adresse du logement | Bouton icône renvoyant vers le dossier
+
+###  Dossiers fermés par les communes
+#####  `RT` - `SA`
+Regroupe les dossiers ouverts mais fermés par les partenaires affectés de type commune
+- Picto DSFR >  System > success
+- Tri : 
+    - `Fermeture la plus ancienne` (de la plus ancienne à la plus récente) = tri par défaut
+    - `Fermeture la plus récente` (du plus récent au plus ancien) 
+
+**Colonnes**
+| Clôture commune le | Référence | Bouton
+| :---- | :---- | :---- 
+| Date de la dernière clôture commune sur le dossier | Ref du dossier + nom prénom + adresse du logement | Bouton icône renvoyant vers le dossier
 
 ###  Demandes de fermeture par l'usager
 #####  `RT` - `SA`
