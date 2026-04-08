@@ -73,7 +73,31 @@ Si Oui avec aide : le signalement reste dans ce statut. Des partenaires aux comp
 
 Si Oui / Oui, les démarches sont commencées / Oui avec aide : un contrat d'engagement est rédigé au nom du bailleur pour lui rappeler son engagement.
 
-Quoiqu'il arrive : le bailleur et le locataire peuvent arrêter la procédure à tout moment.
+#### Arrêt de la procédure par le bailleur
+
+Un bailleur a réalisé les travaux
+Il souhaite l'indiquer pour cloturer la demarche
+
+Ajouter sur la page de suivi, un bouton "Demander l'arrêt de la procédure"
+Sur la page d'arrêt : 
+Vous souhaitez arrêter la procédure. Veuillez indiquer la raison.
+* Les travaux ont été faits. 
+Une confirmation sera demandée à votre locataire. Tant que le locataire ne confirme pas ou n'infirme pas le dossier reste en injonction en cours.
+* Autre
+Votre dossier sera transmis aux services compétents pour instruction.
+
+Dans tous les cas, on affiche un champ commentaire obligatoire `Préciser la situation`
+Si le bailleur clique sur Autre : on met fin à la procédure et le dossier entre dans le parcours classique PDLHI.
+
+Si le bailleur indique Travaux réalisés, côté usager ; 
+- On lui envoie un mail de suivi
+- Sur sa page de suivi, on affiche un suivi `Votre bailleur souhaite terminer la démarche pour le motif suivant : les travaux ont été réalisés. Veuillez confirmer ou non.`
+2 boutons sur la page de suivi Usager, sous le suivi : 
+- Oui, les travaux on bien été faits. Je souhaite arrêter à la démarche.
+- Non, les travaux n'ont pas été faits. Je souhaite continuer la démarche
+
+-> Quand il sélectionne "Non", on affiche un champ commentaire non obligatoire "Préciser la situation" + un message d'info `Votre dossier va être transmis aux services compétents.`
+-> Quand il sélectionne "Oui", on affiche un message d'info `Votre dossier va être fermé.`
 
 ### Rappels
 
