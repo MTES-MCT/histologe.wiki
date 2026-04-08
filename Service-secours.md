@@ -25,7 +25,7 @@ Accès : drive Histologe > 4. Plateforme > 1- FO > Grille de signalement > Formu
 - On récupère automatiquement le nom du service ou de l'organisme
 - On récupère automatiquement un nom et une adresse email pour le déclarant : il s'agit de l'email et du nom du central
 - Si on n'a pas d'email pour l'occupant, on fait comme pour les imports càd mettre l'adresse mail inconnu@inconnu
-
+- L’adresse est filtrée en fonction du territoire rattaché au service. L'utilisateur ne peut saisir / sélectionner qu'une adresse appartenant à ce territoire.
 
 ### Formulaire
 Il est découpé en 5 parties : 
