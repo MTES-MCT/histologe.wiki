@@ -300,7 +300,9 @@ Quand l’usager envoie un dernier message après la clôture du dossier (pour r
 > - Il n'est pas actif par défaut pour les Admin partenaire, RT et SA
 > voir #4317 pour le détail
 
-![Image](https://github.com/user-attachments/assets/22a8d992-751d-4348-bd21-39e602853e95)
+<img width="746" height="872" alt="image" src="https://github.com/user-attachments/assets/78e05a7e-e19b-47e6-b724-934b48c428ba" />
+<img width="743" height="640" alt="image" src="https://github.com/user-attachments/assets/0004c8ae-4b9f-4121-96ef-1ecd537ed27a" />
+
 
 Ici on affiche les dossiers en cours, sans activité partenaire depuis au moins 60 jours, avec les paramètres suivants :
 -   La dernière action ayant généré un suivi date de 60 jours ou +
