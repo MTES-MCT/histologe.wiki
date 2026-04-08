@@ -21,7 +21,8 @@
 
 
 ## Onglet Accueil
-<img width="931" height="943" alt="image" src="https://github.com/user-attachments/assets/729ce6df-5c1e-49ea-bddc-095d9bcd7402" />
+<img width="746" height="872" alt="image" src="https://github.com/user-attachments/assets/2e519e5a-6311-413b-9d18-5ddacf1faf40" />
+
 
 ###  Liste Vos dernières actions 
 #### `Agent` - `RT` - `SA`
@@ -38,10 +39,14 @@
 ### Widgets administrer mon territoire
 #### `RT` - `SA`
 NB : pour le SA modifier le titre en `Administrer les territoires`
-- Injonctions bailleur (parc privé) : 
-    - Titre :  Injonctions bailleur (parc privé)
-    - Label : X injonctions (x = le nombre de signalements en injonction bailleur) couleur bleu info
-    - Lien vers la liste des signalements en cours d'injonctions
+- Démarches accélérées (parc privé) : 
+    - Titre :  Démarches accélérées (parc privé)
+    - Label : X démarche en cours (x = le nombre de signalements en démarche accélérée) couleur bleu info
+    - Lien vers la liste des signalements en cours de démarche accélérée
+- Evénements : 
+    - Titre :  Nom du prochain événement correspondant à l'utilisateur connecté (par exemple Club Utilisateurs (RT)
+    - Label : Date dd/mm/yyyy hh:mm couleur bleu info
+    - Lien vers le club
 - Comptes bientôt archivés : [Carte](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/carte) horizontale avec picto DSFR > System > warning
     - Titre :  Comptes bientôt archivés
     - Label : X comptes (x = le nombre de compte qui va être bientôt archivés) couleur orange warning
