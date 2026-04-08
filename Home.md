@@ -47,6 +47,7 @@
 * [Liens utiles](/MTES-MCT/histologe/wiki/Liens-utiles)
 * [Relances automatiques](/MTES-MCT/histologe/wiki/Relances-automatiques)
 * [Abonnements (gestion par agent)](/MTES-MCT/histologe/wiki/Abonnements-(gestion-par-agent))
+* [Service Secours](/MTES-MCT/histologe/wiki/Abonnements-(gestion-par-agent))
 
 ### ⚙️ Technique
 * [Ouverture Territoire](/MTES-MCT/histologe/wiki/Ouverture-de-territoire:-import-grille-d'affectation)
