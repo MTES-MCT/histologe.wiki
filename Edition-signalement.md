@@ -28,6 +28,7 @@ L'édition est accessible quand le statut est en attente (uniquement SA et RT) o
 - Modification de l'adresse du signalement
 - Nouvelle localisation sur la carto
 - Création d'un [suivi automatique](/MTES-MCT/histologe/wiki/Suivis-automatiques#suivis-%C3%A9dition-signalement)
+- L'EPCI lié à la paire code postal / code INSEE est affiché sous l'adresse
 
 ## Passer en logement vacant / logement occupé
 ### Flow
