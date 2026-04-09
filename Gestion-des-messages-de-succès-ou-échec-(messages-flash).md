@@ -205,6 +205,11 @@ if(response.functions){
 Ce genre d'usage devrai resté très limité.
 
 
+Si suite à une action on doit fermer une modale et que l'on souhaite réinitialiser le formulaire de cette modale (ex suite à l'ajout d'un suivi, la réouverture de la modale doit proposer un formulaire vierge) on peux rajouter la clé `resetForm` 
+```php
+'resetForm' => true
+```
+
 
 
 
