@@ -49,7 +49,7 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Prénom occupant | le prénom de l'occupant du logement |  Oui | 
 | Tél. occupant | le numéro de téléphone de l'occupant |  Oui | Format +33606060606
 | Téléphone sec. | Numéro de téléphone secondaire de l'occupant du logement |  Non | Format +33606060606
-| Email occupant | l'adresse email de l'occupant | Oui | 
+| E-mail occupant | l'adresse email de l'occupant | Oui | 
 | Adresse | l'adresse postale du logement | Oui | 
 | Code postal | le code postal du logement | Oui |
 | Commune | la commune du logement | Oui |
@@ -59,6 +59,7 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Escalier | Le numéro d'escalier du logement | Non |
 | Appartement | Le numéro d'appartement du logement | Non |
 | Complément | Le complément d'adresse du logement | Non |
+| Type occupant  | Le type d'occupant du logement (locataire, propriétaire)  | Non |
 | Situations | les catégories de désordres présents dans le logement | Oui | Séparées par un / + Echapper le texte
 | Désordres | le détail des désordres présents dans le logement | Oui | Séparées par un / + Echapper le texte
 | Criticité au dépôt | Score de criticité calculé automatiquement au dépôt du signalement | Non |
@@ -81,22 +82,25 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Nb. personnes | Le nombre de personnes occupant le logement  | Non | Pour les anciens signalements, il faut faire l'addition `nbAdultes + nbEnfantsM6 + nbEnfantsP6`
 | Nb. enfants | Le nombre d'enfants occupant le logement   | Non | 
 | Enfants - 6 ans | Si oui ou non il y a des enfants de - de 6 ans dans le logement | Non | Pour ancien signalement : si on a un chiffre différent de 0 pour `nbEnfantsM6`, on affiche `Oui`
+| Autre situation de vulnérabilité  | Autre situation de vulnérabilité à mentionner | Non |
 | Allocataire | si l'occupant du logement est allocataire ou non | Oui |
 | Numéro allocataire | Le numéro d'allocataire de l'occupant | Non
 | Nature du logement | La nature du logement (maison, appartement, autre) | Non
+| Autres occupants désordres | Autres occupants de l’immeuble ayant rencontré des désordres | Non
 | Superficie | La superficie du logement en m² | Non | Chiffres
 | Logement social | S'il s'agit d'un logement social ou non | Oui |
 | Préavis de départ | Si le foyer a déposé un préavis de départ ou non | Non
 | Demande de relogement | Si le foyer a fait une demande de relogement | Non
 | Déclarant tiers | si le signalement a été déposé par un tiers ou non | Non
 | Nom tiers | Le nom du tiers déclarant | Non
+| Matricule tiers | Le matricule du tiers déclarant | Non
 | E-mail tiers | L'adresse e-mail du tiers déclarant | Non | 
 | Structure tiers | La structure du tiers déclarant | Non
 | Lien tiers occupant | Le lien du tiers déclarant avec l'occupant (voisin, proche, pro...) | Non | Intégrer notamment la mention `travailleur social` si la case est cochée
 | Nombre de visites | Le nombre de visites renseignées pour le signalement | Non | 
 | Date de la dernière visite | La date de visite du logement | Non | Format DD/MM/YYYY
+| Occupant présent dernière visite | Si l'occupant était présent pendant la visite ou non | Non
 | Statut de la dernière visite | Le statut de la visite (planifiée, terminée, à planifier...)  | Non
-| Occupant présent visite | Si l'occupant était présent pendant la visite ou non | Non
 | Ccl. de la dernière visite | La conclusion de la visite (procédures constatées) | Non
 | Comm. de la dernière visite | Le commentaire laissé par l'opérateur, suite à la visite  | Non
 | Dernière MAJ le | La date de la dernière mise à jour du signalement | Non | format DD/MM/YYYY
