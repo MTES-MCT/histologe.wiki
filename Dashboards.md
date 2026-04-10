@@ -108,7 +108,7 @@ Sur le tableau de bord, on affiche
 
 ###  Dossiers déposés depuis le formulaire usager
 #####  `RT` - `SA`
-Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire FO.
+Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire FO (ancien et nouveau) et par import.
 - Picto DSFR > Documents > press-card
 - Tri : 
     - Date la plus récente (du plus récent au plus ancien) = tri par défaut
@@ -123,7 +123,7 @@ Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire FO.
 
 ### Dossiers déposés depuis le formulaire pro
 #####  `RT` - `SA`
-Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire pro (BO).
+Regroupe les dossiers avec le statut nouveau, déposés depuis le formulaire pro (BO), depuis le formulaire Service Secours ou via API.
 - Picto DSFR > Documents > document
 - Tri : 
     - Date la plus récente (du plus récent au plus ancien) = tri par défaut
