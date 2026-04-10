@@ -76,6 +76,9 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 | Enfants de - 6 ans | / | Oui / Non / Non renseigné | Tous
 | Type de situation | Filtre sur la situation de l'occupant  | Attente relogement / Bail en cours / Préavis de départ | Tous
 | Occupation du logement | Filtre sur la situation du logement | Tous / Logement vacant / Logement occupé / Logement occupé : propriétaire occupant / Logement occupé : locataire / Non renseigné | Tous
+| Zones | Filtre sur les zones | La liste des zones disponibles dans la sélection | Tous
+| Motif de clôture | Filtre sur les motifs de clôture | Tous les motifs de clôture possibles | Tous
+| Provenance | Filtre sur la provenance du signalement | Tous / Formulaire usager (v1, actuel et import) / Formulaire pro (BO, API et Service Secours) / Formulaire usager v1 / Formulaire usager actuel / Formulaire pro BO / API / Import / Formulaire service secours | SA
 
 ----
 
