@@ -134,6 +134,7 @@ Accessible :
     - D'autres occupants de l'immeuble ont rencontré des désordres
 
 5. Cliquer sur "Valider"
+<img width="1484" height="790" alt="image" src="https://github.com/user-attachments/assets/49dfa817-571b-49ba-901e-7bf1651f3f9b" />
 
 ### Conséquences
 - Retour sur la page signalement avec success message `Les informations sur le logement ont bien été modifiées`
