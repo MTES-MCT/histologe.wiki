@@ -114,16 +114,23 @@ Accessible :
 ## Editer les infos sur le logement
 ### Flow
 1. Accéder au signalement
-2. Dans le bloc "informations sur le logement", cliquer sur le bouton "Modifier"
+2. Dans l'onglet "Foyer", dans le bloc "informations sur le logement", cliquer sur le bouton "Modifier"
 3. Accéder à la modale
 4. Renseigner les informations -> Ici, on récupère les champs de la partie "Type et composition" qui ne donne pas lieu à un désordre, soit : 
-    - Nature du logement (appartement ou maison)
     - Nb de personnes vivant dans le logement
+    - Dont nb. enfants
     - Si enfants de - de 6 ans
-    - Si BAIL
-    - Si Etat des lieux
-    - Si DPE
-    - Date arrivée dans le logement
+    - Autre situation de vulnérabilité (facultatif) 
+    - Date arrivée dans le logement (facultatif) 
+    - Date d'effet du bail (facultatif)
+    - Si BAIL (facultatif) 
+    - Invariant fiscal (facultatif)
+    - Si Etat des lieux (facultatif) 
+    - Si DPE (facultatif) 
+    - Classe énergétique 
+    - Montant du loyer (facultatif)
+    - Paiement loyers à jour (facultatif)
+    - Année de construction (facultatif)
     - D'autres occupants de l'immeuble ont rencontré des désordres
 
 5. Cliquer sur "Valider"
