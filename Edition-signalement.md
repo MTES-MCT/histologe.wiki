@@ -124,6 +124,8 @@ Accessible :
     - Si Etat des lieux
     - Si DPE
     - Date arrivée dans le logement
+    - D'autres occupants de l'immeuble ont rencontré des désordres
+
 5. Cliquer sur "Valider"
 
 ### Conséquences
