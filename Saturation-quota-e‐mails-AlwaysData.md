@@ -21,7 +21,7 @@ _Les accès sont sur vault ainsi que la commande de connexion SSH_
 
 
 ### 2. Aller dans le répertoire de la boîte mail
-
+- `ls -al ~/admin/mail/`
 - `cd ~/admin/mail/[compte email]/ne-pas-repondre`
 
 ### 3. Vérifier le contenu
