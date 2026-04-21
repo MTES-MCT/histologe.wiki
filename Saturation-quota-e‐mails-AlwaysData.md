@@ -17,7 +17,7 @@ Lorsque le quota disque est dépassé :
 
 https://admin.alwaysdata.com/ssh/
 
-_Les accès sont sur vault ainsi que la commande de connexion est sur vault_
+_Les accès sont sur vault ainsi que la commande de connexion SSH_
 
 
 ### 2. Aller dans le répertoire de la boîte mail
