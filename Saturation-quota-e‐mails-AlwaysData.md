@@ -38,5 +38,7 @@ _Résultat (structure format maildir) :_
 
 ### 5. Se connecter sur le webmail 
 https://webmail.alwaysdata.com/
+
 _Accès sur vault_
+
 Vérifier que la boite est fonctionnel
