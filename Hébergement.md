@@ -4,13 +4,7 @@ La plateforme histologe est hébérgé par [Scalingo](https://scalingo.com/) sur
 
 Tout le trafic sortant des applications hébergées provient des adresses IP résolues par le DNS **egress.osc-fr1.scalingo.com**
 
-## 💻 Adresse IP
-
-Actuellement l’adresse IP de nos différents environnement est: **171.33.105.206**
-
-### 🤖 Plages IP
-
-**Cependant elle peut changer** et l'équipe technique en est notifié au plus tard 1 mois avant.
+## 🤖 Plages IP
 
 S'il y'a un besoin de fournir une liste exhaustive de plage d'adresses IP, voici celle fourni par l'hébergeur. 
 
@@ -42,10 +36,14 @@ S'il y'a un besoin de fournir une liste exhaustive de plage d'adresses IP, voici
 
 * 217.75.160.0/20 (217.75.160.0-217.75.175.255)
 
-### 📚 Documentation
+
+## 📚 Documentation
 https://doc.scalingo.com/platform/internals/network
 
+https://doc.scalingo.com/platform/networking/public/egress
+
 https://docs.outscale.com/en/userguide/OUTSCALE-Public-IPs.html
+
 
 ## 📧 Emails
 Les plages IP de Brevo pour améliorer la délivrabilité des emails B2B en cas de problème
