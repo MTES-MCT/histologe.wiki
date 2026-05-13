@@ -150,6 +150,21 @@ Vérifier avec l'équipe technique s'il y a des variables d'environnement à ajo
 Faire un tour sur la plateforme pour vérifier les nouvelles fonctionnalités
 Vérifier s'il y a des erreurs sur Sentry dans les heures qui suivent
 
+### 📊 Metabase 
+
+_(Notifier l'équipe avant de lancer une synchro manuelle ou attendre le lendemain)_
+
+Si la release contient des migrations avec renommage de colonnes, lancer une synchronisation de la base de données sur Scaleway afin d’éviter de casser les dashboards Metabase
+
+Une fois la synchronisation terminée dans Metabase :
+
+1. Cliquer sur Paramètres
+1. Aller dans Réglages administrateur
+1. Cliquer sur Supprimer les valeurs mises en cache
+1. Cliquer sur Synchroniser le schéma des données
+
+ 
+
 ## 🔧 Opération de maintenance
 
 L'activation du mode maintenance peut être nécessaire dans deux contextes : 
