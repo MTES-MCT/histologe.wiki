@@ -161,7 +161,7 @@ Une fois la synchronisation terminée dans Metabase :
 1. Cliquer sur Paramètres
 1. Aller dans Réglages administrateur
 1. Cliquer sur Supprimer les valeurs mises en cache
-1. Cliquer sur Synchroniser le schéma des données
+1. Cliquer sur Synchroniser le schéma de la base des données
 
  
 
