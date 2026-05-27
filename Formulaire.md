@@ -90,6 +90,7 @@ Les questions permettent de :
 Les questions permettent de : 
 - Définir quels acteurs affecter (CAF par exemple)
 - Détecter si le signalement est hors PDLHI (pour les demandes de relogement ou logement social)
+- Déterminer un référent pour le suivi (travailleur social), et proposer de l'inviter si le signalement est fait par l'occupant
 
 #### Désordres
 - Les désordres sont divisés en 2 grandes catégories (Logement et Bâtiment), elles-mêmes divisées en plusieurs sous-catégories.     
