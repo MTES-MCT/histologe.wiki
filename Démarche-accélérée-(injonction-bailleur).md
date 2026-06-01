@@ -99,6 +99,12 @@ Si le bailleur indique Travaux réalisés, côté usager ;
 -> Quand il sélectionne "Non", on affiche un champ commentaire non obligatoire "Préciser la situation" + un message d'info `Votre dossier va être transmis aux services compétents.`
 -> Quand il sélectionne "Oui", on affiche un message d'info `Votre dossier va être fermé.`
 
+#### Messagerie
+
+Une fois que le bailleur à données une réponse (quelle qu'elle soit) il à accès a un espace messagerie.
+Cet espace reprend sa réponse et les échanges avec les services, il lui offre la possibilité d'envoyer des messages, qui généreront un suivi sur le dossier. Des documents peuvent être joints aux messages.
+
+
 ### Rappels
 
 Si le bailleur accepte de faire les travaux, un mois après, on envoie une notification :
@@ -139,3 +145,7 @@ Ces partenaires et les RT peuvent :
 - changer les affectations
 - ajouter un suivi
 - ajouter, supprimer des fichiers
+
+Les utilisateurs ayant accès au dossier peuvent créer un suivi a destination du bailleur qui sera notifié par email (si celui-ci est renseigné). 
+
+
