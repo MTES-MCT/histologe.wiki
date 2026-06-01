@@ -23,7 +23,6 @@
 * [Gérer les signalements NDE](/MTES-MCT/histologe/wiki/Gestion-NDE/)
 
 ### 💼 Front-office
-* [Formulaire de signalement Usager](/MTES-MCT/histologe/wiki/Signalement-usager)
 * [Page de suivi Usager](/MTES-MCT/histologe/wiki/Suivi-usager)
 * [Démarche accélérée / Injonction bailleur](/MTES-MCT/histologe/wiki/Démarche-accélérée-(injonction-bailleur))
 * [Service secours](/MTES-MCT/histologe/wiki/Service-secours/)
