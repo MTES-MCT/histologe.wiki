@@ -80,6 +80,9 @@ D'une part, une vérification est faite si un brouillon existe déjà. Si on en 
 
 D'autre part, une vérification est faite sur les signalements en cours de traitement (en attente, en cours de démarche accélérée, en cours de traitement). Si on en trouve, on propose de renvoyer le lien par mail.
 
+##### Parc public
+Si l'usager déclare un signalement dans le parc privé, et n'a pas prévenu le bailleur, ou depuis moins de 2 mois, il peut continuer son signalement (contrairement à un blocage qui a eu lieu entre le 13 juin 2025 v3.2.5 et le 27 mai 2026 v3.11.4) en cliquant sur "Continuer", mais il a un message qui l'avertit qu'`Il est fortement recommandé de laisser à votre bailleur un délai de 2 mois avant de déposer un signalement pour qu’il puisse apporter une réponse à votre demande.` S'il a prévenu son bailleur il y a moins de 2 mois et qu'il décide d'arrêter son signalement là, il recevra un e-mail 2 mois plus tard pour l'inviter à reprendre son signalement si possible.
+
 #### Type et composition du logement
 Les questions permettent de : 
 - Adapter les questions posées dans les désordres
