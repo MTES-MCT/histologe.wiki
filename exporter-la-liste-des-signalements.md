@@ -108,6 +108,7 @@ Les colonnes sont affichées dans l'ordre du tableau ci-dessous dans le fichier.
 | Motif de clôture | Le motif de clôture du signalement  | Non
 | Commentaire de clôture | Le commentaire laissé à la clôture du signalement  | Non | Echapper le texte
 | Géolocalisation | Les coordonnées GPS du logement | Non
+| Zone | Les zones dans lesquelles se trouve le signalement | Non
 
 ### Email export
 Le user actif reçoit un email contenant son fichier en PJ.
