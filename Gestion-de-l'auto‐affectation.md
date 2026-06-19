@@ -110,6 +110,28 @@ Sinon :
 - Retour sur la liste des règles avec un message de succès `La règle a bien été créée.`
 - La règle est créée et est visible dans la liste
 
+## Importer des règles d'auto-affectation
+
+### User flow
+ 1. Accéder à la liste des règles d'auto-affectation
+ 2. Cliquer sur le bouton `Importer des règles d'auto-affectation`
+ 3. Accéder à la page avec le formulaire d'import
+ 4. Sélectionner le territoire, et choisir le csv
+ 5. Cliquer sur "Importer les règles"
+<img width="1067" height="893" alt="image" src="https://github.com/user-attachments/assets/d6624ffb-08fe-4175-92e4-0f00ebb85cce" />
+
+
+#### Conséquences
+Une vérification est faite sur toutes les lignes du csv. 
+Si il y a un souci : 
+- On a des messages d'erreur
+- Les règles ne sont pas importées
+
+Sinon :
+- Retour sur la liste des règles avec un message de succès `x règle(s) créée(s) sur le territoire XXX. y règle(s) existante(s) archivée(s).`
+- Les anciennes règles du territoire sont archivées
+- Les nouvelles règles du csv sont créées et visibles dans la liste
+
 ## Editer une règle d'auto-affectation
 
 ### User flow
