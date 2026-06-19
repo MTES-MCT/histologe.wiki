@@ -7,6 +7,7 @@
  2. [Activer l'auto-affectation pour un territoire](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#activer-lauto-affectation-pour-un-territoire)
 	 - [Liste des règles d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#liste-des-règles-dauto-affectation) 
 	 - [Ajouter une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#ajouter-une-règle-dauto-affectation)
+	 - [Importer des règles d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#importer-des-r%C3%A8gles-dauto-affectation)
 	 - [Editer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#editer-une-règle-dauto-affectation)
 	 - [Supprimer une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#supprimer-une-règle-dauto-affectation)
 3. [Savoir si un partenaire est concerné par une règle d'auto-affectation](/MTES-MCT/histologe/wiki/Gestion-de-l'auto‐affectation#savoir-si-un-partenaire-est-concerné-par-une-règle-dauto-affectation)
