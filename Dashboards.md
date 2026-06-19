@@ -37,8 +37,17 @@
 | Référence et nom prénom du dossier <br/> Statut du signalement avec pastille (vert success = en cours / warning = nouveau / Gris = fermé / rouge = refusé) | Titre de la dernière action de l'utilisateur actif + date de l'action | Sous forme de label, indique si une autre action a été faite depuis (gris = non / vert = oui) | Bouton icône renvoyant vers le dossier
 
 ### Widgets administrer mon territoire
-#### `RT` - `SA`
 NB : pour le SA modifier le titre en `Administrer les territoires`
+#### `SA`
+- Démarches accélérées : nouveaux messages usager : 
+    - Titre :  Démarches accélérées : nouveaux messages usager
+    - Label : X nouveaux messages usager (x = le nombre de signalements en démarche accélérée avec un nouveau message usager non vu par l'utilisateur) couleur jaune nouille
+    - Lien vers la liste des signalements en cours de démarche accélérée filtrée
+- Démarches accélérées : nouveaux messages bailleur : 
+    - Titre :  Démarches accélérées : nouveaux messages bailleur
+    - Label : X nouveaux messages usager (x = le nombre de signalements en démarche accélérée avec un nouveau message bailleur non vu par l'utilisateur) couleur jaune nouille
+    - Lien vers la liste des signalements en cours de démarche accélérée filtrée
+#### `RT` - `SA`
 - Démarches accélérées (parc privé) : 
     - Titre :  Démarches accélérées (parc privé)
     - Label : X démarche en cours (x = le nombre de signalements en démarche accélérée) couleur bleu info
