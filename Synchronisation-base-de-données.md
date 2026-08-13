@@ -212,6 +212,19 @@ Se référer à l'environnement de pre-production en cas de doute.
 | DATABASE_PORT             |  Port de la base de données cible                            |
 | DATABASE_NAME             |  Nom de la base de données cible                            |
 
+
+```
+RUN_SYNC_DB=1
+DUPLICATE_ADDON_KIND=mysql
+DUPLICATE_SOURCE_APP=
+DUPLICATE_API_TOKEN=
+DATABASE_USER=
+DATABASE_PASSWORD=
+DATABASE_HOST=
+DATABASE_PORT=
+DATABASE_NAME=
+```
+
 ### 🏃 Exécuter le script depuis un terminal en local
 
 ```bash
