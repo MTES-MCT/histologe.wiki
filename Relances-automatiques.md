@@ -14,5 +14,5 @@ Pour toutes les relances, sont concernés les signalements au **statut en_cours*
 **Boucle de relance :** les signalements ayant **au moins 3 suivis** de type `ASK_FEEDBACK_SENT` dont le dernier a **plus de 90 jours**
 
 
-Dès qu'il y a un nouveau suivi public, on recommencera à la 1ère relance au bout de 45 jours.
-Pour la 3è relance, et la relance en boucle, le mail envoyé à l'usager contient les boutons "poursuivre la procédure" et "arrêter la procédure"
+Une fois qu'un usager a reçu 3 relances, on reste ensuite sur une relance tous les 90 jours (avec les boutons poursuivre et abandonner systématiquement) même s'il y a des réponses usager ou partenaire. On ne repart pas sur le cycle 45-30-30
+C'est bien 90 jours après un suivi visible usager (de l'usager ou du partenaire) ou 90 jours après la relance précédente s'il n'y a pas eu de suivi visible usager
