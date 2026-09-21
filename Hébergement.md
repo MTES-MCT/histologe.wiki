@@ -40,7 +40,7 @@ S'il y'a un besoin de fournir une liste exhaustive de plage d'adresses IP, voici
 ## 📚 Documentation
 
 * https://doc.scalingo.com/platform/networking/public/egress
-* https://docs.outscale.com/en/userguide/OUTSCALE-Public-IPs.html
+* https://docs.outscale.com/en/userguide/OUTSCALE-Public-IPs.html (région eu-west-2)
 
 
 ## 📧 Emails
