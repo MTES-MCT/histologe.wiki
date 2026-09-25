@@ -23,7 +23,7 @@ Depuis le Back-Office, accéder au menu :
 
 2. Cliquer sur « Ajouter un utilisateur API ».
 
-3. Renseigner l’adresse e-mail de l’utilisateur.
+3. Renseigner l’adresse e-mail de l’utilisateur. (à définir en cohérence avec celles existances api-xxx@signal-logement.fr)
 
 4. Valider la création de l’utilisateur.
    Un mot de passe est généré automatiquement et affiché dans un message flash.
