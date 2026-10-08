@@ -45,10 +45,15 @@ Ces premiers champs sont présentés sous forme de liste avec les valeurs possib
 -  **Profil de déclarant** : on peut choisir un des 6 profils (`locataire`, `bailleur_occupant`, `bailleur`, `tiers_pro`, `tiers_particulier`, `service_secours`) ou `all` (tous les profils), ou `tiers` ( = bailleur + tiers_pro + tiers_particulier + service_secours) ou `occupant` ( = locataire + bailleur_occupant)
 - **Parc de logements concerné** : on peut choisir `all` (tous les logements), `prive` (logements du parc privé), `public` (logements du parc public), `non_renseigne` (logements dont le parc n'est pas renseigné)
 - **Allocataire** : on peut choisir `all` (tous les foyers), `oui` (tous les foyers allocataires), `non` (tous les foyers non-allocataires), `caf` (tous les foyers allocataires de la caf), `msa` (tous les foyers allocataires de la msa)
-Les 3 derniers champs sont des champs libres, mais voici ce qu'il faut y inscrire : 
+- **Accompagnement par un travailleur social** : on peut choisir `all`, `oui`, `non`, `nsp` (ne sait pas)
+- **Demande de logement social** : on peut choisir `all``, `oui`, `non`, `nsp` (ne sait pas)
+Les 6 derniers champs sont des champs facultatifs, mais voici ce qu'il faut y inscrire : 
 - **Code insee à inclure** : ce champ permet de matcher le code insee du signalement avec une éventuelle restriction sur les codes insee. Si on met `all`, alors tous les signalements pourront être concernés (sous réserve que les autres paramètres soient ok), si on met `partner_list` alors on restreint pour n'affecter le partenaire que si le signalement a un code insee que le partenaire a aussi, enfin on peut restreindre sur quelques codes insee qu'on renseigne séparés par des virgules
 - **Code insee à exclure** : ce champ est facultatif. Il permet une grande modularité car on peut y rentrer une liste de codes insee séparés par des virgules, et les signalements situés sur les communes de ces codes insee **ne seront pas concernés** par cette règle d'auto-affectation.
 - **IDs partenaire à exclure** : ce champ est facultatif. Il permet une grande modularité car on peut y rentrer une liste d'id de partenaire séparés par des virgules, et les partenaires concernés **ne seront pas affectés automatiquement**.
+- **Procédures suspectées** : on peut y choisir une ou plusieurs procédures suspectées pour restreindre les affectations (utile par exemple pour les partenaires de type ARS, on peut se contenter de la procédure Insalubrité) 
+- **IDs zone à inclure** : ce champ est facultatif. Il permet une grande modularité car on peut y rentrer une liste d'id de zone séparés par des virgules, et seuls les signalements situés dans ces zones seront affectés si le reste des règles est valide.
+- **IDs zone à exclure** : ce champ est facultatif. Il permet une grande modularité car on peut y rentrer une liste d'id de zone séparés par des virgules, et seuls les signalements NON-situés dans ces zones seront affectés si le reste des règles est valide.
 
 # Activer l'auto-affectation pour un territoire
 
