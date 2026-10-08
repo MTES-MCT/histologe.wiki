@@ -3,6 +3,7 @@
 ## Sommaire
 - [Intro](/MTES-MCT/histologe/wiki/liste-signalements#intro)
 - [Filtres](/MTES-MCT/histologe/wiki/liste-signalements#filtres)
+- [Recherches sauvegardées](/MTES-MCT/histologe/wiki/liste-signalements#recherches-sauvegardées)
 - [Liste des signalements](/MTES-MCT/histologe/wiki/liste-signalements#liste-des-signalements)
 - [Supprimer un signalement](/MTES-MCT/histologe/wiki/liste-signalements#supprimer-un-signalement) 
 
