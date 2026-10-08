@@ -31,7 +31,6 @@ Pour tous les rôles, une étiquette cliquable est disponible en haut de page po
     - Si actif : on affiche également les signalements importés
     - NB : Ne pas afficher l'étiquette s'il n'y a pas de signalements importés sur le territoire
 
-<img width="1541" height="346" alt="image" src="https://github.com/user-attachments/assets/d0334446-0c18-497b-8513-36e579b887d5" />
 
 ![image](https://user-images.githubusercontent.com/97226289/233974562-9ba67933-b271-4ded-9fc0-c771ef0ee47c.png)
 
@@ -83,6 +82,17 @@ Un bouton "Réinitialiser les filtres" permet de réinitialiser la recherche.
 | Provenance | Filtre sur la provenance du signalement | Tous / Formulaire usager (v1, actuel et import) / Formulaire pro (BO, API et Service Secours) / Formulaire usager v1 / Formulaire usager actuel / Formulaire pro BO / API / Import / Formulaire service secours | SA
 
 ----
+
+## Recherches sauvegardées
+Comme on le voit, il y a beaucoup de filtres. Pour faciliter l'utilisation, les utilisateurs ont la possibilité d'enregistrer jusqu'à 50 recherches combinant différents filtres.
+<img width="654" height="357" alt="image" src="https://github.com/user-attachments/assets/3291918f-ea64-449a-ab07-83fe95888e43" />
+
+Un bouton "Sauvegarder ma recherche" permet de sauvegarder la recherche actuelle et de lui donner un nom.
+<img width="840" height="511" alt="image" src="https://github.com/user-attachments/assets/0a398bba-5fbf-4218-97c7-75d5db42d7f3" />
+
+Les recherches sauvegardées apparaissent dans une liste en haut à droite de la liste de signalements.
+Un bouton paramètres permet de renommer ou de supprimer certaines recherches :
+<img width="818" height="723" alt="image" src="https://github.com/user-attachments/assets/21117599-ff77-445a-89cf-27731baaeac4" />
 
 ## Liste des signalements
 On affiche le nombre de signalements trouvés avec la recherche.    
