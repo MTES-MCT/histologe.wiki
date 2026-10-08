@@ -31,6 +31,8 @@ Pour tous les rôles, une étiquette cliquable est disponible en haut de page po
     - Si actif : on affiche également les signalements importés
     - NB : Ne pas afficher l'étiquette s'il n'y a pas de signalements importés sur le territoire
 
+<img width="1541" height="346" alt="image" src="https://github.com/user-attachments/assets/d0334446-0c18-497b-8513-36e579b887d5" />
+
 ![image](https://user-images.githubusercontent.com/97226289/233974562-9ba67933-b271-4ded-9fc0-c771ef0ee47c.png)
 
 | Champ | Description | Options | Rôles
