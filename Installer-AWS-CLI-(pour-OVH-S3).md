@@ -13,11 +13,11 @@ Attention : une version trop avancée (v2 ou v1.44) ne fonctionne pas. Fonctionn
 
 ## Pour Linux
 
-1/ Installer pipx
+1/ Installer `pipx`
 
-2/ Installer `pipx inject awscli awscli-plugin-endpoint`
+2/ Installer le plugin awscli-plugin-endpoint : `pipx inject awscli awscli-plugin-endpoint`
 
-3/ Installer awscli via cette commande : `pipx install awscli==1.32.0 --force`
+3/ Installer awscli via pipx : `pipx install awscli==1.32.0 --force`
 
 [Documention installation AWS CLI](https://docs.ovh.com/fr/storage/object-storage/s3/getting-started-with-object-storage/)
 
