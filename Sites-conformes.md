@@ -43,7 +43,52 @@ scalingo --app <nom-app-scalingo> git-setup
 git remote -v   # vérifier les 3 remotes
 ```
 
-## Mettre à jour depuis sites-conformes
+## Synchronisation automatique
+
+Les branches `main` et `production` du dépôt passe-plat sont synchronisées automatiquement depuis sites-conformes par une GitHub Action du dépôt **histologe** :
+[`.github/workflows/sites-conformes-sync.yml`](https://github.com/MTES-MCT/histologe/blob/main/.github/workflows/sites-conformes-sync.yml)
+
+### Fonctionnement
+
+- Exécution du **lundi au vendredi à 5h17 UTC**, ou manuellement : onglet *Actions* d'histologe → *Sites Conformes Sync* → *Run workflow*.
+- Pour chaque branche (`main`, `production`), les nouveaux commits de sites-conformes sont poussés sur notre dépôt, **uniquement en fast-forward**.
+- Le résumé de chaque exécution indique l'état des branches :
+  - ✅ déjà à jour
+  - ⬆️ mise à jour (ancien commit → nouveau commit)
+  - ❌ a divergé : le job échoue et GitHub envoie un mail
+
+⚠️ La synchronisation **ne déploie pas** sur Scalingo. Le déploiement reste manuel (voir [Déployer](#déployer)).
+
+### Accès au dépôt passe-plat
+
+Le workflow pousse sur le dépôt passe-plat grâce à une **deploy key** SSH :
+
+| Élément | Emplacement |
+|---|---|
+| Clé publique | Dépôt passe-plat → *Settings → Deploy keys* → `sites-conformes-sync` (avec *Allow write access*) |
+| Clé privée | Dépôt histologe → *Settings → Environments* → `sites-conformes-sync` → secret `SITES_CONFORMES_SYNC_DEPLOY_KEY` |
+
+L'environment `sites-conformes-sync` est limité à la branche `main` d'histologe : seul le workflow mergé peut lire la clé.
+
+Pour remplacer la clé (en cas de fuite, par exemple) :
+
+```bash
+ssh-keygen -t ed25519 -C "sites-conformes-sync" -f sites-conformes-sync -N ""
+```
+
+1. Supprimer l'ancienne deploy key du dépôt passe-plat, puis ajouter le contenu de `sites-conformes-sync.pub` en cochant *Allow write access*.
+2. Remplacer la valeur du secret `SITES_CONFORMES_SYNC_DEPLOY_KEY` par le contenu de `sites-conformes-sync` (lignes `BEGIN` / `END` comprises).
+3. Supprimer les deux fichiers en local.
+
+### Workflows de sites-conformes
+
+Le dépôt passe-plat contient les workflows GitHub de sites-conformes (`.github/workflows/`). Ils sont **tous désactivés** dans l'onglet *Actions* du dépôt passe-plat, notamment parce que `cd-docker.yml` publierait une image Docker dans les packages de MTES-MCT.
+
+⚠️ Si sites-conformes ajoute un **nouveau workflow**, il sera actif par défaut et se déclenchera lors de la synchronisation suivante. Penser à vérifier régulièrement l'onglet *Actions* du dépôt passe-plat et à désactiver tout nouveau workflow (*…* → *Disable workflow*).
+
+## Dépannage : synchronisation manuelle
+
+À utiliser uniquement si la synchronisation automatique échoue, ou pour forcer une mise à jour immédiate depuis son poste.
 
 ```bash
 git checkout main
@@ -55,7 +100,8 @@ git pull --ff-only sites-conformes production
 git push origin main production
 ```
 
-`--ff-only` garantit qu'on reprend les branches de sites-conformes à l'identique. Si la commande échoue, c'est que notre branche a divergé (un commit a été ajouté de notre côté par erreur) : ne pas forcer, en parler à l'équipe.
+Si `--ff-only` échoue, c'est que notre branche a divergé de sites-conformes (commit ajouté de notre côté par erreur, ou historique réécrit côté sites-conformes) : ne pas forcer, en parler à l'équipe.
+
 
 ## Déployer
 
