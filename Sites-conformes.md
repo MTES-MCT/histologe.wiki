@@ -108,7 +108,16 @@ Si `--ff-only` échoue, c'est que notre branche a divergé de sites-conformes (c
 ⚠️ Scalingo déploie uniquement ce qui arrive sur **sa** branche `main`. On y envoie donc notre branche `production` :
 
 ```bash
+git fetch --all --tags          # récupère origin, sites-conformes et leurs tags de version
 git checkout production
+git pull --ff-only origin production
+
+git describe --tags production  # on vérifie la version disponible
+
+scalingo --app <nom-app-scalingo> deployments # pour obtenir la liste des déployments déjà faits
+
+git describe --tags <commit>    # pour vérifier la version du dernier déploiement (id de commit à récupérer dans le tableau ci-dessus)
+
 git push scalingo production:main
 ```
 
