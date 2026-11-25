@@ -9,7 +9,8 @@ Le dépôt [MTES-MCT/signal-logement-sites-conformes](https://github.com/MTES-MC
 |-------------------|--------------------------------------------------------------------|----------------------------------------|
 | `sites-conformes` | `https://github.com/numerique-gouv/sites-conformes.git`            | Récupérer les mises à jour (lecture seule) |
 | `origin`          | `https://github.com/MTES-MCT/signal-logement-sites-conformes.git`  | Notre dépôt de référence               |
-| `scalingo`        | `git@ssh.osc-fr1.scalingo.com:<nom-app-scalingo>.git`              | Déploiement                            |
+| `scalingo`        | `git@ssh.osc-fr1.scalingo.com:<nom-app-prod>.git`                  | Déploiement de la **prod**                 |
+| `scalingo-demo`   | `git@ssh.osc-fr1.scalingo.com:<nom-app-demo>.git`                  | Déploiement de la **démo**                 |
 
 ## Les branches
 
@@ -23,13 +24,16 @@ Le dépôt [MTES-MCT/signal-logement-sites-conformes](https://github.com/MTES-MC
 ```
 sites-conformes (numerique-gouv)
         │
-        │ git pull --ff-only sites-conformes
+        │ synchronisation automatique (GitHub Action d'histologe)
         ▼
-   Dépôt local  ──── git push origin ────►  GitHub (MTES-MCT/signal-logement-sites-conformes)
+GitHub (MTES-MCT/signal-logement-sites-conformes)
         │
-        │ git push scalingo production:main
+        │ git pull  ← manuel, avant chaque déploiement
         ▼
-     Scalingo
+   Dépôt local
+        │
+        ├── git push scalingo production:main       ──►  Scalingo prod
+        └── git push scalingo-demo production:main  ──►  Scalingo démo
 ```
 
 ## Installer le dépôt en local (première fois)
@@ -39,8 +43,9 @@ git clone https://github.com/MTES-MCT/signal-logement-sites-conformes.git
 cd signal-logement-sites-conformes
 git checkout production
 git remote add sites-conformes https://github.com/numerique-gouv/sites-conformes.git
-scalingo --app <nom-app-scalingo> git-setup
-git remote -v   # vérifier les 3 remotes
+scalingo --app <nom-app-prod> git-setup
+scalingo --app <nom-app-demo> git-setup --remote scalingo-demo
+git remote -v   # vérifier les 4 remotes
 ```
 
 ## Synchronisation automatique
@@ -59,6 +64,8 @@ Les branches `main` et `production` du dépôt passe-plat sont synchronisées au
 
 ⚠️ La synchronisation **ne déploie pas** sur Scalingo. Le déploiement reste manuel (voir [Déployer](#déployer)).
 
+ℹ️ La synchronisation met à jour notre dépôt **sur GitHub**, pas les clones locaux : avant de déployer, toujours faire un `git pull` (voir [Déployer](#déployer), étape 1).
+
 ### Accès au dépôt passe-plat
 
 Le workflow pousse sur le dépôt passe-plat grâce à une **deploy key** SSH :
@@ -68,7 +75,7 @@ Le workflow pousse sur le dépôt passe-plat grâce à une **deploy key** SSH :
 | Clé publique | Dépôt passe-plat → *Settings → Deploy keys* → `sites-conformes-sync` (avec *Allow write access*) |
 | Clé privée | Dépôt histologe → *Settings → Environments* → `sites-conformes-sync` → secret `SITES_CONFORMES_SYNC_DEPLOY_KEY` |
 
-L'environment `sites-conformes-sync` est limité à la branche `main` d'histologe : seul le workflow mergé peut lire la clé.
+L'environnement `sites-conformes-sync` est limité à la branche `main` d'histologe : seul le workflow mergé peut lire la clé.
 
 Pour remplacer la clé (en cas de fuite, par exemple) :
 
@@ -86,6 +93,67 @@ Le dépôt passe-plat contient les workflows GitHub de sites-conformes (`.github
 
 ⚠️ Si sites-conformes ajoute un **nouveau workflow**, il sera actif par défaut et se déclenchera lors de la synchronisation suivante. Penser à vérifier régulièrement l'onglet *Actions* du dépôt passe-plat et à désactiver tout nouveau workflow (*…* → *Disable workflow*).
 
+## Déployer
+
+⚠️ Scalingo déploie uniquement ce qui arrive sur **sa** branche `main`. On y envoie donc notre branche `production` (`production:main`). Un simple `git push scalingo main` déploierait la branche de **développement**.
+
+### 1. Mettre son clone à jour
+
+La synchronisation automatique met à jour notre dépôt GitHub, **pas les clones locaux**. Sans `git pull`, on redéploierait l'ancienne version.
+
+```bash
+git fetch --all --tags          # récupère origin, sites-conformes et leurs tags de version
+git checkout production
+git pull --ff-only origin production
+```
+
+### 2. Vérifier la version à déployer
+
+```bash
+git describe --tags production
+```
+
+Résultat attendu : un tag de version, par exemple `v4.4.0`.
+
+### 3. Vérifier la version actuellement déployée
+
+```bash
+scalingo --app <nom-app-prod> deployments
+```
+
+Récupérer le commit du dernier déploiement réussi (colonne *Git Ref*), puis :
+
+```bash
+git describe --tags <commit>
+```
+
+### 4. Voir ce qui change
+
+```bash
+git log --oneline <commit>..production
+```
+
+Consulter aussi les [notes de version de sites-conformes](https://github.com/numerique-gouv/sites-conformes/releases) : nouvelles variables d'environnement à configurer sur Scalingo, étapes de migration…
+
+### 5. Déployer la prod
+
+```bash
+git push scalingo production:main
+```
+
+Vérifier ensuite que le nouveau commit apparaît en tête de `scalingo --app <nom-app-prod> deployments`.
+
+### 6. Déployer la démo
+
+Même version que la prod, via le remote `scalingo-demo` :
+
+```bash
+scalingo --app <nom-app-demo> deployments   # version actuellement déployée (étapes 3 et 4)
+git push scalingo-demo production:main
+```
+
+Vérifier ensuite que le nouveau commit apparaît en tête de `scalingo --app <nom-app-demo> deployments`.
+
 ## Dépannage : synchronisation manuelle
 
 À utiliser uniquement si la synchronisation automatique échoue, ou pour forcer une mise à jour immédiate depuis son poste.
@@ -101,24 +169,3 @@ git push origin main production
 ```
 
 Si `--ff-only` échoue, c'est que notre branche a divergé de sites-conformes (commit ajouté de notre côté par erreur, ou historique réécrit côté sites-conformes) : ne pas forcer, en parler à l'équipe.
-
-
-## Déployer
-
-⚠️ Scalingo déploie uniquement ce qui arrive sur **sa** branche `main`. On y envoie donc notre branche `production` :
-
-```bash
-git fetch --all --tags          # récupère origin, sites-conformes et leurs tags de version
-git checkout production
-git pull --ff-only origin production
-
-git describe --tags production  # on vérifie la version disponible
-
-scalingo --app <nom-app-scalingo> deployments # pour obtenir la liste des déployments déjà faits
-
-git describe --tags <commit>    # pour vérifier la version du dernier déploiement (id de commit à récupérer dans le tableau ci-dessus)
-
-git push scalingo production:main
-```
-
-Un simple `git push scalingo main` déploierait la branche de **développement**.
