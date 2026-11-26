@@ -74,7 +74,7 @@ $ ./scripts/upload-s3.sh grid 07
 **Option :** Ne pas notifier tout types de partenaires : https://github.com/MTES-MCT/histologe/pull/2522
 
 ```bash
-$ make console app="import-grid-affectation 78"
+$ make console app="import-grid-affectation 78 --anonymize"
 
 ```
 S'il y a des erreurs, les remonter à l'équipe impact pour correction du csv. Par exemple : 
@@ -95,8 +95,8 @@ S'il y a des erreurs, les remonter à l'équipe impact pour correction du csv. P
 Depuis un terminal, exécuter la commande d'import en passant par la CLI Scalingo
 
 ```bash
-# scalingo -a [nom_application] run php bin/console app:import-grid-affectation [code_territoire_2_chiffres]
-$ scalingo -a histologe-staging run php bin/console app:import-grid-affectation 07
+# scalingo -a [nom_application] run "php bin/console app:import-grid-affectation [code_territoire_2_chiffres] --anonymize"
+$ scalingo -a histologe-staging run "php bin/console app:import-grid-affectation 07 --anonymize"
 ```
 ```bash
 -----> Connecting to container [one-off-1764]...  
