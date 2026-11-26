@@ -68,13 +68,13 @@ Dans le dossier `/tmp`
 
 ### 3. Exécution de la commande Symfony
 
-En local : penser à l'option d'anonimisation
+En local : penser à l'option d'anonymisation
 
 ```bash
 make console app="import-signalement 81 --anonymize"
 ```
 
-Pour la pré-production : penser à l'option d'anonimisation
+Pour la pré-production : penser à l'option d'anonymisation
 ```bash
 $ scalingo -a [nom-application] run "php bin/console app:import-signalement [code_territoire] --anonymize"
 ```
